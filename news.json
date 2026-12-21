@@ -1,23 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T02:15:22Z",
+  "generatedAt": "2026-12-21T09:10:46Z",
   "categories": {
     "tesla": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
-        {
-          "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEhkeWNOQ211bTdsMjlfc1RnX191NVJtY29zckNsc0lqY1ZMTlhJc0pidmxQbXc3aVpHVC1qSHZoTTBSdzRLMUFaMGhLMFZ2ZnpPNjBRVVUzSHlOMWZnSkRpdzFtLU1XTVZIeTI4bnBmODJTWXo1cEZFc0l5UEMxVmFrSkdFQ2FvcU1RNGY1NE54S1U?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 11:20:00 GMT",
-          "source": "Nasdaq",
-          "description": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? Nasdaq"
-        },
         {
           "title": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5. - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbjZwUGVNOHZLaXc2MjVhd1E5dXN6VTduVGRLTGVmUV82TjE2UDJFUnJ3YzFuVkN1a2RwMHBGVy1lRi1Vb1I3YVJRQkF3WmJIYWVDeC00N1UyOWc2c3VxendEZkxJUmNTWmJmX3YxYllCMkh0RFpMVTNtY3lwd0pxdGo1ZjIxYmo0SVE4SzB4WFFVN3lhdklHaVdKZGthSXJsUTQ5N3ZZdjk3UjNYSzVHb2czLWV2M3l2SnBCTmNJNnFfUG1YMmpjUXZOVWl4eVBlRGkxSnlXZHZNWEdPWjBXVG5qOExNQnc4SEIzcHRHQU53Ykk?oc=5",
           "pubDate": "Mon, 21 Dec 2026 00:52:00 GMT",
           "source": "The Motley Fool",
           "description": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5. The Motley Fool"
+        },
+        {
+          "title": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software - Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkNHNjhXV3FPSExBdy1yRnVDVDZMZjhGMG04N3N0a19oMndGM010bWlOVXBqa2ZQdk1jVnAwRC1mRk9WbzRkQlhjYktycU42aVpHZmFxRVhZZnk2WGl6MmE1cWx4WGgzOWp3T3V5NFQ1QnAxeG1CVFRmYTllTWMxcWpFNzBVNXg0MzJmT0J4N0tjSDl4emc4ZFFhTER4RWxwMWNF?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 10:02:42 GMT",
+          "source": "Morningstar",
+          "description": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software Morningstar"
+        },
+        {
+          "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027. - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlV5ZmZpT3d4MnE1NVY5ZU1WTjgtckhURTV6azRqdHRQUTduRXBhRWVIOWVXdm9OTlVJV3J4WkdvYzN4bkJteUtNY0RsM2x3ZEJGWU56bmZoQ0wtYUhNVnRVTXdjUFZTUWtFMXhXU2tyWkZNNEdGeFdEYjZ3a2tDcXhEOU56dw?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 23:20:00 GMT",
+          "source": "Nasdaq",
+          "description": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027. Nasdaq"
         },
         {
           "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That - Yahoo Finance",
@@ -55,13 +62,6 @@
           "description": "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software Investor's Business Daily"
         },
         {
-          "title": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software - Morningstar",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSG1GXzhnRHplamtyaGM5WHhZdFVKY0tCNXBQRVpTWXJXY0FPUGRnUXUzc0pDUXhPR0dha2JsekRhM2d3bUo2VUhJX1NBZnZHcURsd2pBa3FScmkwczI5ZTh2aHpBZWR1VTBjTEE5TEhhTjNJbWt1T25vcktEemM1U2UxaDFJMHRiaTd5Sk1oYVJLczNBblNV?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 09:53:53 GMT",
-          "source": "Morningstar",
-          "description": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software Morningstar"
-        },
-        {
           "title": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRllvc1dreXNLdXdrZy1Hd1JwUU85VWZvM1lUSU5rUFVBVUp3NmdsUWI0VDh5TFozQ2QwYXFhRllzamZMX21JWVRVT3c2aVl6MnZ4WUpDWFZpZTFfU3Fxb09PRV9oM2hZNVlDSTNlcF91eTlpWmJtTnFIODd6MUc4LUhnQnZhQnV0OXMxdWhsNnQwRXJ4THY4Tk5xYkpiZFJZR0RiYjNiM29nXzhyUTMwOW0tVWJfZERFODZ2RW9HQTFvbldVOXZ0S19XTGJrMG0waDF1WVNsNGEyNnkzaHFYMkZyb1ZhRGNnY2xrVFYwN1J5SzVxbDNVbzdIM19rMWlPTTR5dWZHNDQ0UDN5VWsyOW5MYnRXdUNYMkt3RERQN2hKUzF6RzJWdXhUMUJ0UWtxSHZlT1JMR1JmZy1wVmJ1SGNydU95YzBW?oc=5",
           "pubDate": "Wed, 16 Dec 2026 20:49:30 GMT",
@@ -76,18 +76,18 @@
           "description": "Tesla: This Could Get Ugly (NASDAQ:TSLA) Seeking Alpha"
         },
         {
-          "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027. - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONlV5ZmZpT3d4MnE1NVY5ZU1WTjgtckhURTV6azRqdHRQUTduRXBhRWVIOWVXdm9OTlVJV3J4WkdvYzN4bkJteUtNY0RsM2x3ZEJGWU56bmZoQ0wtYUhNVnRVTXdjUFZTUWtFMXhXU2tyWkZNNEdGeFdEYjZ3a2tDcXhEOU56dw?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 23:20:00 GMT",
+          "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEhkeWNOQ211bTdsMjlfc1RnX191NVJtY29zckNsc0lqY1ZMTlhJc0pidmxQbXc3aVpHVC1qSHZoTTBSdzRLMUFaMGhLMFZ2ZnpPNjBRVVUzSHlOMWZnSkRpdzFtLU1XTVZIeTI4bnBmODJTWXo1cEZFc0l5UEMxVmFrSkdFQ2FvcU1RNGY1NE54S1U?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 11:20:00 GMT",
           "source": "Nasdaq",
-          "description": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027. Nasdaq"
+          "description": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? Nasdaq"
         },
         {
-          "title": "Tesla (TSLA) Gains As Market Dips: What You Should Know - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0poZlRXbzZ4TGF4UktBREp5X19uUjRZM2Z2bVktclN4N2VtTWJsSEhFelRUMHlJYS1SVFV4ZmNXRGp2UDRHM1RFb0JLVG5rZi00WTRnRkJJd1FfcXR5Z1pMSTcyZTFTbmVLVWczOEhvR1hESmpYSlFMVlVyTjh1MElOYnJXazJfQ0RibGRDdUhNbW94dWdkZw?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 21:45:04 GMT",
+          "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGRpUUdKNF8tc1psNW9xUGZwVzV3OTE4LXFlTmw1d0t2MlVlYnNib0EtSUR2N0JTRmNiYVUyX0M1SmdlT0tGSDd0Vjc4dXBMd3pUWDBFRHhlbmJJcHdfUC1CVjlFOUsyYXljSDdJMlBOY1UxNXVUQjVWbWF4VjJxT2NjYWtYdkNBMDZWTEJ1RmJmZnNxX1oxQ0Y3QQ?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 11:20:02 GMT",
           "source": "Yahoo Finance",
-          "description": "Tesla (TSLA) Gains As Market Dips: What You Should Know Yahoo Finance"
+          "description": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? Yahoo Finance"
         },
         {
           "title": "Tesla Trades at About 200 Times Earnings and Just Lost Its Takeover Premium. Here's the Price at Which I'd Finally Buy. - The Motley Fool",
@@ -125,11 +125,11 @@
           "description": "TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027? Nasdaq"
         },
         {
-          "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGRpUUdKNF8tc1psNW9xUGZwVzV3OTE4LXFlTmw1d0t2MlVlYnNib0EtSUR2N0JTRmNiYVUyX0M1SmdlT0tGSDd0Vjc4dXBMd3pUWDBFRHhlbmJJcHdfUC1CVjlFOUsyYXljSDdJMlBOY1UxNXVUQjVWbWF4VjJxT2NjYWtYdkNBMDZWTEJ1RmJmZnNxX1oxQ0Y3QQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 11:20:02 GMT",
-          "source": "Yahoo Finance",
-          "description": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? Yahoo Finance"
+          "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVpUVG1sZWU2WmhVbUl2TVNNSHFjUzV1ZTVtalRIX2d5SzE2TTZ1eDdhQWpSeEduekJMTWV3RExsQUxPOVlBQ0NpS0ZWRlk4aHBCNEZDZy05d184NjFfNDRHTkNMWWZJQ0NHRjZoSXJNNkgwVG5od2tnUUxfY3UzVm9JOVliQ04weEtMRUxUMTQ5R2pNYXQxMU5BVWRUX1NVbkJ6WDQwcXNEQjlfcGRLVlZHZVlDRldUT2V5MUlfcVNlRFRjRGc?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 12:32:00 GMT",
+          "source": "24/7 Wall St.",
+          "description": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars 24/7 Wall St."
         },
         {
           "title": "Bill Ackman Holds Uber Through a 29% Slide—Why George Soros Just Bailed - 24/7 Wall St.",
@@ -146,25 +146,25 @@
           "description": "Cathie Wood's ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders 24/7 Wall St."
         },
         {
-          "title": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVDREVUlWSk9MOHpWYUQwNmJPVlp1S05DOTR1VEo3VU1KOHFiUWtjbGFFZlZJUVJGVTVpOXhWZjdENEdGSjE5YXZsYWF4dmxPdkNKSnhBZjdRMGVqQW90alYwTVFhcHk5bUlYaERjZXpQa2NhMENTV2ZJcFVjaV9zR0NOaVZCMmtDT2JRM2NydW9hcWhMeFJV?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 12:15:00 GMT",
-          "source": "24/7 Wall St.",
-          "description": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet 24/7 Wall St."
-        },
-        {
-          "title": "Tesla Stock (TSLA) Rises 0.4% to $349.17 (Dec 11) - Gotrade",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwSXdLajVuanlVLTdJVmJfUjB6U1Z0cmxvdEdSNFpubGlUZEo5eVhnNXdtVnZaVERSZ2J0QjFMbWFNT2ppUlZ2R2hOeENidlVRUXQ5NXYzUm15NkhYWXFXUGlkWU5NVTh3SEJnYS1ybElRaHE1UmpDWmgyTWZMRDA?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 03:00:00 GMT",
-          "source": "Gotrade",
-          "description": "Tesla Stock (TSLA) Rises 0.4% to $349.17 (Dec 11) Gotrade"
-        },
-        {
           "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT3ByTndSdEloMS1FSGZENzNoOWZkaVhrR3VGbEIzcTd6M1FNN1l4TmtVUkVrSlpFeFo2bWIxeXNGVkxnZ2pyUEoxVmhwVUxac01kMGR4TjlseV90VWh5bVQydGIyRHFjcFg3b2hnbGhXWVJfc1hLeDNpVnJmdEo4SGlvdWZZZ21Nb2dwSDE3S0JCbkUwajBUX2NNYUdHT1RtS2tLQnFjSmZPOGJzM0h0QnVyeFlvd2dVSTljb29HeWdwQVlfdExNNFpyN1ZBYzAwdXNwTFlhcm8tS19BT0ZSSkdtbHJDU1ZNLVNJaFMyYW8?oc=5",
           "pubDate": "Sun, 20 Dec 2026 15:16:50 GMT",
           "source": "The Globe and Mail",
           "description": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits? The Globe and Mail"
+        },
+        {
+          "title": "TSLA Stock Gains After Elon Musk Extends Cybertruck Run Despite Profit Trade-Off, Citing ‘Sentimentality’ - Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNk1tRms5MXB4NnZKVFFfZlhvN243ZkprX2RiN3RzQjFVazVDTVhYNnhTVk93dmc5dTc4ZmMxTXNMZnpQaGxjY19Zb2VkWmhaQkRpWUNBVkJMZENhVmhDZXl5S0xGU0YySlRUUVNzQVNUd3IyM3BXOC04SmlKR01kbVRlSXB0UGZya0VmUlRoS1Zib01kVTlCd0dWTVdrMGlCOE5qTFU3U0VQY0NWaUNNSUZPUHVtcE1ma3RJMTV5WUl3NTlKOXdKZ093MnJ2S0ZXZmtZTXJweG83WGZOS2VZSWF6bTY0WjRxWG5WNWFRanBSUmlH?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 15:00:08 GMT",
+          "source": "Stocktwits",
+          "description": "TSLA Stock Gains After Elon Musk Extends Cybertruck Run Despite Profit Trade-Off, Citing ‘Sentimentality’ Stocktwits"
+        },
+        {
+          "title": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVDREVUlWSk9MOHpWYUQwNmJPVlp1S05DOTR1VEo3VU1KOHFiUWtjbGFFZlZJUVJGVTVpOXhWZjdENEdGSjE5YXZsYWF4dmxPdkNKSnhBZjdRMGVqQW90alYwTVFhcHk5bUlYaERjZXpQa2NhMENTV2ZJcFVjaV9zR0NOaVZCMmtDT2JRM2NydW9hcWhMeFJV?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 12:15:00 GMT",
+          "source": "24/7 Wall St.",
+          "description": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet 24/7 Wall St."
         },
         {
           "title": "Tesla Stock Soars to 140x Earnings: Five Hurdles for the EV Giant to Clear - BigGo Finance",
@@ -237,6 +237,13 @@
           "description": "Tesla (TSLA) AI Stock Analysis & Price Target TipRanks"
         },
         {
+          "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTWQ0U1NTZFgxME1KV25BM05qUGV2RllSbjhWUVVsckF4NC1qeVVIOV9wYmgtNTRpb0ZTQTlBT21zWDdxNTEwa3NxYmhZUkpTd2JycjFLd1VJT1h6QUl0QXBHNkxnbS1DRXJxNGZha3pJLTFTeGhwRlQ4TkZrVFV6dkNkQ3ZKa0ZaUDZ0SHpocVRpR1Jrck1YRzBiY19ua2prdGxRX0l1YTFRdFMtU0xwZl9BRUkyMG5HSjlsbEplQldEYXpINHl2NWRMTm5BQVpPSlVMTXVQQ0tfaEJ0TkFRTDI5T1ctRV9aMUpFSzhNSkg3cGE4aUVFVzFqVE9QSUp6S0ZCaTk4dTc1bm0wcFVZdlZlejVRdE0?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "source": "TIKR.com",
+          "description": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That TIKR.com"
+        },
+        {
           "title": "Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1? - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQek1JQ1lGQkRmLWxjSGdyWXBwQ3FWWTFsS29mWWJrNVlNMXR2OWstVzQwWDRxbXhhU2xGcHRTN0pia3NUbzQ4aXIwZm0yd0pwaEdRNlBRUU43bUJLQmxGRzZsTU96YWZQRW00TXl0My1uSXIwYks4NXFvcUREWjNKd0hPY19IMzE3T3puODV4R2owODJaRUstWHZmMkw2aFF6U1A4VUFzTEVvUVNETlVUTi1zTGt5S3Vv?oc=5",
           "pubDate": "Fri, 18 Dec 2026 21:22:30 GMT",
@@ -244,11 +251,11 @@
           "description": "Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1? TIKR.com"
         },
         {
-          "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTWQ0U1NTZFgxME1KV25BM05qUGV2RllSbjhWUVVsckF4NC1qeVVIOV9wYmgtNTRpb0ZTQTlBT21zWDdxNTEwa3NxYmhZUkpTd2JycjFLd1VJT1h6QUl0QXBHNkxnbS1DRXJxNGZha3pJLTFTeGhwRlQ4TkZrVFV6dkNkQ3ZKa0ZaUDZ0SHpocVRpR1Jrck1YRzBiY19ua2prdGxRX0l1YTFRdFMtU0xwZl9BRUkyMG5HSjlsbEplQldEYXpINHl2NWRMTm5BQVpPSlVMTXVQQ0tfaEJ0TkFRTDI5T1ctRV9aMUpFSzhNSkg3cGE4aUVFVzFqVE9QSUp6S0ZCaTk4dTc1bm0wcFVZdlZlejVRdE0?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More? - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNmotVXlFaU80RWc1cHNfR19rV2Jxd2w0Q1pGcTd5akp4bXhRUXRYUy1yV3JFVzhKZ2FrN3NtbUZ5MFlnc1JIeVlKbEkta2tJY19UMVo3RFRqS244SFdRdXpnckc5b3hEemdSeFlydHNuVkdla1o5MXROZEVVVm9lQ0lvbEp5SkdCVTNQem11dzc0Nlg0ZDVkMWpoeE5ROXBEMThLeHhIck1WRFpQOUxrLTlpNEp0dU80Q1FwRUNENXFKTTBkcmMzNUh3?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 14:21:42 GMT",
           "source": "TIKR.com",
-          "description": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That TIKR.com"
+          "description": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More? TIKR.com"
         },
         {
           "title": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside - TIKR.com",
@@ -258,6 +265,20 @@
           "description": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside TIKR.com"
         },
         {
+          "title": "Musk's Fortune Evaporates $130 Billion in a Week as Tesla Suffers Worst Rout in Three Years, SpaceX Falls Below IPO Price - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rU0dMdUsxSXoxcWdtTFM3anBfSmNMRXdOdkVCdlR2RXowUUxjZ0hPT01NVTc0eGEwVEVpRzVNUHg0SFlNVkR3bVZnUlV5cXg3NVYwVm8wSXVhR3pvS2h4NWVtMnRHWGdWQUU5Y0JQZ0tENmFaQlE?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 18:22:16 GMT",
+          "source": "BigGo Finance",
+          "description": "Musk's Fortune Evaporates $130 Billion in a Week as Tesla Suffers Worst Rout in Three Years, SpaceX Falls Below IPO Price BigGo Finance"
+        },
+        {
+          "title": "Tesla Stock And EV Battery Leaders Facing New US China Trade Questions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTV2bVlDVHIxeXUtUGVEMnJwS0pBYU1jMVFDWFJHZW4zWUFwaGFXaVowdmQ5cUpTZlc2S1JvME9faE14NEE2WmdDYXdsRXplNGFtZlphdDg2dVZUcXpRb0FWazJMcUd6amQ1WlpqLXBlMWRZSXl2NWcyVUJ0SHplN3hmNjZHMTJ2M044Wkc1UkhNMVdZOU9adEFwQ0lSaTFmUmJYZHBIblhwdTR5VTEtaUhZMUliTlFOTFQ1bHBmbVkyRWFmbUl1My1QaHJCdnN2LXg0TmV30gHbAUFVX3lxTFB4eVZnSGhfWU4xVzEtUVM4a1JhbE0xYzVKenE3OUoyckZSb2VRbFpCNER3RFZ1TUEtd1BVblUwYWN4MGdXWEhnTTBqc2NDcFIwVmJWX1JjVThjZWs2emlWQ1NGU1JoTHlzNDhnbVZyRHVncExvcEI5bmhIUWQ5a3JpUkJfUVc3cXN5OEI4alRCODR0ZTFuNUtGNGtKU3poTnNVWklZSHMtLTl5LUpOWVM2QTdsd3JTejM0QmVqVzdYLWtMSzVsLWRiSHZjbDkzeDVyMVZrN1BQQndPbw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:12:03 GMT",
+          "source": "Simply Wall St",
+          "description": "Tesla Stock And EV Battery Leaders Facing New US China Trade Questions Simply Wall St"
+        },
+        {
           "title": "Tesla Stock (NASDAQ:TSLA) Gains Despite Growing Threat from Rivian - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWFaN1cyT1JKaDZWQkVvaVZIWUhmZWQxMlFSZDI1bXhKeXRzWDB2RkJqVHNfNG9DNFJpTjhoVjFCWi1IUXJ3eE9aT3VMOXR0R3d5bHZvVF9kR2RUYWJVTWc1Um1FcnQwX1hNRXRCVzRIdVlSdlF1SWdjTXZIXzNDYVQyVnVBQ0hZMGdkTGVMRmRZMWFCa2pvaA?oc=5",
           "pubDate": "Fri, 18 Dec 2026 17:43:16 GMT",
@@ -265,18 +286,18 @@
           "description": "Tesla Stock (NASDAQ:TSLA) Gains Despite Growing Threat from Rivian TipRanks"
         },
         {
-          "title": "Tesla Shares Jump 6% as China FSD Subscription Listing, Miami Robotaxi Launch Lift Sentiment - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wMkFkbnBtSDdRUW9LVUNzUDQ1R1M1S3VfbUpnVy01aFBsN3JJbjN0SXk0NWlnSnVOQTZhSDdRcFl2MGFCbHdkY0FPUTg0LTFsbXpieDFqWGlCWWd5eXhZd0VqUGl3Wm5MQ2N3aDVRWnFpUG42NGc?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 18:55:00 GMT",
-          "source": "BigGo Finance",
-          "description": "Tesla Shares Jump 6% as China FSD Subscription Listing, Miami Robotaxi Launch Lift Sentiment BigGo Finance"
-        },
-        {
           "title": "Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2QySThTWFk2U1ZyRm5ZWmd1VkJxVWNaS0p1WEVrQTdkWEFiLU56emdhd3BoX1p3c1NrUUpLSHR4aExva2VLblRHLW84NGgwSFkxRVltS1d6ZWdUMlNJcUliTHpYXzJrNXFJWlBNaTdOS1ZBdkpLY2MyNmx5YWM1bklGVXhxWlZaNW1KaG1WcnhfM014YVZ5MWNNeTRvRXB6cnViYUdwS3VSYWRQaE5wREJHR09VMlB4OVZ6Vzk1ajZiWHZDTGZv?oc=5",
           "pubDate": "Thu, 17 Dec 2026 17:09:18 GMT",
           "source": "TIKR.com",
           "description": "Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver TIKR.com"
+        },
+        {
+          "title": "Tesla (NASDAQ:TSLA) Stock Gains 4% Today as Tech-Led Rebound Lifts Beaten-Down Shares and Robotaxi News Flow - kalkine.com",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1dMVnRGbXVVSjhWOWJoMFhOalF4VXdacE1tb2Y3M3VrQ3lMZ20yTG9VekFVTVQ3MEhKUldST0x5QmgydHYwdGZyMnJ3TjBOS244Zml1YmRsVndFQ3BaV0twLTQzMGY0TFlWeF8waE1QY2VkaTdWZXVra0lHUHpMWkxQYl82NGVqamxJM2h1Wm5MZXppQVIzalB0WF8xWDgzODRpRnZVYXg1V21fRmctNTc1TnJUQXBNR2U5X0xBekItQ3N6bzhLYXV0dm9jSG5TRXNYaw?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 19:25:00 GMT",
+          "source": "kalkine.com",
+          "description": "Tesla (NASDAQ:TSLA) Stock Gains 4% Today as Tech-Led Rebound Lifts Beaten-Down Shares and Robotaxi News Flow kalkine.com"
         },
         {
           "title": "2030 Tesla Stock Price Forecast: Can TSLA Reach $1,000? - TradingKey",
@@ -298,6 +319,13 @@
           "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
           "source": "TIKR.com",
           "description": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention TIKR.com"
+        },
+        {
+          "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap” - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWVNcnp1dS1zRW0yaFZjbHRzb2d6Ry0tNW51VktEMFpkUzJfZF90cEZDWmJRZmtZU0xVcXVzbnR4cmpPT3dPbmdiMXpqTTVXcHUtMmY5amRRYnR1SlAtb3JINGJNV3RjSXJnMnZPel9mX0MwRE1GTC1zZ0ZyblM3SWgtQTZzY3BoM1RCZHRva2FBVzNwbzFLMXJUVmhqWWQ5SURVSjdETDhNU2hlOGlRMG0xRQ?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "source": "TIKR.com",
+          "description": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap” TIKR.com"
         },
         {
           "title": "Intel Stock Price Prediction: Can INTC Hold $94 Before Q2 Earnings? - TradingKey",
@@ -326,18 +354,11 @@
           "pubDate": "Sun, 20 Dec 2026 05:47:08 GMT",
           "source": "JournalArta",
           "description": "Tesla jumps 4.6% ahead of first 2027 delivery report JournalArta"
-        },
-        {
-          "title": "Tesla (TSLA) Stock Price, News & Forecasts - blockchain.news",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xSzQxRUQ3YXRFbk9uOGpaVmhKOFZCNFBXdWlPTEhWcGVreWdISHVPZm1mT2kwc3VUNVBPTlF5WGk2Q2NsLXl4NVBJRQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-          "source": "blockchain.news",
-          "description": "Tesla (TSLA) Stock Price, News & Forecasts blockchain.news"
         }
       ]
     },
     "bitcoin": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance",
@@ -368,6 +389,13 @@
           "description": "Crypto Market Update: S&P Gives Ethereum Top Blockchain Risk Score Nasdaq"
         },
         {
+          "title": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFFFSXBqT2NUNzd2UzJvemtmNF9wdW9FYnY5Si1ySFNFUWtGdzBvYnk5cXBZVHJKNGN2a05xSF9OTkFkdWh1NjNFWm14dmp6ZWhXUmhrOExqUlQxU1kyQ1pobm1vN3pUWWZoSFRMcEJ5U0NTZFJEN3pxTWl3b0RGanRqZ255VVRWSE0tOGNXblpZblNXWEJucHhxeTRDSFlXSVc3RzVqZlpfVmVrWUhWanN6Zw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 02:09:54 GMT",
+          "source": "Benzinga",
+          "description": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar Benzinga"
+        },
+        {
           "title": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears - Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5",
           "pubDate": "Thu, 17 Dec 2026 19:06:31 GMT",
@@ -375,11 +403,11 @@
           "description": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears Bloomberg.com"
         },
         {
-          "title": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFFFSXBqT2NUNzd2UzJvemtmNF9wdW9FYnY5Si1ySFNFUWtGdzBvYnk5cXBZVHJKNGN2a05xSF9OTkFkdWh1NjNFWm14dmp6ZWhXUmhrOExqUlQxU1kyQ1pobm1vN3pUWWZoSFRMcEJ5U0NTZFJEN3pxTWl3b0RGanRqZ255VVRWSE0tOGNXblpZblNXWEJucHhxeTRDSFlXSVc3RzVqZlpfVmVrWUhWanN6Zw?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 02:09:54 GMT",
-          "source": "Benzinga",
-          "description": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar Benzinga"
+          "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTC1lQ19Hd185TTRtR3lhYUY3T1JxbHhsTlliWERUNTNJNTRyS1lSM2dqNWZmQ0YyODUtZnJVVDZsVl9nRU1pOGVqV3EzMkhGREh2dFJMcWc1bE1tVGtHdzNaWk0ycWxkSTZza3FSd3RUUVZYYUl3NWNGNEZPQjU4djNsckI?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 17:05:00 GMT",
+          "source": "Investing News Network",
+          "description": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights Investing News Network"
         },
         {
           "title": "Ethereum and Solana Handle Billions in Activity. How Much Value Reaches ETH and SOL? - 24/7 Wall St.",
@@ -389,18 +417,18 @@
           "description": "Ethereum and Solana Handle Billions in Activity. How Much Value Reaches ETH and SOL? 24/7 Wall St."
         },
         {
+          "title": "Bitcoin, Ethereum rally up to 4% as crypto markets rebound; analysts flag more hurdles - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVnFVSW9sZDVueXYwOFFnOGROeEhWT3FZN2gwVHNfLU1YVFJEdXZONk5pTnhGX2cwcGJDWTduLUlHemdSak03c1k3SzZWZ21jb2VkU3RRYTJqYVVuX3dyOEtkSXQzNVdwQjM3Xy1GQUpWQThrc3pQZXRoLUt6eGxzRjE4azBheEczemhJQ2lTOXBrU0ZmSW9UQ3JQbVltSF84M1p5djh4V3hTTGI0VEdLbGNDWi1MSmpPYlNKME8tN2dZWFo2NmN3blEtcXZBTXhJcjJEMk9yekFpeXpIMk90RTZ0TEd4aGhWU0h4UWFOOXlpX0kyRFJDVGlXc3pQajFOOU440gGIAkFVX3lxTFB2d2d0NW8zUDBya0YzMmdyQUlRMkdGSlRXbWgwN253UjZ3YTI1WHNCZTVNc0o5cmpkRGsyTGZjOTQ2WlpWUWFiOFJydjA4cXd4U3dMa3BZM1haNFRJSWpKYXR0aE1aVDZpYktIWHN1c3dlLWIyT1NyUEswZHBlN1ZkQXQ3eVRBaXVKbEFTYzRmS3VRam5BcHEydWNjLXcxYk5SNUJyS05ERGhlMXpnaG54d210NDdiMHdsdWhITExxN0h5TTlfUmZZa1R6Sk14WlhRdm1CNUxfWTVuc3pDS3QxXzJXUmZkWC1CS2N2UjlDaV95cDJfeU1Fb2VSNS1Fa2JNR2pVRzZYbg?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 14:56:07 GMT",
+          "source": "The Economic Times",
+          "description": "Bitcoin, Ethereum rally up to 4% as crypto markets rebound; analysts flag more hurdles The Economic Times"
+        },
+        {
           "title": "Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily - CoinDesk",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5",
           "pubDate": "Wed, 16 Dec 2026 12:21:44 GMT",
           "source": "CoinDesk",
           "description": "Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily CoinDesk"
-        },
-        {
-          "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 22:02:00 GMT",
-          "source": "Nasdaq",
-          "description": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar Nasdaq"
         },
         {
           "title": "Tether Overtakes Ethereum To Become Second Biggest Crypto - Yahoo Finance",
@@ -417,11 +445,11 @@
           "description": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks Benzinga"
         },
         {
-          "title": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwMXFmdVFMekROSGJNRGdwbTcweGozU3R2UV9Ddm9CRDdDZThTeVpsaVQzTmVLTEJYd1l1Ump3d3FxZkc4dnY4QVJiQVdIZ0dkelhLdTZ6VkRkam5VTnhJa1pHRE9pdUw5c2JtQ2hVSm5sUmlacGlvMnVHVU1BcDJSeWxHRUJ6RUdxX2ZJZ1VEVkxwUWJqLVg2aU9PWU5XUUxIcElKR0pvLXNSTm5MQWl6bDF2ZWRCZ2RDRW1Hcw?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 01:11:00 GMT",
+          "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVBUaGtiVmxWcGdzRGlaMkRGLW5uWjYxcEY5RmhKZHQxQ1EtMnVoSUdzeW1IZnNwMVl0Ym96MVpVcXBNbkpzdUhmTEpRT2pJZHJmbnBFQk1rc3dGeV82cmVXbXI1UHdTLWhVZ19hcUdDczlPNW1rNEVPeWY1cHZJVF9tckppemJrVE93ZnFJT3lLdm9NLU5fclF0ejdEbzVHRHE4S2dnbUxqWUVDNUFDZ0ZKaUtQcjB0ZVZJRzVBTkY4VEpQOE9FdkFVdVhjZDFMc1laU05R?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 23:19:00 GMT",
           "source": "24/7 Wall St.",
-          "description": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today 24/7 Wall St."
+          "description": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? 24/7 Wall St."
         },
         {
           "title": "For the first time in three years, bitcoin is falling harder than other coins - CoinDesk",
@@ -431,11 +459,11 @@
           "description": "For the first time in three years, bitcoin is falling harder than other coins CoinDesk"
         },
         {
-          "title": "If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGtRLTN4aWNYMWRVT19EREVnY0FhSnNBOWU2QkJwY0wtZHBPdHpwUlBXbms5Q09QOFRZOU50NGExNFh3WmVKYnJsVi1mbU95UDBRZFVIZUx1cGwtNjdtX3ozejJrd1pqOUJsLURQb2sxQUh2RjJIako1YU5uYlAtSHFsTEJiSFdDdGxCSTBwQQ?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 11:25:00 GMT",
-          "source": "Nasdaq",
-          "description": "If History Is Any Guide, This Cryptocurrency Is About to Go Parabolic Nasdaq"
+          "title": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGFkSXZibFlUbERBeG5uWnJfQXk3VTU3YkpyX0dTcFVEQ1ZuSHYxR09xOGdZX0xJLU84elNtSGxrUHktTWNOTTA4LVl4QkdQdzJMOXVmX2ZOMUhmcnM4ZEIwT3I5dmsybk1tZGhUN3MzTV9hZ2hwMmZGYVpwWTc5V21EbTdSNUZVLUdfaUZ2Q0MtMWdwRUE?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 22:42:39 GMT",
+          "source": "Yahoo Finance",
+          "description": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails Yahoo Finance"
         },
         {
           "title": "Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto - Benzinga",
@@ -445,11 +473,11 @@
           "description": "Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto Benzinga"
         },
         {
-          "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNzFzRnJEZVVvcl84bFFNTEpPSjBzNTRrdmZ1dU84YkRWV0hhUUZqcWtMQ0dDVDZzbS15OC1QNEJYY0p4Mk9EUk1qMEhSb1d6OFp6RFBVczNULWhuRXowZDVrX1lyZHJzaklGSlZUY216TXI3LVhQM2JRdngzU1Brem5SbFFzVjVjNlpLMm5BeFE3RUVOR0VZOEhOZ3ktMU82UjNuY1RNVXNJdTZvRGNDSWV2QWxIV0ozZEtTcHZjSlBMdEh4SmtBVVgxbEVXTkNKUWlRNHdCS0RTYlRfU1hya21Tb2piRFVPVWxXX0lYeXppc0J3SGpoNHYwbkxfV1N3cmQ3V09RNU1KTW1qVlNONw?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 21:42:35 GMT",
-          "source": "The Motley Fool",
-          "description": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar The Motley Fool"
+          "title": "Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRG91Z2wxSlZ0aFlOSmpkZGZrU183c0VheG5Jb2xMc0tUdk5ORzlGUFBCYVozM1VkTjZNSW1UckVEc3hUVkdhZEwxRFVpX2pSVG92Q3NfbXA4X3R1d1BmUTN5VUY3ZjRIMWdJZ0FBb2tFdFp5dENrNFJjLVdkR0N2QVdWX05fSm1iV1Q0dk1STFI4X3BXc185VE03WnV4d2JqelVwTkM5UFJiYUFva0s1NTFQREJrRE1DU1BReGJPUUhtNTk2WjIxUzhlWTY1RUlXN1RnSmlEaVk?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 21:32:00 GMT",
+          "source": "24/7 Wall St.",
+          "description": "Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? 24/7 Wall St."
         },
         {
           "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters - CoinDesk",
@@ -459,55 +487,6 @@
           "description": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters CoinDesk"
         },
         {
-          "title": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlZKcGNRV2hvWUExYlV6MWNkb1VIeUZDamVwdDh3VWFoS2xFdlZBQzdPeDNJZ2cwVGFfelJnQjdkNFRwbk1lSGJhWU13dXl3X0FoRXNQRWlaY3Fob2p6N0R2TzVxNXV5cEJtYWZVU0FwQUE1SGM2dm9XaFRUclRCYUk1TU54bXR4S0R5UHpxQlRoZlFWS0M3ZG5QYTROM2hLV1pSU04wTWNEYVVsVUdRcWh5TmZqd2dodnZ1U2hrbmlrNUVBS2c?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 22:22:39 GMT",
-          "source": "The Motley Fool",
-          "description": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails The Motley Fool"
-        },
-        {
-          "title": "2026 market review: AI boom and bust, bitcoin's collapse and the dollar's resurgence - CoinDesk",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOTBjcHhSYlJ4eFBJdW5TT1hSUl80cXVkTUlTVlY4UlhxMWtRd2xsbGhXcUlHdEMtUUpxQ2U5ekhEQlZ3SURydFFKOUxVdzAxbmZBNEpBT2RFR016Z2U1NjBST2xFZzdFNFpLMk4wN25nTllkQ000RURoR2JpQzlWQ3VzNGh2TERNUkE1aUM2N0szZ1lwWnlNMUw5YjZRemJsQ1VrTnc3RV9Zdw?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 16:01:47 GMT",
-          "source": "CoinDesk",
-          "description": "2026 market review: AI boom and bust, bitcoin's collapse and the dollar's resurgence CoinDesk"
-        },
-        {
-          "title": "Bitcoin, Ethereum rally up to 4% as crypto markets rebound; analysts flag more hurdles - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVnFVSW9sZDVueXYwOFFnOGROeEhWT3FZN2gwVHNfLU1YVFJEdXZONk5pTnhGX2cwcGJDWTduLUlHemdSak03c1k3SzZWZ21jb2VkU3RRYTJqYVVuX3dyOEtkSXQzNVdwQjM3Xy1GQUpWQThrc3pQZXRoLUt6eGxzRjE4azBheEczemhJQ2lTOXBrU0ZmSW9UQ3JQbVltSF84M1p5djh4V3hTTGI0VEdLbGNDWi1MSmpPYlNKME8tN2dZWFo2NmN3blEtcXZBTXhJcjJEMk9yekFpeXpIMk90RTZ0TEd4aGhWU0h4UWFOOXlpX0kyRFJDVGlXc3pQajFOOU440gGIAkFVX3lxTFB2d2d0NW8zUDBya0YzMmdyQUlRMkdGSlRXbWgwN253UjZ3YTI1WHNCZTVNc0o5cmpkRGsyTGZjOTQ2WlpWUWFiOFJydjA4cXd4U3dMa3BZM1haNFRJSWpKYXR0aE1aVDZpYktIWHN1c3dlLWIyT1NyUEswZHBlN1ZkQXQ3eVRBaXVKbEFTYzRmS3VRam5BcHEydWNjLXcxYk5SNUJyS05ERGhlMXpnaG54d210NDdiMHdsdWhITExxN0h5TTlfUmZZa1R6Sk14WlhRdm1CNUxfWTVuc3pDS3QxXzJXUmZkWC1CS2N2UjlDaV95cDJfeU1Fb2VSNS1Fa2JNR2pVRzZYbg?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 14:56:07 GMT",
-          "source": "The Economic Times",
-          "description": "Bitcoin, Ethereum rally up to 4% as crypto markets rebound; analysts flag more hurdles The Economic Times"
-        },
-        {
-          "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVBUaGtiVmxWcGdzRGlaMkRGLW5uWjYxcEY5RmhKZHQxQ1EtMnVoSUdzeW1IZnNwMVl0Ym96MVpVcXBNbkpzdUhmTEpRT2pJZHJmbnBFQk1rc3dGeV82cmVXbXI1UHdTLWhVZ19hcUdDczlPNW1rNEVPeWY1cHZJVF9tckppemJrVE93ZnFJT3lLdm9NLU5fclF0ejdEbzVHRHE4S2dnbUxqWUVDNUFDZ0ZKaUtQcjB0ZVZJRzVBTkY4VEpQOE9FdkFVdVhjZDFMc1laU05R?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 23:19:00 GMT",
-          "source": "24/7 Wall St.",
-          "description": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? 24/7 Wall St."
-        },
-        {
-          "title": "Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRG91Z2wxSlZ0aFlOSmpkZGZrU183c0VheG5Jb2xMc0tUdk5ORzlGUFBCYVozM1VkTjZNSW1UckVEc3hUVkdhZEwxRFVpX2pSVG92Q3NfbXA4X3R1d1BmUTN5VUY3ZjRIMWdJZ0FBb2tFdFp5dENrNFJjLVdkR0N2QVdWX05fSm1iV1Q0dk1STFI4X3BXc185VE03WnV4d2JqelVwTkM5UFJiYUFva0s1NTFQREJrRE1DU1BReGJPUUhtNTk2WjIxUzhlWTY1RUlXN1RnSmlEaVk?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 21:32:00 GMT",
-          "source": "24/7 Wall St.",
-          "description": "Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? 24/7 Wall St."
-        },
-        {
-          "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations - CoinDesk",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 00:22:00 GMT",
-          "source": "CoinDesk",
-          "description": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations CoinDesk"
-        },
-        {
-          "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 02:08:47 GMT",
-          "source": "Benzinga",
-          "description": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could Benzinga"
-        },
-        {
           "title": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vaTQ3dmRzRDliZ25GQjRIeW1CY2NJRlhfRUJSalUxNmNyWnRYREhVd1N5Q2ZVdXR5Vy16aHVKaG1WU1duS0ZEWk96RmVMaUVLa0hNSkg3LVVuMVRJWnhjeWFVVQ?oc=5",
           "pubDate": "Thu, 17 Dec 2026 21:03:00 GMT",
@@ -515,11 +494,11 @@
           "description": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% BeInCrypto"
         },
         {
-          "title": "Strategy (MSTR) news: Paying the price for over-issuance of STRC - CoinDesk",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWi1qWEpsWUJ1RjV0ZXhsY1ZXVlFxdEh5ZlJPTjBLQkZaT0UwRU5zMjRUYUIwYk5HcW1PdXY5OW0zRVY4RFNiYlVVVmxkYkt2QldJeTF0eEtaMEpLeW90bE1jVU1tMUZrSU9Gc0hYNVVQenNiamFuLWwzemdadkdrNGx3c1dyN2R1bFhsbks0eUloS1dxZm00VWxCNmlzaUFIUHJrMWNnR0t2Zw?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 15:31:12 GMT",
-          "source": "CoinDesk",
-          "description": "Strategy (MSTR) news: Paying the price for over-issuance of STRC CoinDesk"
+          "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPMlNzdWI3U3o5Y2FNX250S09DT0JHSTlfOFBoYnRTLUV1Z2JIRWtyTFkxM3lrTEY0eEIwQ2Zyd0ZkMnRBNFhxcFdGdmkxeG1QYkNaRldENVhISFlVN0pEa3huQW9JVlgwNUNEQ0pmaDBfQzBHWmZPd2N0Rzl3RUpKTzVPRjZLOEF3VURSMDdmMUVNZGxRREdsZ1Q1UUVRUGlRbFIyS0VHUUxyS19JUE4xTzdxNnc3QlBJd2FRRWViV2VxVmtjUHB4YkhmdGFGRHhmQ2cxdHRMMy1LeTNpbG9GVlA2UFFoSDU4Vk1NU2xERTZhNWN2OS1pcGZkZk5JQVJwN084OXQ5NDJxNlU5dzRBOU1PVFZ1bWkzUWFqay1XbmVqcDB3SXBNMnpJcUhUUlU?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "source": "The Globe and Mail",
+          "description": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar The Globe and Mail"
         },
         {
           "title": "Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst - Benzinga",
@@ -557,13 +536,6 @@
           "description": "What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity TradingView"
         },
         {
-          "title": "Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjE2RXhBT3Mxb0dZdjJEZ0U2MlhlRm9MUVFWc3htZGdYZG04c3d3MkZRaFhoUE1fQjI4VmhWY1gyV0kzSEQxVWM0Smk5Z2tKSmVjbTNoM3BlSmp1NUJ1UGZNRklEaVhGUVFYNjhtYXB6TEV6WmRRTnVGVFFfTTQ2dQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 06:13:58 GMT",
-          "source": "UkrMedia News",
-          "description": "Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce UkrMedia News"
-        },
-        {
           "title": "Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEMlplN2wwbmsxbEh3UkpIMDRhOFJEaDNXRXRmWnZwQXlULVpFTjBZRjc4NEtTOF9yRHdtNjRna3k2aDVMU2g1eHhVUk5BbWlWTjlwekdnS3BVdGp5NFUwaWE0d1F4NjJrRlc5c01MeTNaNFl5ODJJX090RUg?oc=5",
           "pubDate": "Sun, 20 Dec 2026 11:03:42 GMT",
@@ -576,6 +548,13 @@
           "pubDate": "Wed, 16 Dec 2026 16:55:10 GMT",
           "source": "The Economic Times",
           "description": "Why are Bitcoin, Ethereum and Altcoins crashing today? BTC USD nears $42,000 and ETH USD falls to $1,300 a The Economic Times"
+        },
+        {
+          "title": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 16:08:44 GMT",
+          "source": "Benzinga",
+          "description": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows Benzinga"
         },
         {
           "title": "Why is the crypto market struggling to regain ground? - FXStreet",
@@ -592,13 +571,6 @@
           "description": "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints CoinDesk"
         },
         {
-          "title": "Turkey makes first known arrests over promotion of crypto prediction markets - CoinDesk",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVBNNFdPSUJLNGRQYXBsbC05M2tvTHVicE9CaUZ6NkJrMnh6NVBFNzg3V1JQTmtIU3QwbUFrbjFiZDl0X2Y1bFRub01yZm5LeWN0Wm0tODF2Q0FXNlVoSjBmQWozLXVCcmwtaXhOUFdTazZIc0NIelEtSDB6TGV4RFA2Z3BZWVpSa2IwRW1wVjFzdXI1Q0V3RUpadWdDYjdSajFDc29wRERzMHdDXzVuNk5ldVJyM29qcjdKdGtn?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 15:10:56 GMT",
-          "source": "CoinDesk",
-          "description": "Turkey makes first known arrests over promotion of crypto prediction markets CoinDesk"
-        },
-        {
           "title": "Crypto sell-off deepens: Bitcoin tumbles 4%, ETH sheds 2% amid ETF outflows and macroeconomic jitters - The Economic Times",
           "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTjl3NGN0TlExRHRLUGpsY3RVYV9JZW41a3p5WDdvUGlQQmllWTkzM1ZDZjRsbkgtVmVmUGhEX1JvZ3ZxUnEzWU1xT0Vkc3c4Y21HSGx4YkEtdmkxVTd1bXpVQWhNM0MyS3VqbWpIeWNrMGJ3cUtmejdsVkhfZl9BR1pqckpsc0JOZzJvR1VFaEtwTUtPdVAtNldwRmVXVEFaMkVpLUpKSmhfUkcyZVFtejl6a0VDbU9tRk1uR2t3eVczNE5vakRMQlAwU3U0VnZ3YTNRcmF6TndpOGN4ZHNuYWxQUktwQjNsTmJFdUZ3WUpOd1hmM1lFUUtNeWpaQnNheGdWZmYyclB0UVJyTkVzZ1VfWEhMQdIBmwJBVV95cUxQbzNRSXp2MTRVdTJjR0lfT3FmMS15bFhUdzNNejZ6TllMN1hnOEV3WVNnei0yQjg2RkJKdTJyaERSWWNSTkJfaHQyZlB4ZmtPblpxTFByRWRGVXE3eVBielNEa1RUcUpCS2xvS2NHcGYwZDI1Ml9kVzRCdklOT2lzTXg4NXk0T2NROEZwUmZkd3BPZEcxS2t6cTFudjZRb0ROcml4WHVlZkdJeFUzSXZtWTk4R3NwN1pIZXJWOGJPcXZ4OW11WEZGMWYwMWNaRGNLYng0X0dqVlgzREdYYXJYOHJTVU94X1gtM3hWbzNQTzZlZ0Rqek45OWh6RDhaR3hHekdJOUk3T2g1SHZQbXotZGZDQ1hjdldNdXlR?oc=5",
           "pubDate": "Wed, 16 Dec 2026 15:11:33 GMT",
@@ -606,11 +578,18 @@
           "description": "Crypto sell-off deepens: Bitcoin tumbles 4%, ETH sheds 2% amid ETF outflows and macroeconomic jitters The Economic Times"
         },
         {
-          "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 - CoinDesk",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWXRSa0JUWXRvallSVWRaR19GLXg5TkNabEYzaDdpbGk5UkI2c0kxQS12NEZDQmg3NzgxX0VJMlItaDZoYWd0c1diX0M3VUZYak5vSmw2azhvZ3dHRF9UZ2VJUjdnempNbExzNTh2OTVwMDJmWXlCejdwcEhIdTVpOXhGQ0JYU0RnLVNKNV90eExtMWQ4cEROWU1Pam9UTEdBTkUzT0VmMDNYOTJIUGRONTJjVlNIaG5vTlFZUC1PX0RpZEVx?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 13:58:40 GMT",
+          "title": "Turkey makes first known arrests over promotion of crypto prediction markets - CoinDesk",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVBNNFdPSUJLNGRQYXBsbC05M2tvTHVicE9CaUZ6NkJrMnh6NVBFNzg3V1JQTmtIU3QwbUFrbjFiZDl0X2Y1bFRub01yZm5LeWN0Wm0tODF2Q0FXNlVoSjBmQWozLXVCcmwtaXhOUFdTazZIc0NIelEtSDB6TGV4RFA2Z3BZWVpSa2IwRW1wVjFzdXI1Q0V3RUpadWdDYjdSajFDc29wRERzMHdDXzVuNk5ldVJyM29qcjdKdGtn?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 15:10:56 GMT",
           "source": "CoinDesk",
-          "description": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 CoinDesk"
+          "description": "Turkey makes first known arrests over promotion of crypto prediction markets CoinDesk"
+        },
+        {
+          "title": "Zcash Just Added Opt-In Quantum Protection Before Bitcoin. How Far Behind Is BTC? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQVZFNGQ5eXZDd3BrMUhGM1FEU0stMVRoVzJLR2tWX0tRdXB1XzhJWmpzcjNOb3RoOFNaSmJpWko2YkdyWjBYcUxkbzRBRGtRN3hqWjcyR0F1S2hTN2FOMTZ6LUdOcXZSSEg2RkNobWMtbnFkaWNYb2lKak5WU1oweExma2pDV24yVDY3dFRIME1lNWlxQ3FTbDZWLVpKT0lrbjh3R2RIRmZQa1FSeWNKdXdhbldaNFVRSnpQQVhmYkZ5QnRHeFZZVC1senZKRTFJSDRVUA?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 23:37:00 GMT",
+          "source": "24/7 Wall St.",
+          "description": "Zcash Just Added Opt-In Quantum Protection Before Bitcoin. How Far Behind Is BTC? 24/7 Wall St."
         },
         {
           "title": "Stellar Is Processing More Financial Activity. Why Hasn’t XLM Recovered? - 24/7 Wall St.",
@@ -620,11 +599,11 @@
           "description": "Stellar Is Processing More Financial Activity. Why Hasn’t XLM Recovered? 24/7 Wall St."
         },
         {
-          "title": "Zcash Just Added Opt-In Quantum Protection Before Bitcoin. How Far Behind Is BTC? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQVZFNGQ5eXZDd3BrMUhGM1FEU0stMVRoVzJLR2tWX0tRdXB1XzhJWmpzcjNOb3RoOFNaSmJpWko2YkdyWjBYcUxkbzRBRGtRN3hqWjcyR0F1S2hTN2FOMTZ6LUdOcXZSSEg2RkNobWMtbnFkaWNYb2lKak5WU1oweExma2pDV24yVDY3dFRIME1lNWlxQ3FTbDZWLVpKT0lrbjh3R2RIRmZQa1FSeWNKdXdhbldaNFVRSnpQQVhmYkZ5QnRHeFZZVC1senZKRTFJSDRVUA?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 23:37:00 GMT",
+          "title": "XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSFVwa0JpYnNMSFJjOElLX2FGemhVdnF6ODQ2QXlFSW8xakxrYy1jdjJhUmpVMUZKM01ZUkxGWENVMHI2T3lZUFRRb2V6X1FIa1FSOVpGdEh4MGZuS0VTcl9zWk5zLU5sdmNnbnA1dnQxZnp5UURoV01LVkd3d1hjaG9haHRTLVlWSzdKeUN4Mm1PejhJc3ZfRlBkTFpoYnBleE1OYmlTdVRFWEMxN0d4Y3Q1SHhUWkV2ajVtVDBmdl91OXNfZHpVZmhkZWd5Sk9vbG1TRkdmV29kdmh1TkJsa2RYNk8?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 20:11:00 GMT",
           "source": "24/7 Wall St.",
-          "description": "Zcash Just Added Opt-In Quantum Protection Before Bitcoin. How Far Behind Is BTC? 24/7 Wall St."
+          "description": "XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? 24/7 Wall St."
         },
         {
           "title": "ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead - CoinDesk",
@@ -641,11 +620,18 @@
           "description": "Zcash Is Getting Quantum Protection Before Bitcoin. How Far Behind Is BTC? 24/7 Wall St."
         },
         {
-          "title": "XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSFVwa0JpYnNMSFJjOElLX2FGemhVdnF6ODQ2QXlFSW8xakxrYy1jdjJhUmpVMUZKM01ZUkxGWENVMHI2T3lZUFRRb2V6X1FIa1FSOVpGdEh4MGZuS0VTcl9zWk5zLU5sdmNnbnA1dnQxZnp5UURoV01LVkd3d1hjaG9haHRTLVlWSzdKeUN4Mm1PejhJc3ZfRlBkTFpoYnBleE1OYmlTdVRFWEMxN0d4Y3Q1SHhUWkV2ajVtVDBmdl91OXNfZHpVZmhkZWd5Sk9vbG1TRkdmV29kdmh1TkJsa2RYNk8?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 20:11:00 GMT",
-          "source": "24/7 Wall St.",
-          "description": "XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? 24/7 Wall St."
+          "title": "Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjE2RXhBT3Mxb0dZdjJEZ0U2MlhlRm9MUVFWc3htZGdYZG04c3d3MkZRaFhoUE1fQjI4VmhWY1gyV0kzSEQxVWM0Smk5Z2tKSmVjbTNoM3BlSmp1NUJ1UGZNRklEaVhGUVFYNjhtYXB6TEV6WmRRTnVGVFFfTTQ2dQ?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 06:13:58 GMT",
+          "source": "UkrMedia News",
+          "description": "Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce UkrMedia News"
+        },
+        {
+          "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFJiTE1odXVCLVdRbHR3UHlKRy1hekFJeVROaE5GczNtRC1fTGVpZGRqUTJPNkhrOTdrSEVtR1RvV0pqTUV2OW13ZEthaDBsQlducE1LRmpUaTFESkl2dWtnOUNuLTVyWW1OMDlhenNyMDM1clVheEIxSkZrWnMxeXlNMkVHUklRS0tOcllQZUoyN1Vmc2tQemJPZGlNWjR3Wk1ZZnA0MlRPTHFXbFZsSFl0d28?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 20:11:33 GMT",
+          "source": "Eurasia Business News",
+          "description": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist Eurasia Business News"
         },
         {
           "title": "HYPE Joins Franklin Templeton's Crypto ETF: How Hyperliquid Has Outperformed Bitcoin and Ethereum (H1) - FinancialContent",
@@ -676,23 +662,58 @@
           "description": "Prediction: Could Stellar (XLM) Reach $10 Before XRP (Ripple)? 24/7 Wall St."
         },
         {
-          "title": "Bitcoin and Altcoins Stage Uneasy Recovery as China Expert Claims Encryption Breakthrough - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbTVnZUYwVGFxS0pMc25ycFdsMVFIUVFpWnItQzc4alM3YkJyMzktdWZrZGRxa2ZhUnF2b3NzVlFUcDJrUW5CcmNRU3ZPUTFZMi13RlpLNFNfME5kdDQ2bER6QzUyLWd0Zl9zS0FSTjd1U1U4eF9CRVRXeFh6S25LWGthYVVYdFF5Y00zVk5pcmQwMGhoR18wOWVTTVBTTEJYaEtuTjNCQlNaMHlVWUJQc0FEWXZvcXh2ZGRnNG5QMnRYUTNEcTZmRndvcmRyZ1oxT0E?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 18:30:05 GMT",
-          "source": "Benzinga",
-          "description": "Bitcoin and Altcoins Stage Uneasy Recovery as China Expert Claims Encryption Breakthrough Benzinga"
-        },
-        {
           "title": "Why Is Bitcoin Dropping? ETF Outflows and Selling - Bitcoin Foundation",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUpsLWYwYVQ2aTllRmZyTnJFRVRNM0tuODB5d0Q2QUtWcDQ3eU1oQ1p2QTljbVZ6SndrbE1XTzhGZGQwUHlsOG9WcVo1UG81dkRfRFlHQ3I2WElQV1c4NEJfTU8zUkt0ckNWSm9WUFhkNDBkM2RMT3R1Q0pnTTJtQkkwSThEemdlWFhVczM3UTgxTHB2MHQyV3ppT25ZRDRtNjIwMzBpb1k1ejQ5cXdkVkE3UjNVV191NWY5em9aN0RJMUp1UGQxQThqNA?oc=5",
           "pubDate": "Fri, 18 Dec 2026 09:56:43 GMT",
           "source": "Bitcoin Foundation",
           "description": "Why Is Bitcoin Dropping? ETF Outflows and Selling Bitcoin Foundation"
+        },
+        {
+          "title": "Are investors starting to shift from Bitcoin to Ethereum? - Latest news from Azerbaijan",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnh2S2F5NHdnOU1hMldIWnRTSUt4cTZScTV4WUtkbnhNZVd6LW9PVHB6ZVlyeHBsZjcyZUFwYUh2TXkwQU1QSndRWW5ZeDE2dk5hOEVwZV9zUDR2V0pteDQ1RTRwOHQwdEN3TEM0a0ZiWTdveHJOVUNjRldIOXdVSWRpYw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 07:59:27 GMT",
+          "source": "Latest news from Azerbaijan",
+          "description": "Are investors starting to shift from Bitcoin to Ethereum? Latest news from Azerbaijan"
+        },
+        {
+          "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch - CryptoRank",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUprb3ZuamhlR0hjOHNQWG1XSl9idmdYeTVNa0FxZUVTWmNKSVVsM0hsT01zR0NDemFWS053ZklfeExBV0tfTDBINGFBNzdMWENkbzFoTzZyT3NRYWNDUEN5SkdGTGxhSXllc1pVNmdQYkhtTS1XY2ViMy1XVV96QVNiY25rbk1UbmN2TU5haUxhYVRuVlphT1hXR2ttS1lzQkZRYzRxTWtfRWFNT3M4ZWhXQUNFaHY0?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:25:39 GMT",
+          "source": "CryptoRank",
+          "description": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch CryptoRank"
+        },
+        {
+          "title": "Top Major Macro Events That Could Shake the Crypto Market This Christmas Week - CoinGape",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWpWVHVUR2h0dFJfT01abEFkd2hHQmJqc3VzWV9ydDNVeVdVOC1XcjcyUnVZalVGa3lJdzFoNFVGVV9JTmpSWjlRTGJkOHJKUjJrT2ZxLURoUEZBa0dVdnNlVVlGdXVYSm5OM1V4d1RUc2NtRDFIbWREUlowV2hQSjhmYklqREJtLWdUbEFfalp3M0ZYMnBoOGZZaE15NGZKYnVscXlDaldiZUk?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 12:12:19 GMT",
+          "source": "CoinGape",
+          "description": "Top Major Macro Events That Could Shake the Crypto Market This Christmas Week CoinGape"
+        },
+        {
+          "title": "Bitcoin outlook for 2027: price forecasts, altcoins, and market scenarios - UkrMedia News",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSllzNlVQbHlBZ3ZuQWFDeXRGcUgyVnVSSTZNUkwxXzJYeDZOMlI2Rnlod0hSRmJNMEl5STBtRnRHRTZYZU1RVmdWUDMtQmJ5X0pDVHJJUHhuMnlyVTFhT3NGdWpsVWRiRG9TeHBiTy1UQTlWOExFOXBOUm1BNXJoSXRR?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 17:17:38 GMT",
+          "source": "UkrMedia News",
+          "description": "Bitcoin outlook for 2027: price forecasts, altcoins, and market scenarios UkrMedia News"
+        },
+        {
+          "title": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFl2cE5SMks4T3ZkUXBBYlFQVE8xVmNPWTVsVlFGaXhkbUR1M0p5RnFBY3R2emFTczA2RXhsU3dxbnBCbERJTHVNRjdac0d4UG9POVNzQzVaNG5UVWJXeXJCY3JSUThMUzB4X0pobnBmUDA3ZkJRQ0ZjM083M015N2duTlBNUmNXczRmZ0hmcnlaYjBuQVJRaUxhUmp0ZUQ5Mjg2MGNkM2pOcktxOVk4?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 09:56:15 GMT",
+          "source": "Invezz",
+          "description": "Why Ethereum price is rebounding despite extreme fear in the crypto market Invezz"
+        },
+        {
+          "title": "Why Ethereum's latest recovery could turn into another painful sell-off - Invezz",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakFlWmhITjEtdHdOMHJtVXo1QmNjeFlWSGxocE5LX1ZXY0ZIMWpNX01tWFA3X3VvUGlWYTB4bTR6a29QSGVtWUU3eWJlSDBfR0JOZzBIeTdfamVyYW96dlUzeFRJZXpURkU4bU9WdVlWZTh5bEhGeFJDNXp3VGY1c1hLbnZ6bmw5TU5kX0l4c1k0YlJqanZRUkhsRHpqd2RRTWhPR0o2c0xDUQ?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 07:03:23 GMT",
+          "source": "Invezz",
+          "description": "Why Ethereum's latest recovery could turn into another painful sell-off Invezz"
         }
       ]
     },
     "elon": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "Elon Musk Says He Isn’t MAGA. He’s Worse. - The Atlantic",
@@ -744,18 +765,18 @@
           "description": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy Yahoo Finance"
         },
         {
-          "title": "Elon Musk: Still ‘some chance’ Starship could launch Sunday - ValleyCentral.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGZ3OEVYRm1mQWd4V1ZTZTRFNEcxVmlESHRzN3NxZC14aDRlaUR2THFjdDBvQ3VsMFZKektnWHZnbDRaSVh2UHpWMEstanhvV0ZHNldUZlFicGQyRE5FMEFVTmZiSGJ2VmU3TmREOXZHejlfRDB5Zl96YWlwSzNxdmRnVTM2SllubWJMd1YyUEd2dkJ1NWp2cjln0gGfAUFVX3lxTE1JYkRlYk56MG50bHRoZVhya0pidDR5RWp0TUlxWEUxWS12YmlDVVFGb2lrRTd1VU5vdWVTWFBnM1I5aXY0N2xaSFA0dlZ0cXRuTzFwNzZBX283NWZzSnZSZG55aXZXTU9GSU9rbDlOYmsycUdpU01WeUttY2U3N2pvQXdfX0pfbmJ2bFA5T1VxRkdqTWZOa1RWLXU2azdCRQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 00:23:41 GMT",
-          "source": "ValleyCentral.com",
-          "description": "Elon Musk: Still ‘some chance’ Starship could launch Sunday ValleyCentral.com"
-        },
-        {
           "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know. - CBS News",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LQ2l4NDY2czRlZTVSQ3BaNnRycGg0ZmFyd2JqZi15N3pscVFSVm1DZ2FwYmVkWmZ2NlhOQjF2S1ZQQm8xUmJkbFJrNU5SUkQ4eVctZFU4U09FdWRWYi1kSzhld1RPaE5TZ2RabWhQdHA1cFBKYTBR?oc=5",
           "pubDate": "Mon, 14 Dec 2026 17:20:00 GMT",
           "source": "CBS News",
           "description": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know. CBS News"
+        },
+        {
+          "title": "Elon Musk: Still ‘some chance’ Starship could launch Sunday - ValleyCentral.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGZ3OEVYRm1mQWd4V1ZTZTRFNEcxVmlESHRzN3NxZC14aDRlaUR2THFjdDBvQ3VsMFZKektnWHZnbDRaSVh2UHpWMEstanhvV0ZHNldUZlFicGQyRE5FMEFVTmZiSGJ2VmU3TmREOXZHejlfRDB5Zl96YWlwSzNxdmRnVTM2SllubWJMd1YyUEd2dkJ1NWp2cjln0gGfAUFVX3lxTE1JYkRlYk56MG50bHRoZVhya0pidDR5RWp0TUlxWEUxWS12YmlDVVFGb2lrRTd1VU5vdWVTWFBnM1I5aXY0N2xaSFA0dlZ0cXRuTzFwNzZBX283NWZzSnZSZG55aXZXTU9GSU9rbDlOYmsycUdpU01WeUttY2U3N2pvQXdfX0pfbmJ2bFA5T1VxRkdqTWZOa1RWLXU2azdCRQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 00:23:41 GMT",
+          "source": "ValleyCentral.com",
+          "description": "Elon Musk: Still ‘some chance’ Starship could launch Sunday ValleyCentral.com"
         },
         {
           "title": "Pollution from Elon Musk’s Data Center Can Be Seen from Space - Word In Black",
@@ -765,13 +786,6 @@
           "description": "Pollution from Elon Musk’s Data Center Can Be Seen from Space Word In Black"
         },
         {
-          "title": "Elon Musk’s SpaceX stock giveaway just hit a new twist - TheStreet",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGgzNG9WV0h3UXM0Q1RNR1lmcjdnVXNxWHRNRnp3ZUs5SGxkeXd1ZzlMZUgwSm5Pb05pQUdlY1VpblVWRzhzMjRGRzNza1MxSHM5bVpPZ0E3V2FQZ1BubC1EMkhJTFN0d0duVmZhQjZnbGZHZ2poYko5ZnozaDdhcjNVYUpIaFdFTm0xZWRpSVF2UTQ1NENUY19UbVg?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 12:37:00 GMT",
-          "source": "TheStreet",
-          "description": "Elon Musk’s SpaceX stock giveaway just hit a new twist TheStreet"
-        },
-        {
           "title": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs - Investor's Business Daily",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNODFoUEIwYVlJWlBNc0VxNUh0U1lraXF2Y2ZJVllUWHFyQVFidVlGOUJZVEMtQ2dzbm5HZUZPeFZPcUg4ckdrZ2FMeXR4N0cxX3lpemhpRWxfa3ZqTGdKVzZPT3pVVFlXMzc2MTd1dzB5Tm5BazZ3RTJrVUs1VmpNaUVR?oc=5",
           "pubDate": "Wed, 16 Dec 2026 15:34:00 GMT",
@@ -779,18 +793,18 @@
           "description": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs Investor's Business Daily"
         },
         {
+          "title": "Elon Musk’s SpaceX stock giveaway just hit a new twist - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGgzNG9WV0h3UXM0Q1RNR1lmcjdnVXNxWHRNRnp3ZUs5SGxkeXd1ZzlMZUgwSm5Pb05pQUdlY1VpblVWRzhzMjRGRzNza1MxSHM5bVpPZ0E3V2FQZ1BubC1EMkhJTFN0d0duVmZhQjZnbGZHZ2poYko5ZnozaDdhcjNVYUpIaFdFTm0xZWRpSVF2UTQ1NENUY19UbVg?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:37:00 GMT",
+          "source": "TheStreet",
+          "description": "Elon Musk’s SpaceX stock giveaway just hit a new twist TheStreet"
+        },
+        {
           "title": "Elon Musk's X Money no longer requires you to pay to open an account — but there's a catch for New Yorkers - Business Insider",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZktoZVdpQ193d3FSb2VHLWZ6M1hKY3hRbDVSYTBPem9mYTdXa3JXWW9qSXZCVDFDdnhtdEp3djd6cWREWklBTGQwZ1NvMl8yclZNNWN0TXdLQnBoel9oZmZXRWx4b184UWZhTnVUWjcwOUo2UE5nWUF1aw?oc=5",
           "pubDate": "Thu, 17 Dec 2026 19:29:00 GMT",
           "source": "Business Insider",
           "description": "Elon Musk's X Money no longer requires you to pay to open an account — but there's a catch for New Yorkers Business Insider"
-        },
-        {
-          "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHdtNWlhMzZiZWYwdnZBQlJ6ZHFid2d4MjQxZW5vdVFUWTZtWUMzOVFrM2p2dUp4bFQydFdza0k2QnNGREdaVEpaa1YyUlhJWWhUNDAtOTlIUXBDdThvRXQzOXk1SkdfY21KSG9jOU1BWGZKVXhoSmxTZU5XWm5UXy05MW5QVHNtT2FpNE42Uy1kRnJuUkczLXgtTFJtQ1E3UU5VbkpyU1lMcFdDR29mVmN1d0dsaHozajNXYjRpQjJ5MWtBYThfeFJJdTJNWVAwaHpRcEozQWlwbXVWLU1KcGkwLTZWT3Y1c0xHN2dNVHpEUUsyYlNtWA?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 03:15:00 GMT",
-          "source": "The Motley Fool",
-          "description": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet. The Motley Fool"
         },
         {
           "title": "SpaceX says Musk can gift shares to children after lock-up waiver - Reuters",
@@ -814,18 +828,11 @@
           "description": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide CNBC"
         },
         {
-          "title": "From Mark Zuckerberg's $25 million to Elon Musk's $4.8 million: What it costs to protect tech's biggest CEOs - Fortune",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVjlsMVhZUEtQVmdsNDhDejl5YTlzMTlhcndYdVRlWmNmcHBUakZzcXhSTW1SQXdnMnA4N2ZjSVRnNU9SX3BUVFBZNmlqWjBCSk9Ka2sxeVNkWkxDTnJZMFRYR3JPVWxlc0J6Z2RSVVhaLUpuejN4VkR1REctMnNXVlJpWQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 12:36:00 GMT",
-          "source": "Fortune",
-          "description": "From Mark Zuckerberg's $25 million to Elon Musk's $4.8 million: What it costs to protect tech's biggest CEOs Fortune"
-        },
-        {
-          "title": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcVlJSnNiUW1pcEcxeUU4UG1YWmdpcnNMZWVpUGNpTEMzQ1dRaVRIbkdja3l6R1pHYTFXdnVST1ktTlNzYWk3b2JObkRnVGVxWEVuQXZDdDFjOFc0WC1XRnRBTVgwWk12UWxfb3lDSlNuSWFfdmVPRXRjeVZtTkN6RlQwSW96dDhUWXJreVU2eHE?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 12:30:00 GMT",
+          "title": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXpIWHhVWHRRa0xmcjVHb2ZNdzFqSVp6S0UzbUtnUVNTUjBLeTM5SDRPeEZVR29NaW1EZUZWZ2ExS2JiZ1Z0VFkwSGI4OTh0YlhGamFvTVNPanVaSFg1Y0tmRjVBWlB0RmpwQ0N5cHd1SnNJT0FRWThfNlNMUmZtcENwT2hLN25MdVRiVlppTjV2R1dWV0ZYYw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 19:15:00 GMT",
           "source": "Yahoo Finance",
-          "description": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’? Yahoo Finance"
+          "description": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches Yahoo Finance"
         },
         {
           "title": "Texas gave Musk's companies $1.9 billion. Democrats have questions - Reuters",
@@ -835,18 +842,25 @@
           "description": "Texas gave Musk's companies $1.9 billion. Democrats have questions Reuters"
         },
         {
-          "title": "What happened to xAI’s Memphis school projects? - Chalkbeat",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRWd5eEhLaDJKbnBSWHA4SFh6R0FieFZiT2lJbzVIQ19GV2pDaHhndXRzZWppOW9ZREVKN2RTeUVIWHFsVTB0ejZzNWQ1ellubVFyaUpPaU1fdWlDSjdQam0zM3ZYUExYdDVpR3dJSXNPejM5S3R0NENmNjg3amVEcjNCSlhkall6eWRHN2Z5QzZUS0NCQ2ROV0djeTdSYzNvTlNKZDc5c1BlOGI1T080eGxDUDY?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 19:28:00 GMT",
-          "source": "Chalkbeat",
-          "description": "What happened to xAI’s Memphis school projects? Chalkbeat"
+          "title": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcVlJSnNiUW1pcEcxeUU4UG1YWmdpcnNMZWVpUGNpTEMzQ1dRaVRIbkdja3l6R1pHYTFXdnVST1ktTlNzYWk3b2JObkRnVGVxWEVuQXZDdDFjOFc0WC1XRnRBTVgwWk12UWxfb3lDSlNuSWFfdmVPRXRjeVZtTkN6RlQwSW96dDhUWXJreVU2eHE?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:30:00 GMT",
+          "source": "Yahoo Finance",
+          "description": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’? Yahoo Finance"
         },
         {
-          "title": "How an Oregon Cidery owner targeted by Elon Musk is now raising millions for humanitarian aid - newschoolbeer.com",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLTZ0MU9idkdxci1zYTNfNmJONGdhWXJ1Z0J5VTJUNUVLcjhuU3N0RVI3bm9jRVF5UElLenF6dEgtUFdxOVhORlRaNHJkbG1Uc082andkMUVQS0xSSkRaRDVIR2trdndXSHpWRGJRYkFOWjgtY0RvTEN2OVBiYlZZTnJFdjc2RjdMWkZaSkxXNy1jYTluMDZiWWxBQnJYbHI2czRnUUNEQmdXVFZZWkhXeG5zNUpaem9mYlB2Z0lvM3BDWGtBWkNlMDN4MXM?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 12:18:32 GMT",
-          "source": "newschoolbeer.com",
-          "description": "How an Oregon Cidery owner targeted by Elon Musk is now raising millions for humanitarian aid newschoolbeer.com"
+          "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHdtNWlhMzZiZWYwdnZBQlJ6ZHFid2d4MjQxZW5vdVFUWTZtWUMzOVFrM2p2dUp4bFQydFdza0k2QnNGREdaVEpaa1YyUlhJWWhUNDAtOTlIUXBDdThvRXQzOXk1SkdfY21KSG9jOU1BWGZKVXhoSmxTZU5XWm5UXy05MW5QVHNtT2FpNE42Uy1kRnJuUkczLXgtTFJtQ1E3UU5VbkpyU1lMcFdDR29mVmN1d0dsaHozajNXYjRpQjJ5MWtBYThfeFJJdTJNWVAwaHpRcEozQWlwbXVWLU1KcGkwLTZWT3Y1c0xHN2dNVHpEUUsyYlNtWA?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 03:15:00 GMT",
+          "source": "The Motley Fool",
+          "description": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet. The Motley Fool"
+        },
+        {
+          "title": "From Mark Zuckerberg's $25 million to Elon Musk's $4.8 million: What it costs to protect tech's biggest CEOs - Fortune",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVjlsMVhZUEtQVmdsNDhDejl5YTlzMTlhcndYdVRlWmNmcHBUakZzcXhSTW1SQXdnMnA4N2ZjSVRnNU9SX3BUVFBZNmlqWjBCSk9Ka2sxeVNkWkxDTnJZMFRYR3JPVWxlc0J6Z2RSVVhaLUpuejN4VkR1REctMnNXVlJpWQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 12:36:00 GMT",
+          "source": "Fortune",
+          "description": "From Mark Zuckerberg's $25 million to Elon Musk's $4.8 million: What it costs to protect tech's biggest CEOs Fortune"
         },
         {
           "title": "Elon Musk offers more details on Trump account SpaceX shares — what parents need to know - New York Post",
@@ -863,11 +877,11 @@
           "description": "Elon Musk is driving a huge satellite boom. How to invest in it. MarketWise"
         },
         {
-          "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTR2R0lwb0tKU1kybXMwMTgzcnFhOEl2a3hqZV9yNXZaRXNwN2JCLXNfNlVRVmhUZG52d2tmTnBzZnNxUUs5bUd4SDlzeU5ESm5mb1dfZDUycHFnN3MyLXV0U2FMZk9fWFpncGE5aUlsankzQUZmOV9BclJzb1ZXTDVCQk8tZExPRER6czNKeXVCZ1k?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 01:49:00 GMT",
-          "source": "Yahoo Finance",
-          "description": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom Yahoo Finance"
+          "title": "How an Oregon Cidery owner targeted by Elon Musk is now raising millions for humanitarian aid - newschoolbeer.com",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLTZ0MU9idkdxci1zYTNfNmJONGdhWXJ1Z0J5VTJUNUVLcjhuU3N0RVI3bm9jRVF5UElLenF6dEgtUFdxOVhORlRaNHJkbG1Uc082andkMUVQS0xSSkRaRDVIR2trdndXSHpWRGJRYkFOWjgtY0RvTEN2OVBiYlZZTnJFdjc2RjdMWkZaSkxXNy1jYTluMDZiWWxBQnJYbHI2czRnUUNEQmdXVFZZWkhXeG5zNUpaem9mYlB2Z0lvM3BDWGtBWkNlMDN4MXM?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 12:18:32 GMT",
+          "source": "newschoolbeer.com",
+          "description": "How an Oregon Cidery owner targeted by Elon Musk is now raising millions for humanitarian aid newschoolbeer.com"
         },
         {
           "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined - Yahoo Finance",
@@ -884,13 +898,6 @@
           "description": "Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress CleanTechnica"
         },
         {
-          "title": "Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell gained the most - Fortune",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU09oeFNYdjV1OVdlSlBOMWdMVll3YlpPQTlxUG1meVgzWjQzSGtGblY2WEF3R19yOTFSSFMtSXlKODZnb2ZoYTZXdHhKVklzZG9CNTZvdGtvSDMxTXBSOUY3a3d5THduNkRTa3h1UWZKVUg1QWNWSkVoV3VwTDlMZHlDb1V4SkZkb2ZKTEZqMnI?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 08:53:00 GMT",
-          "source": "Fortune",
-          "description": "Billionaire wealth hit a record $19.7 trillion this year. Elon Musk, Jeff Bezos, and Michael Dell gained the most Fortune"
-        },
-        {
           "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts - CNBC",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2R3dF94X0h0QzZaSmlHRnRJUC1BN0ExOUZVc3R4Q29ISG1XakJWLS03TERfRm9GekFYWFBEX2pvc1YyQXFnY21DLXg1aHB2RWl4ZlBvVWhBMjh0cnd2UWJMRGstdzQzdWRrQkNtMGkwVDc1Nk1peWcwZW0xWmRmbzFaaEZ5aUluYnNIMVg5ajZzNXfSAZgBQVVfeXFMTV9DOElTRTlfRFBYSFVhc1FSMW9wenpmeUNtZEM4TUlEX0FYNTMtZi1UZTBGT21TRVhIbmJmSFdRbzN4UHVLQjN3N25MNXc0THh6SzJ2SDZfU3VqRE5HOVZOQWtqdW9iQlNrc1A0ejdfdVVaYk5iRDRXazJ2UmVTNnpVREVDZE9oSG1FaFZiQzBWWlRvZXVDSkU?oc=5",
           "pubDate": "Thu, 17 Dec 2026 21:40:31 GMT",
@@ -905,11 +912,11 @@
           "description": "El Pulpo Magnifico Plays Elon Musk’s Tesla/SpaceX Holiday Party North Coast Journal"
         },
         {
-          "title": "Elon Musk gets green light to give every kid in America a SpaceX share - Mashable",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GSDdiRFNnSmhEZ1h5eHBCZXJMakNhQXpxWFpST3R1RTlyZlFXYzBNRk9BVWI0c3V1bEF3NklnbTVRUWZjVVBVOVJXM21oeEVpMTBvaEZ2Nm15Tkt5bF9kd0VjajFPZkk1MWxXd2xCQ2E?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 12:04:48 GMT",
-          "source": "Mashable",
-          "description": "Elon Musk gets green light to give every kid in America a SpaceX share Mashable"
+          "title": "Watch Everybody’s Business: Is Elon Musk’s Next Frontier Mobile? - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYUJ5Y1NiREJtSmVQaV9jQkRQVHFXR09SZmN3Q2VBN3ZYdjRBYXV1UlF3cnlBZVlBYTJybE9hdnR6VDVreEphX3ExenpVOThtd3loR0xnaDVMaU4tRG5SZExLcV9BS0JvUWg2N0I1dTVxck5zVnNIUDduVVN0UDBTLUFlcjl6VHlrNENpVXR5dEdDWGJBVWo5N2ZWTThiWWp0VnozV0dRRDNoUQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 19:31:21 GMT",
+          "source": "Bloomberg.com",
+          "description": "Watch Everybody’s Business: Is Elon Musk’s Next Frontier Mobile? Bloomberg.com"
         },
         {
           "title": "Can Elon Musk Really Launch Millions of Data Centers into Space - Crude Oil Prices Today | OilPrice.com",
@@ -919,11 +926,11 @@
           "description": "Can Elon Musk Really Launch Millions of Data Centers into Space Crude Oil Prices Today | OilPrice.com"
         },
         {
-          "title": "Watch Everybody’s Business: Is Elon Musk’s Next Frontier Mobile? - Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYUJ5Y1NiREJtSmVQaV9jQkRQVHFXR09SZmN3Q2VBN3ZYdjRBYXV1UlF3cnlBZVlBYTJybE9hdnR6VDVreEphX3ExenpVOThtd3loR0xnaDVMaU4tRG5SZExLcV9BS0JvUWg2N0I1dTVxck5zVnNIUDduVVN0UDBTLUFlcjl6VHlrNENpVXR5dEdDWGJBVWo5N2ZWTThiWWp0VnozV0dRRDNoUQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 19:31:21 GMT",
-          "source": "Bloomberg",
-          "description": "Watch Everybody’s Business: Is Elon Musk’s Next Frontier Mobile? Bloomberg"
+          "title": "Elon Musk gets green light to give every kid in America a SpaceX share - Mashable",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GSDdiRFNnSmhEZ1h5eHBCZXJMakNhQXpxWFpST3R1RTlyZlFXYzBNRk9BVWI0c3V1bEF3NklnbTVRUWZjVVBVOVJXM21oeEVpMTBvaEZ2Nm15Tkt5bF9kd0VjajFPZkk1MWxXd2xCQ2E?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 12:04:48 GMT",
+          "source": "Mashable",
+          "description": "Elon Musk gets green light to give every kid in America a SpaceX share Mashable"
         },
         {
           "title": "SpaceX's Trump Account Stock Giveaway Could Leave Thousands of Newborns Behind - The Fulcrum",
@@ -931,27 +938,6 @@
           "pubDate": "Sun, 20 Dec 2026 18:26:52 GMT",
           "source": "The Fulcrum",
           "description": "SpaceX's Trump Account Stock Giveaway Could Leave Thousands of Newborns Behind The Fulcrum"
-        },
-        {
-          "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 22:14:09 GMT",
-          "source": "Reuters",
-          "description": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide Reuters"
-        },
-        {
-          "title": "Musk gives update on SpaceX shares for Trump Accounts - Fox Business",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaTJsWFQ3bDBEdGhmUUVOSTVTNng2b0FTeXFPZl9lVUNxMTZ4YUktbFRKNGY1SnkySG1pUklzSjBEOE01R2VfRmQ2Nk5CVlYzZ2FFR2t6TUxrUGFObmZmRWtZd0ROeXVsR0gzUXdJbVJkUUxqZGZESnZOZ0EwcnZEZTNzSzViU1BPU0HSAY8BQVVfeXFMUDd2WHdvUXR6ODJQdW9ja280NUt3WnFKS2c1Q3d6VjN0dy1mcDE2VF92VmNYeUVsREROM0NXbV9YLUZMY2k5aWdKaGcyV2pZLWdZcUdDOHhHVDB2RHp0X1hMTmwzdUJCQS1WVDlyZzNoQWExSC12QVVKQk92eVF5dkRjT1NQZHVET0lJZ3RkWWc?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 19:54:00 GMT",
-          "source": "Fox Business",
-          "description": "Musk gives update on SpaceX shares for Trump Accounts Fox Business"
-        },
-        {
-          "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTFZZlprejNBRndLT0hnOVhpX3FyTzR6Z1RYbllJLXVfXzdnNXc4UUxKc1YxSFdvZGpXd1BfSmJBbWg2S2FvcXA5UmltNm5RSXNuV1I4Z3ZVM3RidE4tc2pnbU4ydzdLQm8tbk9aS1JqQ2M3UDF3UzJ5Sy04SWt2a2ItczR0Qlk2bk45ek8tSU42RmwtR2hnOUR0ejF1RDA5N3piYU1R?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 05:26:00 GMT",
-          "source": "Bloomberg.com",
-          "description": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child Bloomberg.com"
         },
         {
           "title": "Elon Musk's Next Disruption Target Could Make Your Cellphone Bill Cheaper. There's Just 1 Catch - Inc.com",
@@ -975,32 +961,32 @@
           "description": "Elon Musk says the Treasury is likely fast-tracking SpaceX shares into kids' Trump Accounts — 6 months ahead of schedule Yahoo Finance"
         },
         {
-          "title": "Elon Musk Is Coming for Your Cellphone - Bloomberg",
+          "title": "Musk gives update on SpaceX shares for Trump Accounts - Fox Business",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaTJsWFQ3bDBEdGhmUUVOSTVTNng2b0FTeXFPZl9lVUNxMTZ4YUktbFRKNGY1SnkySG1pUklzSjBEOE01R2VfRmQ2Nk5CVlYzZ2FFR2t6TUxrUGFObmZmRWtZd0ROeXVsR0gzUXdJbVJkUUxqZGZESnZOZ0EwcnZEZTNzSzViU1BPU0HSAY8BQVVfeXFMUDd2WHdvUXR6ODJQdW9ja280NUt3WnFKS2c1Q3d6VjN0dy1mcDE2VF92VmNYeUVsREROM0NXbV9YLUZMY2k5aWdKaGcyV2pZLWdZcUdDOHhHVDB2RHp0X1hMTmwzdUJCQS1WVDlyZzNoQWExSC12QVVKQk92eVF5dkRjT1NQZHVET0lJZ3RkWWc?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 19:54:00 GMT",
+          "source": "Fox Business",
+          "description": "Musk gives update on SpaceX shares for Trump Accounts Fox Business"
+        },
+        {
+          "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTFZZlprejNBRndLT0hnOVhpX3FyTzR6Z1RYbllJLXVfXzdnNXc4UUxKc1YxSFdvZGpXd1BfSmJBbWg2S2FvcXA5UmltNm5RSXNuV1I4Z3ZVM3RidE4tc2pnbU4ydzdLQm8tbk9aS1JqQ2M3UDF3UzJ5Sy04SWt2a2ItczR0Qlk2bk45ek8tSU42RmwtR2hnOUR0ejF1RDA5N3piYU1R?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 05:26:00 GMT",
+          "source": "Bloomberg.com",
+          "description": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child Bloomberg.com"
+        },
+        {
+          "title": "Elon Musk Is Coming for Your Cellphone - Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTVNVWxiM01wQ0c1dU5DbVYyNHdDTTRZbnBNblNZbl9MbU5CUl9ZSHIwZk1HbWNZa2JvZjFHUmtKbl9XMVdhSmZUMk1kcTVZR0JPOVNaQlJuTURUVW94ZmtoUVV2Ml9qU0pGbW9wTWxtOFk1WnBibHB6aUllbHpsZWRhTTFVNXNTckRGQzlpVEFxVXB6QWJ0S3NkekIzRGNQT2ZqbXVDaVUxZll3M1JqSWV2VFM3ZjJIcThlY1U2OA?oc=5",
           "pubDate": "Tue, 15 Dec 2026 11:00:07 GMT",
-          "source": "Bloomberg",
-          "description": "Elon Musk Is Coming for Your Cellphone Bloomberg"
+          "source": "Bloomberg.com",
+          "description": "Elon Musk Is Coming for Your Cellphone Bloomberg.com"
         },
         {
-          "title": "Elon Musk joins Trump's former AI czar in slamming Buffett - Investor Junkie",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXhFZkJrOUo2WkhveWhVanRsczNUWlAwRkV5S2FKOFJKMUowZlQyN19idVFiYm8yZWgtakpsb3VzZjBONUNXNGZYUXNrMU5aZ0N0UXhKblRvZUN0OGNQN3JwOHFxdmtzc0VRNlNaU21IREo4TjdlYV9NN3R6QW51MnZNYXVPTDA?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 19:00:49 GMT",
-          "source": "Investor Junkie",
-          "description": "Elon Musk joins Trump's former AI czar in slamming Buffett Investor Junkie"
-        },
-        {
-          "title": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters - Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWh0X0Q3elctOHBqemlmeEczSG1DTXV3ZU9zb0dJaUY3eTBacndPRDlGanhrVU5pdDVKZ0hVeGZ0ZnhXc1dPRXEtSXhWaU1lUlFKek9OMWotYkF0ZTk1V2pfaHYwcnpiNFhhMVhKenpjMGlDWlZQcU9ZczE0N3Yya2dicGxOektVM0gtWEVKLUNfN01kMXBMUTVJVjBhYjQ3N0d5OGtFQkEzdUZNNnEydkR4czczdTRsM05v?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 03:01:00 GMT",
-          "source": "Bloomberg",
-          "description": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters Bloomberg"
-        },
-        {
-          "title": "Steve Sack cartoon: Elon Musk's record - MinnPost",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SLXREQWxuSTlUalNjVkh2S29GZzk3bWcxbFhsYkhNR2xpdk1FWDlhYVJMWk9LSnRXdmMwdGxndmlIU3FCT3IzeWsxblpPN2cxYVh2aGhDRjlORWIzM1MwbV93b1NpMjdaeDlnSERTcU9QSDZ0U1VqUlBR?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 03:49:36 GMT",
-          "source": "MinnPost",
-          "description": "Steve Sack cartoon: Elon Musk's record MinnPost"
+          "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 22:14:09 GMT",
+          "source": "Reuters",
+          "description": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide Reuters"
         },
         {
           "title": "Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids - Yahoo Finance",
@@ -1010,11 +996,18 @@
           "description": "Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids Yahoo Finance"
         },
         {
-          "title": "Elon Musk’s Mom Maye Musk Explains Why She Sleeps in His Garage - E! News",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1dvaXlVTEtwOWxVREdKYkFyc2pkZVAtLXVHOW0tMWxDVUhsckg4M3VRTkFMSmpCeHRsVVIwcmNEQ3plSlpESnJrakFWcG5MdGFQLVd0MmlSbi1sbllCd1M2SmlPVjEycy1DbnJJQ1NYLXJEb0U5MWtjMUlTZzRJblVnZElKTVE0WmFEX21NMlN2dm9VbmVr?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 00:21:00 GMT",
-          "source": "E! News",
-          "description": "Elon Musk’s Mom Maye Musk Explains Why She Sleeps in His Garage E! News"
+          "title": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWh0X0Q3elctOHBqemlmeEczSG1DTXV3ZU9zb0dJaUY3eTBacndPRDlGanhrVU5pdDVKZ0hVeGZ0ZnhXc1dPRXEtSXhWaU1lUlFKek9OMWotYkF0ZTk1V2pfaHYwcnpiNFhhMVhKenpjMGlDWlZQcU9ZczE0N3Yya2dicGxOektVM0gtWEVKLUNfN01kMXBMUTVJVjBhYjQ3N0d5OGtFQkEzdUZNNnEydkR4czczdTRsM05v?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 03:01:00 GMT",
+          "source": "Bloomberg.com",
+          "description": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters Bloomberg.com"
+        },
+        {
+          "title": "Trump Officials Share Laughs and Drinks With Russia’s Top Diplomat - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWNZVEpodmNMaGhpUzkyNTBZUUFDaTI0WkxKOVh6b0RCbThJbEx0Qld0Ty01d0JEOFczVm1yWld5Q09SdjlaY3pKd3c3a1NSSnFiWlVaUnVtZUxxT3RJUlFRdlcwczZ1dXZuY2NUdU9wYjNaSXpUbWFiTmRyeDZPTWhLRnJSNmN4LXRQQ0hpSEo?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 17:19:04 GMT",
+          "source": "The New York Times",
+          "description": "Trump Officials Share Laughs and Drinks With Russia’s Top Diplomat The New York Times"
         },
         {
           "title": "Pichai on Musk: 1 Quote, Podcast Name Unconfirmed - shattered.io",
@@ -1031,23 +1024,51 @@
           "description": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal Yahoo Finance"
         },
         {
-          "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNkMyV0daLVdvRkw5LUh5ZlVRaTFOeWRPRjZKYjdoVVlMY1p5Rjk2VDRqeDAzeUpmXzhSUkpYc2tfWHJhUy1aOXAwN1RHd1A3MWZKZGZTc09meC1qMWJlZDNJTUx1dnVPVld4SHFqMWFHTUtBU0N3UXhPNEhvdHFOYWtjbkYtZ2MzcWtVbGJ3clBVMGU5TnBhZFJRVTlUZXRLMVB0SHlqNFhjQTdaeUl6Rk1rVFh4cjc5WkU3Q3pPSmVMNDVGa0NvZFZEMU0wb2NIQlNJeFE1WTQtRF9OWmhMeFB0NWt0V3lzUGFCUjk5dFExeDB4MUJOb205cy1WLVhWS3VyckpVTWk?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 21:15:02 GMT",
+          "title": "Should You Buy SpaceX Stock Before Elon Musk's Shares Unlock on June 12, 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJ1elFWUVhCSS1MaDR4Y2Zha3I1MTg2MFRGWEZDckJDX0pMeXlvUmtVcnp5MDM0V1QyMmdLZW1HY0FCaEtkNFFxQmpPbDlRajN6S3BabzlPN1oxM0d2MlRHZktmcnRaaHh0bFVLQ202NjV2SzJJb092ZDBLV1Z3TjFDeVFxQTZLVkt2alFENGlPWldiMy1RSWtZd2ZKa3h2RXFMcUVCOGVJZ0VIWnJqNWlqNUtGSWFRWFE?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 19:45:02 GMT",
           "source": "The Motley Fool",
-          "description": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors. The Motley Fool"
+          "description": "Should You Buy SpaceX Stock Before Elon Musk's Shares Unlock on June 12, 2027? The Motley Fool"
         },
         {
-          "title": "Trump Officials Share Laughs and Drinks With Russia’s Top Diplomat - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWNZVEpodmNMaGhpUzkyNTBZUUFDaTI0WkxKOVh6b0RCbThJbEx0Qld0Ty01d0JEOFczVm1yWld5Q09SdjlaY3pKd3c3a1NSSnFiWlVaUnVtZUxxT3RJUlFRdlcwczZ1dXZuY2NUdU9wYjNaSXpUbWFiTmRyeDZPTWhLRnJSNmN4LXRQQ0hpSEo?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 17:19:04 GMT",
-          "source": "The New York Times",
-          "description": "Trump Officials Share Laughs and Drinks With Russia’s Top Diplomat The New York Times"
+          "title": "Elon Musk’s Mom Maye Musk Explains Why She Sleeps in His Garage - E! News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1dvaXlVTEtwOWxVREdKYkFyc2pkZVAtLXVHOW0tMWxDVUhsckg4M3VRTkFMSmpCeHRsVVIwcmNEQ3plSlpESnJrakFWcG5MdGFQLVd0MmlSbi1sbllCd1M2SmlPVjEycy1DbnJJQ1NYLXJEb0U5MWtjMUlTZzRJblVnZElKTVE0WmFEX21NMlN2dm9VbmVr?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 00:21:00 GMT",
+          "source": "E! News",
+          "description": "Elon Musk’s Mom Maye Musk Explains Why She Sleeps in His Garage E! News"
+        },
+        {
+          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZlUtdF95SGhWY1prQ0ZrV1ZuTG5iUEhKRlZiZktOdGc4a3RUUVJmenZWSWh0U2d4alVUbGF2QWhVUDBXYVVuWFVuVW1MdG55amxIZklJLWJNeWFMbTFfRk1SRUFBTlhPLTFicllydWFiaEJwd2IyOXpfTnhGQnNEc1dJQkZSZGR5MDhrVkQ3YnE?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 16:37:31 GMT",
+          "source": "Yahoo Finance",
+          "description": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise. Yahoo Finance"
+        },
+        {
+          "title": "Steve Sack cartoon: Elon Musk's record - MinnPost",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SLXREQWxuSTlUalNjVkh2S29GZzk3bWcxbFhsYkhNR2xpdk1FWDlhYVJMWk9LSnRXdmMwdGxndmlIU3FCT3IzeWsxblpPN2cxYVh2aGhDRjlORWIzM1MwbV93b1NpMjdaeDlnSERTcU9QSDZ0U1VqUlBR?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 03:49:36 GMT",
+          "source": "MinnPost",
+          "description": "Steve Sack cartoon: Elon Musk's record MinnPost"
+        },
+        {
+          "title": "Elon Musk Brings Shivon Zilis to Trump's G20 Dinner After Ashley St. Clair Drama - TMZ",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nNnFsa1NKMkZjUmRvRnY3UERTajVnNkx5b0xuc2RtTm5VTnp1emd6RVJxdVZhUGpKLWpPSzk1dG4wMUZtM1dxdmxBUWxGZU9Oa3Y2ZmhCZzVPWjVRNmJRRjFzdC0yd1ZJaDFuZmZKUW9TbkdXeFNUMUxnUjQ?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 15:12:42 GMT",
+          "source": "TMZ",
+          "description": "Elon Musk Brings Shivon Zilis to Trump's G20 Dinner After Ashley St. Clair Drama TMZ"
+        },
+        {
+          "title": "Elon Musk, Sam Altman And Other Tech Billionaires Attend Trump’s G20 Dinner At Mar-a-Lago - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekJGblEyYnNxME0wWDZlSlJEMjR4Ymx5dk1WZmNYcERRTWM1VTRsVEVnbFhZU2JmU0s1UndXbkVqRjVaUDdMRi1VT0FBNFZZNF9vaU9hWWM4UEJuT1prVDBLLWlrNzZpZWZyLW1DVi13SWVhcVI2dmEtWTRVZFRCeU0zNTdnUlA2TmxKU3VHamNwV0pZTXdvOHVJdXFPUEdnVnpCS3lyYzIydFFxV1Z2Ui1tdUcyRlc4UjhodU5WalRFSWhIZ0tnWVpEci1qenY3RGlUMHVuWEkyS1JXNWQ1azhB?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 06:01:20 GMT",
+          "source": "Forbes",
+          "description": "Elon Musk, Sam Altman And Other Tech Billionaires Attend Trump’s G20 Dinner At Mar-a-Lago Forbes"
         }
       ]
     },
     "spacex": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "Launch Schedule - Spaceflight Now",
@@ -1113,6 +1134,13 @@
           "description": "SpaceX plans 2 Vandenberg rocket launches this week visible in Arizona azcentral.com and The Arizona Republic"
         },
         {
+          "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) - Space",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 16:10:44 GMT",
+          "source": "Space",
+          "description": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) Space"
+        },
+        {
           "title": "SpaceX plans 2 launches from Vandenberg this week in record year - Ventura County Star",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXBiNFdTQ2Z1ZjE5MlNpS0QzRVdEX3RFMWl3VUlwcXdxU0xxb1RmUG16ZlJWZjlBY0thcUJQdUN2d3pGSnY4WlFkUXBZX2FETUpGbVpaVGhfR19Pbm5HM2ZnZ3NtNm1Hc1RRbl9jWnFtTDNieE9ya0tva2lpbU5JRzM0T1Fjb21oVmNSZ3pJaEMzNTBHaUpqenFwTk5WVFpFUFdPajhtTzJja0R0cTg2enJOYU9aTTJWSndXMWNqeFBBVGRpeUJqQmZJREI?oc=5",
           "pubDate": "Mon, 14 Dec 2026 14:01:00 GMT",
@@ -1127,18 +1155,11 @@
           "description": "Space Coast launch schedule: Orlando Sentinel"
         },
         {
-          "title": "Propellant-system leak causes scrub of Starship Flight 16 - Spaceflight Now",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3FZd0Zxa01BME9GNEdBR0dhcHVYRDhjbUk4YmlDcTdvb2VKWThFcXJWZ2ZzMDAtdjNCWExWY2NyNWswTDljaVRvdnNIM1RZaURFYmdXcW9tUzktaE1EU0huSVlfTjFHZElQREZjbEVYUlhrd0ZLQmluUHZab2lOLXV0c0wtWWRPZnpTS25xQXF3TDR4d0E1OVRIQnl4S1FqZUVZUlBCNS1CTmk3emxRUm40cw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 14:24:25 GMT",
+          "title": "SpaceX launches Amazon Leo satellites from Florida - Spaceflight Now",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 22:46:37 GMT",
           "source": "Spaceflight Now",
-          "description": "Propellant-system leak causes scrub of Starship Flight 16 Spaceflight Now"
-        },
-        {
-          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline) - Space",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 16:10:44 GMT",
-          "source": "Space",
-          "description": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline) Space"
+          "description": "SpaceX launches Amazon Leo satellites from Florida Spaceflight Now"
         },
         {
           "title": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule) - Space",
@@ -1162,11 +1183,11 @@
           "description": "SpaceX aborts Starship test flight due to fuel leak CNBC"
         },
         {
-          "title": "SpaceX Falcon 9 to launch 24 Amazon Leo satellites from Cape Canaveral - Tallahassee Democrat",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHdIYl9BbV9KUHJsa1Jkeng5S3RJVmZjX2YzR1lJaHVybzRueDZITnducXYxdGJiRVhZcjBJZDJzalpGSXNNQTVwNndPVkhjUXJFOF8xaGRVYmg3R25pZldkQTVjRGNfWEZQcFlySlNPWDRwa3BGZWNLdUROa2dIWGJlTGtIZ2Q3UkRLU3FSa2xxaVE3OG9wTnpLaHZlUW1QdHVUSGtGUDVLbTh1SDdMTGxfcGI2NUNYenBRaEhKUFVwQkkyWlRxNg?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT",
-          "source": "Tallahassee Democrat",
-          "description": "SpaceX Falcon 9 to launch 24 Amazon Leo satellites from Cape Canaveral Tallahassee Democrat"
+          "title": "Starship flight 16: SpaceX will try again for a historic double catch - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNnaExTQ2JwbUZqbExsQ0E1RXd6UTJCNnd3aHpFVjV4eTVjeWJDYTVwbFJReVlMX0xMRUxSR3dLcW94dXBMc0VQTll6ckNPT0Q5SnoySkxnRzFvUHY1azcyaFllNDB4N3poNUx3dFBHNS0tY1VfRzVpMWpZZ05CTVFrT0lXWU9rVm9pSzJ6YThtYzjSAZgBQVVfeXFMTXVZRXMzVklLdS1fd0hXdDNXSm1Kdk45WGE4VzU4SFBXQmRwRDEwQUktV2g2VVpoSDd2ODB1SHdKcFVGWWpDYnBwRWxMUHFwclRFTHB5N194RzZRYWtLNlJhWDA2SjZweHdiVVFCR1dzTlpCN0xfN1FwSW9WSEFwaTRLaW1QWEZZdlJHYkhnd3Y2MFZhQVYzTnY?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 12:55:34 GMT",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "description": "Starship flight 16: SpaceX will try again for a historic double catch ABC News - Breaking News, Latest News and Videos"
         },
         {
           "title": "SpaceX Falcon 9 Starlink 15-21 Launch Scheduled Sunday from Vandenberg Space Force Base - edhat",
@@ -1176,18 +1197,18 @@
           "description": "SpaceX Falcon 9 Starlink 15-21 Launch Scheduled Sunday from Vandenberg Space Force Base edhat"
         },
         {
+          "title": "SpaceX Falcon 9 to launch 24 Amazon Leo satellites from Cape Canaveral - Tallahassee Democrat",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHdIYl9BbV9KUHJsa1Jkeng5S3RJVmZjX2YzR1lJaHVybzRueDZITnducXYxdGJiRVhZcjBJZDJzalpGSXNNQTVwNndPVkhjUXJFOF8xaGRVYmg3R25pZldkQTVjRGNfWEZQcFlySlNPWDRwa3BGZWNLdUROa2dIWGJlTGtIZ2Q3UkRLU3FSa2xxaVE3OG9wTnpLaHZlUW1QdHVUSGtGUDVLbTh1SDdMTGxfcGI2NUNYenBRaEhKUFVwQkkyWlRxNg?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "source": "Tallahassee Democrat",
+          "description": "SpaceX Falcon 9 to launch 24 Amazon Leo satellites from Cape Canaveral Tallahassee Democrat"
+        },
+        {
           "title": "SpaceX rocket launch from Cape Saturday to ship Amazon Leo mission to orbit - Florida Today",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRlhCQ3NSR0xxT2VpMTlkWlpNNVBkWmo4Umc3S2hvSmdkX2N4MVR5b1haVC1Fbi1Ga0hTQlhLanRsUXZpOU53QWZFVDZnLWhlT2k3ZmhKZ2JrWF9aSEFSYzYwaldSN1lnd3F1YmhLZERYUGZKMlI1b3YzUG1xVk9JSFFsbDUxRVRaa21PWExHc29DUFZOSkFKUllZSEUyVFRHaTdpNm9MUGVnVE5JdjdQemNpY2ZDMUgybU9UMVlsMTR3c25ta210ME5QZWd1VlU2eGxMeXJROEE5N2RlNTd5VXBjMUozclprRTBmZVpyNA?oc=5",
           "pubDate": "Thu, 17 Dec 2026 10:03:00 GMT",
           "source": "Florida Today",
           "description": "SpaceX rocket launch from Cape Saturday to ship Amazon Leo mission to orbit Florida Today"
-        },
-        {
-          "title": "Starship flight 16: SpaceX will try again for a historic double catch - ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNnaExTQ2JwbUZqbExsQ0E1RXd6UTJCNnd3aHpFVjV4eTVjeWJDYTVwbFJReVlMX0xMRUxSR3dLcW94dXBMc0VQTll6ckNPT0Q5SnoySkxnRzFvUHY1azcyaFllNDB4N3poNUx3dFBHNS0tY1VfRzVpMWpZZ05CTVFrT0lXWU9rVm9pSzJ6YThtYzjSAZgBQVVfeXFMTXVZRXMzVklLdS1fd0hXdDNXSm1Kdk45WGE4VzU4SFBXQmRwRDEwQUktV2g2VVpoSDd2ODB1SHdKcFVGWWpDYnBwRWxMUHFwclRFTHB5N194RzZRYWtLNlJhWDA2SjZweHdiVVFCR1dzTlpCN0xfN1FwSW9WSEFwaTRLaW1QWEZZdlJHYkhnd3Y2MFZhQVYzTnY?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 12:55:34 GMT",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "description": "Starship flight 16: SpaceX will try again for a historic double catch ABC News - Breaking News, Latest News and Videos"
         },
         {
           "title": "SpaceX Just Helped a Starlink Rival Get Stronger. Is That Good for SpaceX Stock? - The Motley Fool",
@@ -1209,6 +1230,13 @@
           "pubDate": "Sat, 19 Dec 2026 12:38:55 GMT",
           "source": "Tesla North",
           "description": "SpaceX Launches 24 Satellites for Starlink Rival Amazon Leo Tesla North"
+        },
+        {
+          "title": "Why SpaceX Flies 24 Rival Satellites for Amazon - shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1didGVOR3NDSFhLeGhkT0tjSzBjVFBhT2ZwX21xQ3QyS3VSTl9wdVpqQVd6N3JHZ1k0N3FleHdZbWdyVUhVSjlXTDFtU3dsLW1fLWwzOHR6c3FxMG9YZ05PRHYtZWJXUU9hT3dLZFMwaXlXQjQyZ2M3SWVYR1k4Qy1kdU03QWZHbDZWWnpva1pUU19DRjlHUkFFZVNYMTcz?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 09:48:13 GMT",
+          "source": "shattered.io",
+          "description": "Why SpaceX Flies 24 Rival Satellites for Amazon shattered.io"
         },
         {
           "title": "SpaceX to deorbit 1,000 Starlink satellites, sending them to a fiery end in Earth's atmosphere - AOL.com",
@@ -1260,13 +1288,6 @@
           "description": "SpaceX launched 24 Amazon Leo satellites for its Starlink rival astig.ph"
         },
         {
-          "title": "SpaceX launches 24 Amazon Leo satellites with Falcon 9 - KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOemhDNEtJVlBIelUxMzNseTNQWUhSRjN0ZnlqcUV6S29rUzJxR080SmhoLWYyZGVuclM3d2FDQlBXMmlmSHhaLUhSdHpOWWFjZ0ZZUXJSN1REeGN2UWZMM29jYktYX0FhQmxoN3RBdkN3NWRaX1JzbTU5NXo2QWRDTEQzTlVoYWF5dXV4ZjJFSHp4SzM2bDZ4aVFaWk42b3YyZVE3RkdKQlFkaFlrb3R3dXpiUTA3Qm12OWRzQ1Fn?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 16:10:38 GMT",
-          "source": "KarloBag.eu",
-          "description": "SpaceX launches 24 Amazon Leo satellites with Falcon 9 KarloBag.eu"
-        },
-        {
           "title": "SpaceX cancels Starship test flight due to fuel leak - Laodong.vn",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUpYWkFCWnVlYmhJaDRwU3VRdGtsaWVwZlFZWUY4RXFZbUF6X3hHTk56c1NIRmFHWGJVbXZKVVhKVVNYcTJmb2NvQUo2LVlUTTFSQjBEVzJaTm0yNm52TXk3Yi01OF84MEZTMG8tb0ZQWVFacTgtRWlpdklrUk95RWROMXk5U1ZaR1ZoMFZFSFRiRG41Q2Zha1R4bHlxSnVOQkk4S2pGU01lOVk?oc=5",
           "pubDate": "Mon, 21 Dec 2026 01:52:43 GMT",
@@ -1288,11 +1309,11 @@
           "description": "US Rocket Launch Shortfall May Reach 47 in 2027; Morgan Stanley Bullish on Four Space Tech Stocks Including SpaceX and Rocket Lab TradingKey"
         },
         {
-          "title": "SpaceX Faces Valuation Risks as Starlink Drives Growth - Peradaban.id",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LeGlSZHBkX3lBbVdpZ1YxOG9Wa2k0Wkc1S0JVVXpLQVl5U05tZkUydEJBMlpiaGJBc1RHb0g1VlBxeWFWYXItbE1iOE5NX2FfYzQtLVY0WWtmNmxZa083ak9zN2IwdXM?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 02:24:04 GMT",
-          "source": "Peradaban.id",
-          "description": "SpaceX Faces Valuation Risks as Starlink Drives Growth Peradaban.id"
+          "title": "SpaceX Targets Starship Flight 16 Launch Amid Weather Concerns - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sZFJ3SkRwQ2FZekRLb291T0VHekRneUUxWEp4Qmdaa1NsSV9IQmF2elNrNmFfTDFUZDhVSHp4dHRwYlFXbXdINE9ITk9NbjVNMU9QUXN4Wi1jV05ZaldnczVlbw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 17:14:00 GMT",
+          "source": "cwibc.co.id",
+          "description": "SpaceX Targets Starship Flight 16 Launch Amid Weather Concerns cwibc.co.id"
         },
         {
           "title": "SpaceX Aims Again for Double Catch on Starship Rocket Launch - Newsmax",
@@ -1316,16 +1337,16 @@
           "description": "SpaceX Starship Flight 16: Launch Time, Double Catch Test and Starlink Mission Aktualita.co"
         },
         {
-          "title": "Amazon Leo Crosses 450 Satellites After SpaceX Launch - TechnoSports Media Group",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IRmpNcTZYZWFKMC03LXpPa1RGY01fT1htYXBoT1FBekxoOU1XSFNER0gtZVhkUWJLTkNtNHpkQW41M1R0Q0FmdnZTelQ0dU5xUWJNOURqamlQNWEzRURScXlYTQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 17:44:32 GMT",
-          "source": "TechnoSports Media Group",
-          "description": "Amazon Leo Crosses 450 Satellites After SpaceX Launch TechnoSports Media Group"
+          "title": "SpaceX Prepares Starship Flight 16 for Texas Launch - Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53aXpZRGd2a1h5MVJ2WVg3aFpNWkUwZ01ic3N6YjlUQTZDUjAzYWlya0JuRUZzYUJ4YnB1ajJYZzdpY3NkeWRtX05ITnpmcnNmYXY3a2N1NDJiN1JGSy1ZdkJMQ0JJQ1NlSm41bUtIUlBhaGs?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 17:17:00 GMT",
+          "source": "Demokratis.co.id",
+          "description": "SpaceX Prepares Starship Flight 16 for Texas Launch Demokratis.co.id"
         }
       ]
     },
     "xai": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images - Reuters",
@@ -1335,11 +1356,11 @@
           "description": "Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images Reuters"
         },
         {
-          "title": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit - Bloomberg",
+          "title": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit - Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHhTUzJIM2wyQ0ktZTdFZ1JXZGI2UldZcXYxdXd3bmN3dEFSYlRfQmNzQTBtOGhsM2lqeDZrdVBPZWpJdzlLZG5BNEJIWFBZbTR4Mm95eGc2MENzR0lRUGJLcTAwUmRYZWZCcUhkbVdJUlQwakdFblI2Tnk0aXNObmo2OEhvQmNxWlZPOG13eVdZaUF2OEFYSjFqbFQwc01aVmhnb0h0VkRrS3dGWXN1b1VMTQ?oc=5",
           "pubDate": "Fri, 18 Dec 2026 19:04:40 GMT",
-          "source": "Bloomberg",
-          "description": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit Bloomberg"
+          "source": "Bloomberg.com",
+          "description": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit Bloomberg.com"
         },
         {
           "title": "Family sues xAI over Grok's role in gambling losses and suicide - Quartz",
@@ -1368,6 +1389,13 @@
           "pubDate": "Fri, 18 Dec 2026 18:20:00 GMT",
           "source": "Newsweek",
           "description": "Man Killed Himself After Losing 401(k) Using Grok Betting Tips—Lawsuit Newsweek"
+        },
+        {
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says - TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWRvVFBjUGxaaUJPZzJlOU5kSFV1RHZsNkFmT0NEQ2h1aXlQMk9tQnM2UUJ6dG5JTUZvd1dDM2xiMEE3M3FqWmJUT1B2MDVlQm1KYUtYQ1ctTXRQeDZYeTBFbXBPR3NLQ2tPTzhhWTVVZnFWWWx0LUhGa2l2aHY3YnRGckZYNGFiRDdGU1kzS09wSTAtVDBSRnUwYnJwbUJKZXgwVTU0d1lFWllkR1ozcmw4RQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 22:16:36 GMT",
+          "source": "TechCrunch",
+          "description": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says TechCrunch"
         },
         {
           "title": "Family of Maryland father of two sues Grok over alleged role in gambling addiction and suicide - The American Bazaar",
@@ -1454,13 +1482,6 @@
           "description": "Grok vs Claude: Which AI Is Actually Better in 2026? Fello AI"
         },
         {
-          "title": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough - BeInCrypto",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaHlTQnRiRm82eWFiNzJwbDRMREVDWWZ1bWxxZUpQNmxwVGN6dlpET3RWeVF3QzlsYXhWUHRzbWdYNzlRR0JpM183Um9WLU1SS2JZOXR4WXVTZmFvRjFZ?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 23:48:35 GMT",
-          "source": "BeInCrypto",
-          "description": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough BeInCrypto"
-        },
-        {
           "title": "Judicial panel sends Grok AI sexual exploitation suits to Arkansas - MLQ.ai",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1pIWS1JTWQtelhFbnIxM256LU9MWXkzNDRrM2t5Tnk0WGhrRVY1bmhJUlFiTVM3U2M5cTc0ZVBkaXpvak5ieU9md1JlVjlqOEZuWXZmcS1jX2N0WkJNX3BlTHRFTWhTVldXVnJRNWtfMjE3MVdnZDRvVkZEaWZnQ3FVQ0kyY0FNMUh5YWp4TjFReEExcG44MmFNdVQ2ZnF3MTltcU5rQzdQVF8xajA1MG5aczFSdVZZZnZPeGNnTQ?oc=5",
           "pubDate": "Mon, 14 Dec 2026 19:57:38 GMT",
@@ -1494,6 +1515,13 @@
           "pubDate": "Sun, 20 Dec 2026 08:18:21 GMT",
           "source": "Fello AI",
           "description": "Grok Pricing Dec 2026: Subscription Plans $8 to $200 Fello AI"
+        },
+        {
+          "title": "Looped Transformers for XAI Grok 1.8T Model - NextBigFuture.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmJHZWVGVnJSZmhiSl92ZF9YVTQ5YUQwbGk3QThtZEthRXhmOUZXZ3FPU2J0T05NN0VuUktCRV9MS09sOFIteWJSMWhyVktLRzRRaGlsd3hlbFhlZTQ5QUxweU1LZm1ONEJGM00wZXFjQnJIeWc3VmpCN3plVmNjZlFzQjJXdkFfNzBQaWY1UQ?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 23:35:04 GMT",
+          "source": "NextBigFuture.com",
+          "description": "Looped Transformers for XAI Grok 1.8T Model NextBigFuture.com"
         },
         {
           "title": "Federal panel consolidates 20 Grok CSAM lawsuits against SpaceX Super Intelligence - RuntimeWire",
@@ -1615,13 +1643,6 @@
           "description": "Musk predicts universal epic income from AI and robots Pasquale Pillitteri"
         },
         {
-          "title": "Which AI companies dominate debates in parliaments? - AOL.ca",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0gxREg0bzRkS0FiZE1UNzVKWEE3U3RYa2cwMVlDS1JHVURkMmZRUUVGdTQwb0JEQU02bUxvZlBBWHlmbFdOTWNud2EtQm1XakR1anNuWnk3emVZSENXRVYweUkzSXNYbFM2RDZOTE5lX3EzLU9rTmNITWp0WU9qT0tXNnZpQVdBcXJsMg?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 17:00:12 GMT",
-          "source": "AOL.ca",
-          "description": "Which AI companies dominate debates in parliaments? AOL.ca"
-        },
-        {
           "title": "Grok Lawsuit: Family Claims Musk’s AI Chatbot Pushed Man Into Gambling Debt And Suicide - Times Now",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEcyRzZtVUdPTXgxcDFyRzU1dGpMZnlSV0YzNUZnSFFrbmJGeW5MSU40YTEyZjdaeGVfZmFXTGhESUROSGJUWlJqcEZfdnNyQ2huMmhnYnNFQjRrQjNkTDI3WVRJaFpzR2lSaW9GQlBTZDd3b0FMMS00bVBzdGNBTmRONDJHNDBlcWh3NGVwdzlpN1lnbVhVN3IzMU00dEtZUGNuSDNNTVIxMHFLZjB4bVlfa3FxZkpoc0dDNEUxMmZvanQ4ay1TSWpJVHduSHR2b0hZcE1Yc2l6cjg4SzY3RWRJONIB6AFBVV95cUxPUmhRQWlOMkh6Ql8xQl90bXFWNTZzeGFBU3F0cTZwLTBMV1BtSUpOMm9GVTYxTkxEci03Qllpa0w0eGZ0NHYwczNwdXBaR0FqTUItS3dDQlpJWGFUUW5Rd1FENFZraFdsRkNDeVVFUUZORXVETk9uVXpJampfZWpIT2Q2TEtURDVGZ0R4aDRqTl93d2I5cG9VZmpHYU90TUdXX2xQUTR6QnZpclIzMnlxeGpDU2t4eGVHb1M0SlNjdmNMYXVIVXlZUExrVXNjOHYzeG9jN2hseTdZUkNZc05iZE9tZjQtbG00?oc=5",
           "pubDate": "Fri, 18 Dec 2026 01:20:51 GMT",
@@ -1680,7 +1701,7 @@
       ]
     },
     "neuralink": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "Brain Implants in 2026: Neuralink, Synchron, Paradromics and the Race to Restore Speech - Technology Org",
@@ -1755,15 +1776,8 @@
       ]
     },
     "ev": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
-        {
-          "title": "Tractable lifetime‑aware EV charging: linearized CC–CV battery modeling and decomposition of temperature, open circuit voltage, and depth of discharge degradation costs - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MHdsVGlwRWJqMnNDM3MxeUVmNjdHQ2RUNHJFY0F5N2s1eEF0R0ZqdnVZR1lyMDlST0VvdXg0ZlFnY2d3LTZFWGVKWjJKRjVfaFdleHFpMUgwTDZXUFFB?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 07:57:25 GMT",
-          "source": "Nature",
-          "description": "Tractable lifetime‑aware EV charging: linearized CC–CV battery modeling and decomposition of temperature, open circuit voltage, and depth of discharge degradation costs Nature"
-        },
         {
           "title": "Changan’s next-generation electric vehicle features NXP’s software-free battery pack architecture - Charged EVs",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONUVPUVNoMTJiWG8wVlVNX0F6TzBZT0IyWklkZGp0cG81UF9oSHYzdFNxTGFXWkFWcHYzQVJYeGZzbG4zeVB6QnEtbHE2c3ZwWGJQa2RvRS0yU0diN083cExrNXZMR0NzS3JFRzVETDJZTlZVdFJ3MzNxVGNtSFdsMHlpZTFSdUoyWFhYY0F0aFg5LUFQTV85WXRwWnZmU3RGeU9EczBYRkNKSmtvOUxtd1hjZmUzckxVTkN5R3Ffa3UxQi1UWDlV?oc=5",
@@ -1779,25 +1793,18 @@
           "description": "EV Charging's Next Chapter: The Electric Vehicle Transition Is Changing, Not Reversing EVWORLD.COM"
         },
         {
+          "title": "Your EV Says 0%. Now What Do You Do? - Motor1.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFNLSDVDVW82b1RMMkZLTVFwZHJWdHRlaEVTZEhSSlpVdUJaOVdwYjl5eEg4cEVVUUpBc2RmT082cHhjNmxEVW1HVUdCZ09IVVo0UnVIc3pERjBwQTlRRGhZQm9PMkNsd3BLZS1GVTZYNGtxajgwcDJTdl9lSG1hUzlvR3dPbHc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 21:20:29 GMT",
+          "source": "Motor1.com",
+          "description": "Your EV Says 0%. Now What Do You Do? Motor1.com"
+        },
+        {
           "title": "Guest commentary: AI can help charging operators control energy costs as networks grow - Automotive News",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHQwOU5rVlFLYUo1M0FNRkFDOGx1ekE4RW9XX3VTbkRZc050bHh3WUpYMGdHT3o5NE9WeVR4ZUxpSlRvekstenM4R0p5ck4tU2g2XzJ0RWp5NWJhOVluaVU0YzdnUXpMWDY2LTlka0NJRjczcG9CdXRWOWtrYzluWW41V2JJbkNleTVuWE8zTkduc2FEaWo4cUJKNHY4Q28?oc=5",
           "pubDate": "Tue, 15 Dec 2026 15:42:00 GMT",
           "source": "Automotive News",
           "description": "Guest commentary: AI can help charging operators control energy costs as networks grow Automotive News"
-        },
-        {
-          "title": "Your EV Says 0%. Now What Do You Do? - Motor1.com",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFNLSDVDVW82b1RMMkZLTVFwZHJWdHRlaEVTZEhSSlpVdUJaOVdwYjl5eEg4cEVVUUpBc2RmT082cHhjNmxEVW1HVUdCZ09IVVo0UnVIc3pERjBwQTlRRGhZQm9PMkNsd3BLZS1GVTZYNGtxajgwcDJTdl9lSG1hUzlvR3dPbHc?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 20:03:42 GMT",
-          "source": "Motor1.com",
-          "description": "Your EV Says 0%. Now What Do You Do? Motor1.com"
-        },
-        {
-          "title": "Eighty is enough: Five EV charging tips for your holiday road trip - The Driven",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmRUU0hPcDM2SWhVZnBpVzRfYnktZ0xUcnVDQUwxUW1sZ0VjcV9icS1teE80N0NTYnhrSi1rQWZWbFlpMEdXVUF3aFpsUE5aT0tmUWRxTlJTRkdOcXQxRndOTEtlSTlFU01acTl6TW1UNzU1U1NxeWNhd1VKRTBQVHZxZVd6YjNzQmEzSWVMTEp5T3NsdzFlaTVLZmhiVmM?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 02:25:50 GMT",
-          "source": "The Driven",
-          "description": "Eighty is enough: Five EV charging tips for your holiday road trip The Driven"
         },
         {
           "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears - The Guardian",
@@ -1807,13 +1814,6 @@
           "description": "Thousands of Jaguar owners face EV charging limit over battery fire fears The Guardian"
         },
         {
-          "title": "European megawatt charging a growing target for Chinese OEMs - Benchmark Source",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0Z6TDU3bUdORUVpbk03YTNvRU9oUnhUSjROVlBCRDNjTUkwNWcxM2l6djY1Wi1zXzdLTVMwTmh0MGd5T1dJSmJpY2liekxCcmpQcFk3bGs0VzgzRENCcDJoQ3lVZE9HRm9KQWNGSU1XRnhYUnFpNGJUUlc4NVJCeUZDRVhYOUV4Yks0VHNkZEVGdlgzZDNkQk5aSkhMZkYtZWJQTjhEUGs?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-          "source": "Benchmark Source",
-          "description": "European megawatt charging a growing target for Chinese OEMs Benchmark Source"
-        },
-        {
           "title": "US Start-Up Emerges as Solid-State EV Battery Tech Leader - Energy Intelligence",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uY1ZQaW1Ic2FzMW53UVlkLXhQVnVESlAtZ180V0FrUkk1NnkzUTIzQ2s4Q21mZHlhLWFzcVl0bmoyNm9MYmpsNk0zTjlLalA3UHZacVgwWjJFOTN0OGxKSXJtbVNWUUJSVlg5cU05RVVldw?oc=5",
           "pubDate": "Thu, 17 Dec 2026 23:00:04 GMT",
@@ -1821,11 +1821,18 @@
           "description": "US Start-Up Emerges as Solid-State EV Battery Tech Leader Energy Intelligence"
         },
         {
-          "title": "Shell Built A Tiny EV With Hyper-Fast Charging And A New Cooling System - InsideEVs",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fcDExRUc0ejRMdHFwVmdSdDBUOVRBTXlNTTlFYXFPcnVBQVFhenJwazBHdzA0V3FRRTZ4Q0MySzQ3SHlaRDZaWFVOYlE0aTVQdWEzX1IwU2VmQ3lkYnpuWkpOVE56ME9IN1lxZTVEVF90SGhX?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:26:22 GMT",
-          "source": "InsideEVs",
-          "description": "Shell Built A Tiny EV With Hyper-Fast Charging And A New Cooling System InsideEVs"
+          "title": "European megawatt charging a growing target for Chinese OEMs - Benchmark Source",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0Z6TDU3bUdORUVpbk03YTNvRU9oUnhUSjROVlBCRDNjTUkwNWcxM2l6djY1Wi1zXzdLTVMwTmh0MGd5T1dJSmJpY2liekxCcmpQcFk3bGs0VzgzRENCcDJoQ3lVZE9HRm9KQWNGSU1XRnhYUnFpNGJUUlc4NVJCeUZDRVhYOUV4Yks0VHNkZEVGdlgzZDNkQk5aSkhMZkYtZWJQTjhEUGs?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "source": "Benchmark Source",
+          "description": "European megawatt charging a growing target for Chinese OEMs Benchmark Source"
+        },
+        {
+          "title": "China EV battery complaints jump nearly 60% as warranty disputes mount - CarNewsChina.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWU1vN1kwcGZGYmFkRW5ncmYzWEdKd0VqUy1hZFdKOVQxYjQ1OHNqeHoxang0OVV4SDFmZVhEMjV0ZlU4dWxTbGVjMW5KTFJMY3M4WFp5RzdCdnNiZURCODhuenNCNkhmZ0VaSlpLV08yaWZ1TndoMHpld1U4TkRFbGR6SVJIMGxLcjRFdTU5aFZoUVJIaTd4c3dhdWQwZkRZT1ZMTWFR?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 02:16:00 GMT",
+          "source": "CarNewsChina.com",
+          "description": "China EV battery complaints jump nearly 60% as warranty disputes mount CarNewsChina.com"
         },
         {
           "title": "The Number of EV Chargers in Each State - The Motley Fool",
@@ -1835,11 +1842,11 @@
           "description": "The Number of EV Chargers in Each State The Motley Fool"
         },
         {
-          "title": "BMW Reveals Details of Its Gen6 EV Battery - Electric Cars Report",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazFHeXdTNFJFVWU3dkp5NkJMTjhiNm5PUmo0MnZDVTZFTzFwcVROYVlSY2Q0MXNOd09VUXduZ3ZvRUhzRkc3bEFqM19vMXhzc0JOZ0xIUHlFU0Y5Vmw4a3NDaWpHQVg5UHV3anppZHJ3aVNCUXFGZWxYM1JxemNNN01yNFpSakxrcUFiME9PQ2RGd284enc?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 08:31:59 GMT",
-          "source": "Electric Cars Report",
-          "description": "BMW Reveals Details of Its Gen6 EV Battery Electric Cars Report"
+          "title": "500,000 EV Battery Health Checks Put 20 Models To The Test. One Car Stood Out - InsideEVs",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uMTB1WUtzeVBETFA4TnFiR0pDTzBxQ09JeS1xWFk0MW5yWml3N1EzeU1pSm82QXNPQVBqQnNTMTN6VkZVd01WS1lvbElveWhVT1lpYnpPNEtsZVVSdTVNMk5XMW4tSDdfME15Z2s4MA?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 09:17:22 GMT",
+          "source": "InsideEVs",
+          "description": "500,000 EV Battery Health Checks Put 20 Models To The Test. One Car Stood Out InsideEVs"
         },
         {
           "title": "Regulations and Recalls: Can EV Fire Protection Materials Capitalize? - IDTechEx",
@@ -1847,6 +1854,13 @@
           "pubDate": "Tue, 15 Dec 2026 12:47:07 GMT",
           "source": "IDTechEx",
           "description": "Regulations and Recalls: Can EV Fire Protection Materials Capitalize? IDTechEx"
+        },
+        {
+          "title": "EV, Battery & Charging News: Driivz, SaiFlow, CMT.AI, Hyroad Energy, Hangzhi Precision & PCC Hydrogen - AUTO Connected Car News",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOckhFamVTVkJpVlpvQ21VVy1PSjkxZ2FGOHNSbzQ4dTJZY19xWVRNNUthaDdtNG0zM1dNZDFSRjVxRkZmQXhMV2tWVS1QT2M1QnhXMC1WcldSV2tsS2F1bDA0OURDWmRUOHI1cHpCX0pNbjRsZ191ZGlabG54X2dKYnRyVHdIUEQwNjJUMGN0eUFQdmVseFdJVHlqd2ItQ2huU0tURjdwYVdWdXVueF9sRUtQQU1xd3dXZlZCYVZpTVBkd3hoZHRjU2tBZXRkZw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 22:29:34 GMT",
+          "source": "AUTO Connected Car News",
+          "description": "EV, Battery & Charging News: Driivz, SaiFlow, CMT.AI, Hyroad Energy, Hangzhi Precision & PCC Hydrogen AUTO Connected Car News"
         },
         {
           "title": "Yes, You Can Jump-Start An EV. No, Not The Way You Think - Motor1.com",
@@ -1861,13 +1875,6 @@
           "pubDate": "Wed, 16 Dec 2026 17:48:29 GMT",
           "source": "Charged EVs",
           "description": "ABM installs charging infrastructure for Cincinnati Metro’s first battery-electric bus deployment Charged EVs"
-        },
-        {
-          "title": "500,000 EV Battery Health Checks Put 20 Models To The Test. One Car Stood Out - InsideEVs",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uMTB1WUtzeVBETFA4TnFiR0pDTzBxQ09JeS1xWFk0MW5yWml3N1EzeU1pSm82QXNPQVBqQnNTMTN6VkZVd01WS1lvbElveWhVT1lpYnpPNEtsZVVSdTVNMk5XMW4tSDdfME15Z2s4MA?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 09:17:22 GMT",
-          "source": "InsideEVs",
-          "description": "500,000 EV Battery Health Checks Put 20 Models To The Test. One Car Stood Out InsideEVs"
         },
         {
           "title": "Pickering adds 2.5 kV LXI switching modules for EV battery stack and inverter testing - Charged EVs",
@@ -1891,6 +1898,13 @@
           "description": "AIT coordinates EU-funded SUCCESSOR project to develop LMFP battery cells for EVs Charged EVs"
         },
         {
+          "title": "Why Your EV Charges So Fast—Then Suddenly Slows Down - Motor1.com",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2FHMDl4T0tjQTUwVzN1ZHY0Wm5pYjNhNXJ5NnBXeFpnYnZHTFBaWVNQb25VN3lWMWp2UEdpZ1Yta08xQlRSUnNZbXo1SlVncXdUeUtBRlpoX1JxY056ZWU4YlVjYkpqTmlnOGVhWFVCeDY1dUpOT0FrdHo3R1FyUXN3Qmw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 18:15:52 GMT",
+          "source": "Motor1.com",
+          "description": "Why Your EV Charges So Fast—Then Suddenly Slows Down Motor1.com"
+        },
+        {
           "title": "Versinetic launches new charge controllers, expands its modular EV charger platform, and offers a free cloud security assessment tool - Charged EVs",
           "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR2VKbTFOd0k4OHNXT1dvSFhfalVVUFV2Z0tmd3VmV3Z4MG85OXJKMjgtNElwei1NR1JEdUJ6cjZVR3BNVnk4dlEyNGlqVWNVa3ZYOHVlSjhBOUlsOGxtX2FNNG5RaHE5dERoM21vd2c1cXN5dlhmdUN0OElqX0UybkVCU0VDYW1LaUFlbmlaWVFvYjRDR1JGTFJHSHlTVDlLRzFXYUVqNXFTd3FDLWs1aDFzdFAxRURRcnhadVAxLVN0N05SWksyLW8zWWoxY3VadGhWa1V6R0syWkx4ZE05WGxVLVJaTG1hUFRMb2hydFZVUnR2ejhj?oc=5",
           "pubDate": "Fri, 18 Dec 2026 17:06:46 GMT",
@@ -1905,25 +1919,11 @@
           "description": "BMW uses Huntsman’s SHOKLESS encapsulation foam in its Neue Klasse batteries Charged EVs"
         },
         {
-          "title": "Why Your EV Charges So Fast—Then Suddenly Slows Down - Motor1.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2FHMDl4T0tjQTUwVzN1ZHY0Wm5pYjNhNXJ5NnBXeFpnYnZHTFBaWVNQb25VN3lWMWp2UEdpZ1Yta08xQlRSUnNZbXo1SlVncXdUeUtBRlpoX1JxY056ZWU4YlVjYkpqTmlnOGVhWFVCeDY1dUpOT0FrdHo3R1FyUXN3Qmw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 18:15:52 GMT",
-          "source": "Motor1.com",
-          "description": "Why Your EV Charges So Fast—Then Suddenly Slows Down Motor1.com"
-        },
-        {
           "title": "XD THERMAL and JSW Energy develop liquid-cooled battery enclosure for commercial EVs - Charged EVs",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaE5aWkZ0WlQxTWZLVmFPekUzWnhvOVJYaWU0RFY0N3dveS03TGdTQUctTGVHX2JrZFFWUVJqcDFIZzhBZEJiNHFpcldQd1dQU0VVWFpYbG1ZRkhCaFNrMUplanYxdlBLdGx2VVNwZ05oZTZpU2pYMzFyTFVMVk5NVGxZRnNyeGJyQnV5cDZVWXdXRGdoQXlhT0RKMTdhZElLMzFDZXBESndkWGRta0QzWDl5MzVnQWVJ?oc=5",
           "pubDate": "Wed, 16 Dec 2026 18:08:30 GMT",
           "source": "Charged EVs",
           "description": "XD THERMAL and JSW Energy develop liquid-cooled battery enclosure for commercial EVs Charged EVs"
-        },
-        {
-          "title": "EV, Battery & Charging News: Driivz, SaiFlow, CMT.AI, Hyroad Energy, Hangzhi Precision & PCC Hydrogen - AUTO Connected Car News",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOckhFamVTVkJpVlpvQ21VVy1PSjkxZ2FGOHNSbzQ4dTJZY19xWVRNNUthaDdtNG0zM1dNZDFSRjVxRkZmQXhMV2tWVS1QT2M1QnhXMC1WcldSV2tsS2F1bDA0OURDWmRUOHI1cHpCX0pNbjRsZ191ZGlabG54X2dKYnRyVHdIUEQwNjJUMGN0eUFQdmVseFdJVHlqd2ItQ2huU0tURjdwYVdWdXVueF9sRUtQQU1xd3dXZlZCYVZpTVBkd3hoZHRjU2tBZXRkZw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 22:29:34 GMT",
-          "source": "AUTO Connected Car News",
-          "description": "EV, Battery & Charging News: Driivz, SaiFlow, CMT.AI, Hyroad Energy, Hangzhi Precision & PCC Hydrogen AUTO Connected Car News"
         },
         {
           "title": "Lithium-sulphur battery breakthrough could pave way for lighter, cheaper EVs - The Driven",
@@ -1940,18 +1940,11 @@
           "description": "Geely comments on use of AI for charging electric cars CarNewsChina.com"
         },
         {
-          "title": "I Drove Mercedes’ New EV With A Silicon Anode Battery. The Future Is Here - InsideEVs",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5obHU1cUNoU3MtY0UxRjBhejhiQy1ZaVh0STN1VDBUWW5OTFNvTDd0WFZMUzA2eExpSDUzUkQ1dWlmZXJldE1pUkRlWGZoZ2l4Y0Z2UTI2bmFhc3F2NElBNE1OQk9iUjJPVEFpdTJ3TXIzOFlYTmFqX2tB?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 19:55:36 GMT",
-          "source": "InsideEVs",
-          "description": "I Drove Mercedes’ New EV With A Silicon Anode Battery. The Future Is Here InsideEVs"
-        },
-        {
-          "title": "Hyundai’s New Santa Fe Will Go Electric And Keep The Gas Tank - InsideEVs",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDNOMnY2NUhDeC1FT01Hc0IxMDVGT1BiZkNhSnlybThvN2k5MkpfR3NaSG94ZmN3ZE1YSHlkNjcycU9FVktZRnZmdXBoMFJwcU16R1lPOEZlQUhLTFNWV3gxekQ2eFlaOTBWUmpjRy0xTURiOUU0bTZPLXA5TDNWUQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 19:17:16 GMT",
-          "source": "InsideEVs",
-          "description": "Hyundai’s New Santa Fe Will Go Electric And Keep The Gas Tank InsideEVs"
+          "title": "What Is An EREV? Why Automakers Are Putting Gas Engines Back In EVs - Motor1.com",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44LXhmenAtdGZxOFBjVEdsWGpDQnJEY1hrdC1lMXlMZmltZk02UGxCSll3SEFkSWZtQTNha0tuYmk4Z3llbkU3blBUcDBXRUcyb2ZKaWNRNGZRbGs0bHlyMlZlR2Rldw?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 21:53:46 GMT",
+          "source": "Motor1.com",
+          "description": "What Is An EREV? Why Automakers Are Putting Gas Engines Back In EVs Motor1.com"
         },
         {
           "title": "Frozen To -22 Degrees, BYD’s New EV Just Charged To 97% In Only 12 Minutes - InsideEVs",
@@ -1961,11 +1954,18 @@
           "description": "Frozen To -22 Degrees, BYD’s New EV Just Charged To 97% In Only 12 Minutes InsideEVs"
         },
         {
-          "title": "BYD Is Building Its Ultra-Fast Flash Charging Network At A Ferocious Pace - InsideEVs",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wMmU2SmtydTBaZlNVNEJBN2lERUNwODUzY1dSVXQzUm1BY1p3MjZlb2p0WDRxRlJnYUZPZEtSMkVpaW51Ui0tVlVKQk5oYTZjQnpybHRpME1QeFg5cFgzRUdNc3dRZzFNbUdRYVZ5UQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 19:47:49 GMT",
-          "source": "InsideEVs",
-          "description": "BYD Is Building Its Ultra-Fast Flash Charging Network At A Ferocious Pace InsideEVs"
+          "title": "Eighty is Enough: Planning your EV road trip for the holiday season - EV Central",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ0tNaDJjNTZrMm4xY1JGZlp5WVB6VUpCS3ZET3N4Z19FNDBIemxSVXdhZUpzWVpjZml6eklkLW9YTmRXRUg2LWVaeURJRlNPcHBRZTVRYjZZZzZZQ3R2d3RUWFVrNGxWRV9yeFdLTmRLWnRWTm9WNFZDMjVtb2U1d0RaQmRieUZKbF9qYXRna3p4TDdyTThj?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 17:01:08 GMT",
+          "source": "EV Central",
+          "description": "Eighty is Enough: Planning your EV road trip for the holiday season EV Central"
+        },
+        {
+          "title": "Thousands of Jaguar EV owners are facing charging limit over battery fire fears - This is Money",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkpyX3g5el8tSTZ1OEVqbmd4czVWc3pyczVsd2xGek9raGgxeFoyQkVNLUJtWkpmUTUzdkVYX0hDRUNHSURZczlFWlo4TnFyWFQ0bHliNlFjQmQxSzlHeUF1M3ZrQ2o2YTNHb2hjT01WTFo5Tm1VZG5yUUgzUU5zQV96NXVLd1ZMSjZKUk43RHl1N2cxcklTaF9jZlRjVldlSzVRQW9FRUtNTjdoU2kxX1dYLTl1Tjh3aEhkZko2ZjNJOUk?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 00:32:00 GMT",
+          "source": "This is Money",
+          "description": "Thousands of Jaguar EV owners are facing charging limit over battery fire fears This is Money"
         },
         {
           "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk - The Telegraph",
@@ -1982,18 +1982,18 @@
           "description": "New breakthrough in EV battery technology: AI-controlled charging could increase battery life by nearly 23% TechPana"
         },
         {
-          "title": "1,000s of Jaguar EV owners face charging limit over battery fire fears - This is Money",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkpyX3g5el8tSTZ1OEVqbmd4czVWc3pyczVsd2xGek9raGgxeFoyQkVNLUJtWkpmUTUzdkVYX0hDRUNHSURZczlFWlo4TnFyWFQ0bHliNlFjQmQxSzlHeUF1M3ZrQ2o2YTNHb2hjT01WTFo5Tm1VZG5yUUgzUU5zQV96NXVLd1ZMSjZKUk43RHl1N2cxcklTaF9jZlRjVldlSzVRQW9FRUtNTjdoU2kxX1dYLTl1Tjh3aEhkZko2ZjNJOUk?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 00:32:00 GMT",
-          "source": "This is Money",
-          "description": "1,000s of Jaguar EV owners face charging limit over battery fire fears This is Money"
-        },
-        {
           "title": "Lotte's EVSIS plans to expand high-power EV charger supply in North America - Chosunbiz",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQVlFtV3hIWmhMS1ZFSWtQek15Wl80ZjRuNmpJOGhET2hDand2Z1poYXRjYVhqSFpTcTF2MVByeFpQT2Q5b1NOSi1TcVdaV0NfOExaUEFrN2d3YkRCNnFNTjlfY0tlNlY5OFd1a1pTMnhUeU1WUzZSQlF30gGOAUFVX3lxTE05TjFSZlFQbzAwalVPZUJ4bUlpemJsMWNpNjc4bGFidzNCQXMyNThCZ1ViYU9ETXRGd0lJWENOSWlQLU5QaWhTVURqc2NUUmdXTTNLTjdYMW1Xb0F3RGc4eVcyekNYaGRlcnp2aHRGamJfQUhuLTZsOGN0c0pCbGs5NnBBdzYtSm4xOC12ZWc?oc=5",
           "pubDate": "Tue, 15 Dec 2026 01:40:00 GMT",
           "source": "Chosunbiz",
           "description": "Lotte's EVSIS plans to expand high-power EV charger supply in North America Chosunbiz"
+        },
+        {
+          "title": "Don’t leave consumers to foot EV battery bill, experts say - Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRW9CekN1a3pXYXNvT0tzN3I0MGx1RGNIOHRkT2VuZ0Q3QjhRTmJsdUthSkx2bzBqZWZnU3BpVnl5RUNybUp5dFZpemc2RlhtaU9sYndSZ1NQQm0tMjQxQXFoVzZmRC1QbnEzQWU1Z1VxRE5lZEdjN3ZRUTJ5U3hkVGctZ2JnUV8yTXFOTVFIdHhSbzl3aW85YVg2TEJqMEZQTHFqT1BIY3UzM2JrZW9zbFMzMkdrUlVsNWc?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 02:30:00 GMT",
+          "source": "Free Malaysia Today",
+          "description": "Don’t leave consumers to foot EV battery bill, experts say Free Malaysia Today"
         },
         {
           "title": "Why you should only charge your EV to 80 per cent - CarsGuide",
@@ -2003,11 +2003,11 @@
           "description": "Why you should only charge your EV to 80 per cent CarsGuide"
         },
         {
-          "title": "The BMW iX3 Just Beat Every Competitor In This 620-Mile Road Trip Challenge - InsideEVs",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNGZYNlRnX0w2UjBvZ2hzSHMya0QxcEV1MGFmejViMjlVOFpaeXExQnNiQkhWa3hWS1pFMWY4Vnkxamo5OWctTE1rRGlQSUtqTlRiZjBxWWxoUmtMVlBUTXdpb0prcS1nZHpVQlFYalN2VzVnQ0xPZnl2TGFNWk9OQ3hWc0V3STNKbk9Yaw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 20:26:18 GMT",
-          "source": "InsideEVs",
-          "description": "The BMW iX3 Just Beat Every Competitor In This 620-Mile Road Trip Challenge InsideEVs"
+          "title": "Best electric cars 2027 – the EVs to buy and those to avoid - What Car?",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SRGJiQ1JtWC04TGwzeXpqbzhqaThZdlR5NVZvX3EyTjZ0TGFXLUNlRWpyWGlRUHJpQTVsanpVVWhxMENISW1sT1dGWTVNcUJTSWJmUTJwMU9rb0ZzdFE?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "source": "What Car?",
+          "description": "Best electric cars 2027 – the EVs to buy and those to avoid What Car?"
         },
         {
           "title": "Chinese company 'shocks' the market with electric vehicle battery that can fully charge in just 36 seconds. - Vietnam.vn",
@@ -2031,11 +2031,11 @@
           "description": "7 questions to ask if you're planning solar panels or EV for 2027 RTE.ie"
         },
         {
-          "title": "Households to be taxed for electric vehicle chargers - CarExpert",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTl5WU5VYWU2R2hVMHAxZnZiWnZuNXJmVEJJUm9BVHdEU0k4Q0xXLXl4NHJibDdyYWxTUzJVWXhQU0huWkE1ejBOaTRkWHJ0ZVVGV0FsNGM4aEFGRUp0NnBoelRnNnNJcV91RFJxYkpsREhjOHdZY0VycFR0Tnp0MGx5aTlDWWFEb2JIODdpUURrZnhl?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 20:00:00 GMT",
-          "source": "CarExpert",
-          "description": "Households to be taxed for electric vehicle chargers CarExpert"
+          "title": "China Sees Nearly 60 Pct Jump in EV Battery Complaints - Tempo.co English",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjdub01YeWNJNGs0MUlYeTIzN2RUTmhWU2xNa043c3hFR3BHY2ZoTnU3Q2ZtQW5HN0tOOUdhMmhhNEFFT0lRU2t0SVFRN0JFVXRzRGpmdkViZi1pTUdIMkM5eXJjNk5lYWZ3OGl2UkQzMmgxVjUwaUdEbGt1ODhfOUJqc1dMSUliT1R2b2h5UQ?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 07:02:11 GMT",
+          "source": "Tempo.co English",
+          "description": "China Sees Nearly 60 Pct Jump in EV Battery Complaints Tempo.co English"
         },
         {
           "title": "Inside the Electric Viking’s Home Solar, Anker Battery, and EV Charging Setup - Energy Matters",
@@ -2045,11 +2045,11 @@
           "description": "Inside the Electric Viking’s Home Solar, Anker Battery, and EV Charging Setup Energy Matters"
         },
         {
-          "title": "Range anxiety? How to prepare your electric vehicle for a festive road trip - themercury.co.za",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2g4ZXpkaWVFYkx4Rzg3dVJ6T1RETXFCUVowdGN2NERkdEZQOHJUbmt5UVotb2FVamhFdzB5aUlvbTZZbFotamVIeUpnTndLZk94M05GNzZCbFlkNW9VVnNnSmE0SmZ3U2t1LUJtNkNZNTZ6R2pFaXhPYVpRTnNKbDFKNUkzRGNvUk1HdERQVWhIZVFoMExGYVNLOXViZ1BBdlFUaGI4dExNT1otWkF2RlczaXFZVURpSUpHWg?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 04:09:49 GMT",
-          "source": "themercury.co.za",
-          "description": "Range anxiety? How to prepare your electric vehicle for a festive road trip themercury.co.za"
+          "title": "Households to be taxed for electric vehicle chargers - CarExpert",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTl5WU5VYWU2R2hVMHAxZnZiWnZuNXJmVEJJUm9BVHdEU0k4Q0xXLXl4NHJibDdyYWxTUzJVWXhQU0huWkE1ejBOaTRkWHJ0ZVVGV0FsNGM4aEFGRUp0NnBoelRnNnNJcV91RFJxYkpsREhjOHdZY0VycFR0Tnp0MGx5aTlDWWFEb2JIODdpUURrZnhl?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 20:00:00 GMT",
+          "source": "CarExpert",
+          "description": "Households to be taxed for electric vehicle chargers CarExpert"
         },
         {
           "title": "Delhi-NCR Sees Dense Fog: 5 Things EV Owners Must Check Before Long Drive - NDTV",
@@ -2059,11 +2059,25 @@
           "description": "Delhi-NCR Sees Dense Fog: 5 Things EV Owners Must Check Before Long Drive NDTV"
         },
         {
+          "title": "Range anxiety? How to prepare your electric vehicle for a festive road trip - themercury.co.za",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2g4ZXpkaWVFYkx4Rzg3dVJ6T1RETXFCUVowdGN2NERkdEZQOHJUbmt5UVotb2FVamhFdzB5aUlvbTZZbFotamVIeUpnTndLZk94M05GNzZCbFlkNW9VVnNnSmE0SmZ3U2t1LUJtNkNZNTZ6R2pFaXhPYVpRTnNKbDFKNUkzRGNvUk1HdERQVWhIZVFoMExGYVNLOXViZ1BBdlFUaGI4dExNT1otWkF2RlczaXFZVURpSUpHWg?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 04:09:49 GMT",
+          "source": "themercury.co.za",
+          "description": "Range anxiety? How to prepare your electric vehicle for a festive road trip themercury.co.za"
+        },
+        {
           "title": "Ownership concerns remain key hurdle to faster EV adoption: Honda Cars India - ET Auto",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdXRzcTVXd2VpTENmUC1SV0N2SDFxVkdkWjhQeVhRSHhabU1FRGdBOFVkM0VjT0lQazNTbzN3c3MtZ2RqZmZZMkhKZTRNYmc4SGdySVVvakdvSUtaOHZWcThzWGJpc3VpSExEN051Q1ZJRnEycGIxU05keERlaExNcExLVmhVV3lZUFk2QVNOLVc3XzZSV2pkempSaTk1eTBRanNQOGZNUVNrSXBya0gyOGNXWHpoZHUxUW5TdWVhVUpTb0NoeWZrRlJ2dFFPVWZtQnFWQ0dvcTRHVGhGMjk3UnJCX0zSAeoBQVVfeXFMUGllREpzMi1ybTFON3AzS21sYndxU09peDBTbXdzXy1adEV5WnV3RmZGRVJfNHY4NUNBZU9jZTN0ekRaNGR1dU44SkZUWS1BeGVKWEc4UzZUb3g5cEMwN01QcnNoQXF4UFFqazNTUXpXMlFrc0I0QldOVkFTRFRJNEtVemNyWmFiUTFIb3RveE1fNDZiMnNicGE2a01XWmpNZ3BucF9ZWGFDM2lqd2hLaW9VbGg2TzVTSmpSTThDS2VVX2VjQWpOXzNIT0tPOWVBNllkRUd5T0hOYVVObko0RVg4dHFlRUJIZ093?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 02:07:54 GMT",
+          "pubDate": "Mon, 21 Dec 2026 08:04:29 GMT",
           "source": "ET Auto",
           "description": "Ownership concerns remain key hurdle to faster EV adoption: Honda Cars India ET Auto"
+        },
+        {
+          "title": "New research debunks the myth that electric vehicle batteries fail quickly and reveals the ideal charge level for long-term parking. - Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUpBMmFGVmhNcnFXVV9mVmZ4MFJVZ1hiZkl6LUs3MHJlVW56OUlvWkxxSEM1S3d0OE4zcXQyeVFvREZPNlR2Sm50ZDBOSDdKWFpkbEVjczdlU2pDWVc1b1lJdnIwd0lnV1NFQ0xlUlRlYzN4Vkk3al9yOEtVWUxyZ3hPOFVFSW1sMWxPWlhITzV2bGFQN3E0MmdJY091ZmJXdUlmb2VTMDlrWURWLW5VaWZoWTdmQnp5ZzVsWVVnOHpSLTJQSWlCMHRR?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 11:34:47 GMT",
+          "source": "Vietnam.vn",
+          "description": "New research debunks the myth that electric vehicle batteries fail quickly and reveals the ideal charge level for long-term parking. Vietnam.vn"
         },
         {
           "title": "ChargeSini Announces New EV Charging Rates Effective January 2027 - Carz Automedia Malaysia",
@@ -2101,16 +2115,23 @@
           "description": "What Happens To Old EV Batteries? TNB's Reuse Project In Malaysia Carz Automedia Malaysia"
         },
         {
-          "title": "EV Charging Station Manufacturing Plant Setup in India - IMARC Group",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOU9NNVhLNXcxMUp0VDFDMWNweGNQcUstckE3M3Q1bkQ5UnRHY1BSWklfQ3ZtV2RiN1lTbWNydy1KTjFPeDFLLUs1VVdsNDd2XzJwcTV3R05LSXhJX2Z5LUtmM2xLWTdhcHpkQm1TcFV4TGZ4bTR1cFRYekdPT2pub1puLUNYRGR4cTlBbV9Md2FKQzROaVZrTXBoQ2ZHd3E5bGtsU3VLcDc?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "source": "IMARC Group",
-          "description": "EV Charging Station Manufacturing Plant Setup in India IMARC Group"
+          "title": "Honda Alpha EV Has India's Best Battery Warranty: Brand New Battery In Case Of Faults - Cartoq",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SOW9EYlVHdEc4Z19qdWhZRG0yTDhadGVOMmxVUmtITzVsUzk1TDlXTHc0VFZwRVc0Tk9aTE50YjhKdTJQU1JpYnBYaGF0NGVDX0c1LTZyS0Q3NnRCNnc1bzhoREVQRWRFdjlRNENrb09yWDFiVDRaZFZORW9kaUk?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 05:15:18 GMT",
+          "source": "Cartoq",
+          "description": "Honda Alpha EV Has India's Best Battery Warranty: Brand New Battery In Case Of Faults Cartoq"
+        },
+        {
+          "title": "Vehicle-to-Grid Technology: Turning EVs into Energy Storage Solutions - Straits Research",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0ZjcTNhSGdGTmcyY0NxX2pZb001U01za0tXS3JZRVgwMG1NS0FYUUowZjNCUG9GOHZRYjVPTEIzZkhkQm1BZFkxMUVBMHFWMjlpcEhXSkFkZGFlTlhkY09KdnUtTTZrMmJlQldwdWVzbGtMV0lOUWFZckdvLTNKTDgyNFJaWjJOTkEyVzRoa3p2VUdhbkE?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 04:30:42 GMT",
+          "source": "Straits Research",
+          "description": "Vehicle-to-Grid Technology: Turning EVs into Energy Storage Solutions Straits Research"
         }
       ]
     },
     "robotaxi": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs - Investor's Business Daily",
@@ -2190,13 +2211,6 @@
           "description": "Elon Musk: Optimus Robots Will Clean Cybercabs at Private Superchargers BASENOR"
         },
         {
-          "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk - Teslarati",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlJjckNsUUJja1ZqUWlkVUFVZEJ5YTRxd1VZcGJSekxmUll2bXU2bXBqb1pxdGdQaW92bWRFS2Z2RkltZkxwMEduMDFGSHVsUWZDZzNzdmVkbW82LWZCQlVMWnJoTENqaDhxRGNTa0Vybks2M1lVV0VhZ2RZOUtvbWJ1QndGWkZERUpxbFUxcGxYZ0t2R21aN0pGTQ?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 06:40:43 GMT",
-          "source": "Teslarati",
-          "description": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk Teslarati"
-        },
-        {
           "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars - 24/7 Wall St.",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVpUVG1sZWU2WmhVbUl2TVNNSHFjUzV1ZTVtalRIX2d5SzE2TTZ1eDdhQWpSeEduekJMTWV3RExsQUxPOVlBQ0NpS0ZWRlk4aHBCNEZDZy05d184NjFfNDRHTkNMWWZJQ0NHRjZoSXJNNkgwVG5od2tnUUxfY3UzVm9JOVliQ04weEtMRUxUMTQ5R2pNYXQxMU5BVWRUX1NVbkJ6WDQwcXNEQjlfcGRLVlZHZVlDRldUT2V5MUlfcVNlRFRjRGc?oc=5",
           "pubDate": "Mon, 14 Dec 2026 12:32:00 GMT",
@@ -2246,11 +2260,11 @@
           "description": "Tesla's Optimus Training Footage Emerges: Operators Walk Over 7 Hours a Day as Elon Musk Bets on 2027 Mass Production BigGo Finance"
         },
         {
-          "title": "After the SpaceX deal collapse, Tesla is cannibalising its car business to fund Cybercab and Optimus - Dealroom",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanRjQVQ4bGZVMHZXSW1zb05FODlncFZmMWY5VFBTRDlCYlEtb093ZTNJbTQ1cVllYnB4YnhSQlhUWE16cVRPOVdNQ0FHcUhDS2phNGZsUGhSTzJDMGlLZEVSdm9nNkdTbjBJV2VrM0tfcFVJWEl3cHFNMGliUEJEbF85bG1tMDlhdFY5RnM0Ny02NXhyeGNVNFMxcEdHM0FYbTdEUWUyWEpQOXl0Rk1lcXBwcXRqRlRsYWRqRENvRVlWUGxYS0ZHb3JCYko4Zw?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 07:12:02 GMT",
-          "source": "Dealroom",
-          "description": "After the SpaceX deal collapse, Tesla is cannibalising its car business to fund Cybercab and Optimus Dealroom"
+          "title": "Tesla Cybercabs Outnumber Waymo’s Entire Robotaxi Fleet in Texas - Electric Vehicles",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTJ3ZE1oTzU4N0Q4NXRjcmJvdzhjZnIyMjVqclVuandnelM4M2FURzJYNmJUdDVKWi1zc0U3allDN0JWWF96S2JBM2w4eGRRVnNTSk5zNFoydWFiRk9VOFliSDdDQnVvdEstNHRIRlJKLWxIeVNqVktNeHp4WHc3cEhwcjZBZmJoUUNrcWJCc2E2V25KWXQxREtNM1hxSU9E?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 12:23:00 GMT",
+          "source": "Electric Vehicles",
+          "description": "Tesla Cybercabs Outnumber Waymo’s Entire Robotaxi Fleet in Texas Electric Vehicles"
         },
         {
           "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it - Moomoo",
@@ -2258,6 +2272,13 @@
           "pubDate": "Fri, 18 Dec 2026 03:51:33 GMT",
           "source": "Moomoo",
           "description": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it Moomoo"
+        },
+        {
+          "title": "Tesla Cybercab Ride Costs $13 in Austin, Under 70% of Uber's $42 Surge Fare - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQzM2LWM2X2ZCR0pRcU9INkxfbnk2bE1GU1NPcFdQTV93QnlUQXU1M2ZHbEdQOVg5NWtqZXNfYS1MNE11cVhJdEpYZlpjdFZiR1VZTlVlSjhXU1BBODBwMEFBN1c0MThCdmpMcW5uRFRnZ0JTMlE?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 13:55:00 GMT",
+          "source": "BigGo Finance",
+          "description": "Tesla Cybercab Ride Costs $13 in Austin, Under 70% of Uber's $42 Surge Fare BigGo Finance"
         },
         {
           "title": "Tesla Austin Robotaxi Charging: 120 Stalls, 3 Fleet Counts - shattered.io",
@@ -2288,13 +2309,6 @@
           "description": "Tesla Suspends Robotaxi Service Just Two Weeks After Texas Expansion as Driverless Cybercab Slams Into Road Barrier www.techtimes.co.uk"
         },
         {
-          "title": "Tesla Cybercab Ride Costs $13 in Austin, Under 70% of Uber's $42 Surge Fare - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQzM2LWM2X2ZCR0pRcU9INkxfbnk2bE1GU1NPcFdQTV93QnlUQXU1M2ZHbEdQOVg5NWtqZXNfYS1MNE11cVhJdEpYZlpjdFZiR1VZTlVlSjhXU1BBODBwMEFBN1c0MThCdmpMcW5uRFRnZ0JTMlE?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 13:55:00 GMT",
-          "source": "BigGo Finance",
-          "description": "Tesla Cybercab Ride Costs $13 in Austin, Under 70% of Uber's $42 Surge Fare BigGo Finance"
-        },
-        {
           "title": "Tesla at 200x Earnings Loses Its Takeover Premium - shattered.io",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc2lBUk1VQkNwQUJKSGtuMDloVGMtZmEzQWdwMGpuSWh3b0lvZlRZVXVPeFBzUUViUE5zMjQ4Um9pVkNGV0RtSTR4REtlbGg5LVZYYVV3QUNxR1BwZ2N4SXNTZGdFMnd4WFlvdGg5RzhTQXNVc0dWSm5RR2w4MWhPUlFuU3c3TzFMVGNZU1E2eFYxRjg?oc=5",
           "pubDate": "Tue, 15 Dec 2026 00:31:33 GMT",
@@ -2323,11 +2337,11 @@
           "description": "Tesla App Hints Your Cybercab Could Drop You Off and Park Itself Tesla North"
         },
         {
-          "title": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more - Tesla Oracle",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV09kSV9wUzd3X0tZZHhyczFvMEFERUJKZHBvYWlvSHp1WWhQLTJJQnVWd2F6aXl2SEg4bmxPdTQtN0hMWEwzUHNzVVJzYTlVdzBfZ3Z6cWd1WjVDSHBaM1dSV1ZOQno0cmNKc3NIanFXMWRHODN0ZDQycEwzLWcyWElaWlFyQ1c4UWktX1JuOUdtamozSVdiZVVwN3BHYkpONWRVQ2ppclBPZkk5UjNPQXFwZFJrYkV4YklxRzRZUGlsLWlKX3JmNFdtYzIwWklaRXJDaUdBMmhHUDYzRzhNaGtEVDFDN2VpMm5iSVVYaURmUVhKQ1JrRFBBVHY?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 10:33:24 GMT",
-          "source": "Tesla Oracle",
-          "description": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more Tesla Oracle"
+          "title": "Tesla Robotaxi Poised for 2027 Breakout as Musk Pitches Car-Free Future - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vNThQb2dua2FwOC1iaHR4REVyOTV0TUgzZ1hNRkZCdTZ3bDcxenl5OUFlSjdjRnU1SE5TSDYxalhUZEJ2OXRXWm12Ymc1OXEtVFJfd2VYN2JEay11LWFQR1NVT3pJQnhZN3I4ZHU0SDZBYXJ4dGc?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 02:25:00 GMT",
+          "source": "BigGo Finance",
+          "description": "Tesla Robotaxi Poised for 2027 Breakout as Musk Pitches Car-Free Future BigGo Finance"
         },
         {
           "title": "Bill Ackman Holds Uber Through a 29% Slide—Why George Soros Just Bailed - 24/7 Wall St.",
@@ -2351,11 +2365,18 @@
           "description": "Tesla Holiday Update 2026.44.25 goes wide release for legacy HW3 and non-FSD HW4 cars globally Tesla Oracle"
         },
         {
-          "title": "Tesla starts the rollout of the 2026 Holiday Update with FSD v15.1.1 to HW4/AI4 cars (first impressions, release notes) - Tesla Oracle",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWWJXYUJFUHh5T3VOSUsyc1lTNTR0bDFLV2Q5VzVYS3F0V2NycmV2RS1hcEg4d2JaUzZGWWF1aklYYXRpbjBUVzhBc1R5anBOQzRlWmJWUXY5UFl3ZVpSXzQzcnJtOGNSR3psX0wyZzRMb0s4LWZfMFhhbTdDU2RIUW02akV6REx3dlFpMFNndjJRUS1LNDFuZHhYWC0xbmx4VnFGYzZYaGdpSHV3Qk5wS05raUhXQVNFZ2ktVGlrQlk1anQtcy13VVc2elM3akxKRWpETzF5a2VqbV9LNklCejlsZWMteHBET1djMg?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 08:08:53 GMT",
+          "title": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more - Tesla Oracle",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV09kSV9wUzd3X0tZZHhyczFvMEFERUJKZHBvYWlvSHp1WWhQLTJJQnVWd2F6aXl2SEg4bmxPdTQtN0hMWEwzUHNzVVJzYTlVdzBfZ3Z6cWd1WjVDSHBaM1dSV1ZOQno0cmNKc3NIanFXMWRHODN0ZDQycEwzLWcyWElaWlFyQ1c4UWktX1JuOUdtamozSVdiZVVwN3BHYkpONWRVQ2ppclBPZkk5UjNPQXFwZFJrYkV4YklxRzRZUGlsLWlKX3JmNFdtYzIwWklaRXJDaUdBMmhHUDYzRzhNaGtEVDFDN2VpMm5iSVVYaURmUVhKQ1JrRFBBVHY?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 10:33:24 GMT",
           "source": "Tesla Oracle",
-          "description": "Tesla starts the rollout of the 2026 Holiday Update with FSD v15.1.1 to HW4/AI4 cars (first impressions, release notes) Tesla Oracle"
+          "description": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more Tesla Oracle"
+        },
+        {
+          "title": "Tesla's 2026: A Two-Car Company Bets Everything on Robots - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51LVp3bkhvaXZZNUU1UkRMSm1INENJYzdQYUlFT1BEWG5pUUhxQzk5eG1YNXYxRGY4RENnSzRVcGdVTDVfbkxfNnlfcVZtMEhoeHU2cGM5Z1hrWUJqZF84Qjc0aU9JMTdBQUxwN0prbkJOM04wa1E?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 12:55:00 GMT",
+          "source": "BigGo Finance",
+          "description": "Tesla's 2026: A Two-Car Company Bets Everything on Robots BigGo Finance"
         },
         {
           "title": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475? - 24/7 Wall St.",
@@ -2386,13 +2407,6 @@
           "description": "Tesla Gets $40 Million Texas Grant for $8 Billion Chip Lab Tesla North"
         },
         {
-          "title": "Tesla Shares Jump 6% as China FSD Subscription Listing, Miami Robotaxi Launch Lift Sentiment - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wMkFkbnBtSDdRUW9LVUNzUDQ1R1M1S3VfbUpnVy01aFBsN3JJbjN0SXk0NWlnSnVOQTZhSDdRcFl2MGFCbHdkY0FPUTg0LTFsbXpieDFqWGlCWWd5eXhZd0VqUGl3Wm5MQ2N3aDVRWnFpUG42NGc?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 18:55:00 GMT",
-          "source": "BigGo Finance",
-          "description": "Tesla Shares Jump 6% as China FSD Subscription Listing, Miami Robotaxi Launch Lift Sentiment BigGo Finance"
-        },
-        {
           "title": "Tesla Is “Increasingly Cash Flow Negative” as Capex Climbs, per George Noble. Can Optimus and Cybercab Pay for It? - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObFVKYThIU2xtdkc0S2ljRVQ3M1F1MEJkTWNNOFlWZHRUaDQyX2FWRm5UZjNrNFdKSmtnUVVEdXpnTFQxTG80eHRJbmk1LU5tekdOSGp3ZXdYbDZtc2FkTFBjMjQtaWZTbEk0RnZkdk9lZGs0bzFQRHl3U3hVTDhaUU5KU0IzSGhDU1pReGpjZkJWWWptTGNXYWhXY2t5aFJfX0VJaWxfTVh1TzZoY2RuVEMzLW9zeFJnWjFhNkdEUGVINXlWb0J6ZDhSaTYydy1o?oc=5",
           "pubDate": "Tue, 15 Dec 2026 20:03:49 GMT",
@@ -2400,11 +2414,11 @@
           "description": "Tesla Is “Increasingly Cash Flow Negative” as Capex Climbs, per George Noble. Can Optimus and Cybercab Pay for It? TIKR.com"
         },
         {
-          "title": "Elon Musk Forecast Tracker: Are His Predictions Right? - Everything-PR",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tT0o3YmdZZlhGOEVTc3Ewc3FOWGMyUFBUSndBZ2dfTjlaWFFGbGtGZlllYXdxTC1JVnEyQUhyUlJGX1NxcEpQTnIzTjR1ZzNJUTVQZzBJbkZxR25WRldPMWJn?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 05:24:04 GMT",
-          "source": "Everything-PR",
-          "description": "Elon Musk Forecast Tracker: Are His Predictions Right? Everything-PR"
+          "title": "Tesla Shares Jump 6% as China FSD Subscription Listing, Miami Robotaxi Launch Lift Sentiment - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wMkFkbnBtSDdRUW9LVUNzUDQ1R1M1S3VfbUpnVy01aFBsN3JJbjN0SXk0NWlnSnVOQTZhSDdRcFl2MGFCbHdkY0FPUTg0LTFsbXpieDFqWGlCWWd5eXhZd0VqUGl3Wm5MQ2N3aDVRWnFpUG42NGc?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 18:55:00 GMT",
+          "source": "BigGo Finance",
+          "description": "Tesla Shares Jump 6% as China FSD Subscription Listing, Miami Robotaxi Launch Lift Sentiment BigGo Finance"
         },
         {
           "title": "Musk defends Cybertruck shutdown, cites 10x profit potential for Cybercab - scanx.trade",
@@ -2412,6 +2426,13 @@
           "pubDate": "Thu, 17 Dec 2026 18:26:13 GMT",
           "source": "scanx.trade",
           "description": "Musk defends Cybertruck shutdown, cites 10x profit potential for Cybercab scanx.trade"
+        },
+        {
+          "title": "Elon Musk Forecast Tracker: Are His Predictions Right? - Everything-PR",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tT0o3YmdZZlhGOEVTc3Ewc3FOWGMyUFBUSndBZ2dfTjlaWFFGbGtGZlllYXdxTC1JVnEyQUhyUlJGX1NxcEpQTnIzTjR1ZzNJUTVQZzBJbkZxR25WRldPMWJn?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 05:24:04 GMT",
+          "source": "Everything-PR",
+          "description": "Elon Musk Forecast Tracker: Are His Predictions Right? Everything-PR"
         },
         {
           "title": "Tesla Stock Guide: Deliveries, Margins, Robotaxi and EV Demand Explained - MEXC",
@@ -2437,7 +2458,7 @@
       ]
     },
     "vehicles": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "5 New Tesla Models For 2027 - BGR",
@@ -2445,6 +2466,13 @@
           "pubDate": "Wed, 16 Dec 2026 13:17:00 GMT",
           "source": "BGR",
           "description": "5 New Tesla Models For 2027 BGR"
+        },
+        {
+          "title": "Musk Says Used Tesla Model S, X Will Top Their Original Prices - Electric Vehicles",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmR1QnRLOW5pN1o2VU1Ub2NEbG9HODloTDQxRXBYbFdQYUhlMmhDbDJ4aXlNS0tLOXptRDZIbVZfWnJsV01mMm4tMFo0cmhQaU51X0xEeEF1QjFhUlU3dGl0c1lNUERaUXIwMGVtdlhNc21weEFZT01SLUg1eVpCT3c4ai1ZNDFhNzJxTzd4cFJhSjgzZllJMmRkZElTZw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 11:05:00 GMT",
+          "source": "Electric Vehicles",
+          "description": "Musk Says Used Tesla Model S, X Will Top Their Original Prices Electric Vehicles"
         },
         {
           "title": "Tesla FSD V15.1.1 Reaches Model 3/Y & Cybertruck, Wide Release Soon - Not a Tesla App",
@@ -2466,13 +2494,6 @@
           "pubDate": "Thu, 17 Dec 2026 12:17:09 GMT",
           "source": "shattered.io",
           "description": "Tesla Ends 2 Models, Not Cars: 394,611 Built in Q1 shattered.io"
-        },
-        {
-          "title": "Musk Says Used Tesla Model S, X Will Top Their Original Prices - Electric Vehicles",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmR1QnRLOW5pN1o2VU1Ub2NEbG9HODloTDQxRXBYbFdQYUhlMmhDbDJ4aXlNS0tLOXptRDZIbVZfWnJsV01mMm4tMFo0cmhQaU51X0xEeEF1QjFhUlU3dGl0c1lNUERaUXIwMGVtdlhNc21weEFZT01SLUg1eVpCT3c4ai1ZNDFhNzJxTzd4cFJhSjgzZllJMmRkZElTZw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 11:05:00 GMT",
-          "source": "Electric Vehicles",
-          "description": "Musk Says Used Tesla Model S, X Will Top Their Original Prices Electric Vehicles"
         },
         {
           "title": "Musk Says Used Tesla Model S and X With AI4 Could Top MSRP - Tesla North",
@@ -2510,6 +2531,13 @@
           "description": "Tesla Holiday Update 2026.44.25 goes wide release for legacy HW3 and non-FSD HW4 cars globally Tesla Oracle"
         },
         {
+          "title": "Tesla's 2026: A Two-Car Company Bets Everything on Robots - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51LVp3bkhvaXZZNUU1UkRMSm1INENJYzdQYUlFT1BEWG5pUUhxQzk5eG1YNXYxRGY4RENnSzRVcGdVTDVfbkxfNnlfcVZtMEhoeHU2cGM5Z1hrWUJqZF84Qjc0aU9JMTdBQUxwN0prbkJOM04wa1E?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 12:55:00 GMT",
+          "source": "BigGo Finance",
+          "description": "Tesla's 2026: A Two-Car Company Bets Everything on Robots BigGo Finance"
+        },
+        {
           "title": "Tesla’s 2026 Holiday Update: Requirements for Each Feature - Not a Tesla App",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmlpRXpWczN6ZEFnNzM3QlRBMTVEazRQWVhFbnJlYnBGM0dNbTlXYk1RQmdJeVlpT05oX3YtNVNKbXVCbjlYSkJUYW0zWE0xQ3ZuUURlbFExMm51ZEs1T040RGVUZFNSclhWRXVhd2tTbnp0QzFvaU5ORjhaRlZWU3hiNVRrX3ZUTXFLRkZHejQ3QTktZHY4VnZxdmc2ZFpnSldjX1hn?oc=5",
           "pubDate": "Wed, 16 Dec 2026 17:19:00 GMT",
@@ -2538,13 +2566,6 @@
           "description": "Tesla Grok Voice Swap Hits 5 Models, $9.99 Fee Unclear shattered.io"
         },
         {
-          "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas - Not a Tesla App",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTEljejhXY1pTWmU3Rm9VblF1c2tGU29IMU9BMmlZbEtOd2taNzlSZW1JdmhqNjdMVDR1ZmFhejJyRlNEczM4VWRTNUVtZVhEQi1fTnpTc29nN0VzNEZYcWtWVkM2MFdTMjhGQUt4bHNPQ0E5WEs4Y3Rwa2hjNnluU0M3bS1VbXZ6ZFZ5TFlmZ05LMDNEQWNZTnpidDJGVWhFUzdtdVBYdw?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 16:22:00 GMT",
-          "source": "Not a Tesla App",
-          "description": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas Not a Tesla App"
-        },
-        {
           "title": "Tesla Ranks #1 for 10-Year Maintenance Costs at $5,655, Consumer Reports Finds - BASENOR",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUlzenc4V0FCOUpGSXlGbWxZdzUteGtGR2JTcFNuSVJMYlh2SE4zWmtiaExoQzBBV2xOeGlaeTFjTnNTbENNSi04MFhYZWRKdDAzSUs3TWFTME1ZOWxPMEtDa25jLUZYWm9WZ0lJYXFYZXNuOENGQWxzZmlEY1Z3MXVOdF9KVC1xRGZBUVFlSzAtcDF5MDVObWQ3VDljZ2haSFo4R2h5UldhcXQtUVhz?oc=5",
           "pubDate": "Mon, 14 Dec 2026 21:03:26 GMT",
@@ -2566,11 +2587,11 @@
           "description": "2026.44.3.2 Official Tesla Release Notes - Software Updates Not a Tesla App"
         },
         {
-          "title": "2026.44.25.2 Official Tesla Release Notes - Software Updates - Not a Tesla App",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjJkZ1VLckpjU1diQ3FWRWRHXzQ3NHRtWXQxRFBEbEJUcGN2NUdhQnhQUVhqdXVPSXZMelVOUDEwSHdBTnVUWUZhV1ZNajJwX0l0emVxdk1IQ0lmcW9kVkZnSExLaGNvRkxHS05iM1pUaUQwaDN5RnRZLVVDVzAxZmxXYXdfWm8?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 20:14:47 GMT",
-          "source": "Not a Tesla App",
-          "description": "2026.44.25.2 Official Tesla Release Notes - Software Updates Not a Tesla App"
+          "title": "Tesla Starts Rolling Out FSD v15.1.3 to Initial Fleet Waves - BASENOR",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TYXpoalFpRVBEYUQzdW9VeGItV0JMUTE2WHJvLUZfdV9KTjk5SjJUa3k4Yms0ZHNlUkVOZGpUd2xjcU5TbTNWNWF0WU0zdTAtYy0yekh3MFNvcUhxZF9KQ1JIaXBudw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:03:50 GMT",
+          "source": "BASENOR",
+          "description": "Tesla Starts Rolling Out FSD v15.1.3 to Initial Fleet Waves BASENOR"
         },
         {
           "title": "2026.44.2.2 Official Tesla Release Notes - Software Updates - Not a Tesla App",
@@ -2580,25 +2601,11 @@
           "description": "2026.44.2.2 Official Tesla Release Notes - Software Updates Not a Tesla App"
         },
         {
-          "title": "2026.38.6 Official Tesla Release Notes - Software Updates - Not a Tesla App",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEFUd0JkTGFWcmU5MHhzZDMybTNQeTdvTDl3aDBXYTk5bFo4Y0pIRWY5Z3F1V2I5RUs2RWI2N3FzcHluZi1HUmtkbDVmVGR0QTFMNXBNTnl0T19BSmExUklLUWtsa0puZDJKZVlwY3VYdVRyLW9zYS1ycHd1V3JqeUNPNA?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 17:56:34 GMT",
+          "title": "2026.44.25.2 Official Tesla Release Notes - Software Updates - Not a Tesla App",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjJkZ1VLckpjU1diQ3FWRWRHXzQ3NHRtWXQxRFBEbEJUcGN2NUdhQnhQUVhqdXVPSXZMelVOUDEwSHdBTnVUWUZhV1ZNajJwX0l0emVxdk1IQ0lmcW9kVkZnSExLaGNvRkxHS05iM1pUaUQwaDN5RnRZLVVDVzAxZmxXYXdfWm8?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 20:14:47 GMT",
           "source": "Not a Tesla App",
-          "description": "2026.38.6 Official Tesla Release Notes - Software Updates Not a Tesla App"
-        },
-        {
-          "title": "Tesla's 2026: A Two-Car Company Bets Everything on Robots - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51LVp3bkhvaXZZNUU1UkRMSm1INENJYzdQYUlFT1BEWG5pUUhxQzk5eG1YNXYxRGY4RENnSzRVcGdVTDVfbkxfNnlfcVZtMEhoeHU2cGM5Z1hrWUJqZF84Qjc0aU9JMTdBQUxwN0prbkJOM04wa1E?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 12:55:00 GMT",
-          "source": "BigGo Finance",
-          "description": "Tesla's 2026: A Two-Car Company Bets Everything on Robots BigGo Finance"
-        },
-        {
-          "title": "Tesla Starts Rolling Out FSD v15.1.3 to Initial Fleet Waves - BASENOR",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TYXpoalFpRVBEYUQzdW9VeGItV0JMUTE2WHJvLUZfdV9KTjk5SjJUa3k4Yms0ZHNlUkVOZGpUd2xjcU5TbTNWNWF0WU0zdTAtYy0yekh3MFNvcUhxZF9KQ1JIaXBudw?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 06:03:50 GMT",
-          "source": "BASENOR",
-          "description": "Tesla Starts Rolling Out FSD v15.1.3 to Initial Fleet Waves BASENOR"
+          "description": "2026.44.25.2 Official Tesla Release Notes - Software Updates Not a Tesla App"
         },
         {
           "title": "Tesla drops Premium Connectivity requirement as Grok takes over voice commands - Drive Tesla Canada",
@@ -2664,11 +2671,11 @@
           "description": "Tesla Adds Cellular Lossless Downloads to TIDAL Teslahubs"
         },
         {
-          "title": "2026.44.25.6 (FSD 15.1.1) 特斯拉官方發布說明 - 特斯拉軟件更新 - Not a Tesla App",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUzcwd3FVN0Zpb1hqcnU1b2pJNVlKaGl6WEdQVmxhX3BYdUtyZVJ6V2JhWHhkMTlRZ3IwTm1sODBNQm1GVnBSczV1Y1RRbGxrbnduaWRwSEI2YkJWX3Q2eGtvMW1uekdtSFljRjkxbk9qcGRHakhtSnV0SGxsTjMzUTdZZ2ZYNHJSOUdOUFVVUQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 14:01:04 GMT",
+          "title": "2026.44.25.8 特斯拉官方發布說明 - 特斯拉軟件更新 - Not a Tesla App",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmlkMG8xNzFjNFd4MldwOVQ5d0Z2UHUtSmZBbjJ4WVVZUGVlNEhobmdiMjI3VGdWM1QycmlWRDdGNFdTckNQZENUd1JsdFFjODNSb0xIMnpyRUN4RVZhNGlDamtZaml5QUNueUVwWHZMYzdBZFF1VFhjMjg4elVkbTZDMFFFYTIzS3duejRhbw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 16:01:01 GMT",
           "source": "Not a Tesla App",
-          "description": "2026.44.25.6 (FSD 15.1.1) 特斯拉官方發布說明 - 特斯拉軟件更新 Not a Tesla App"
+          "description": "2026.44.25.8 特斯拉官方發布說明 - 特斯拉軟件更新 Not a Tesla App"
         },
         {
           "title": "Tesla Holiday Update With FSD V15.1.1 Reaches Model 3 and Cybertruck - EVXL.co",
@@ -2687,21 +2694,21 @@
       ]
     },
     "markets": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "E-mini S&P 500 Futures - CME Group",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xWEJSUmxNNlg4ZmpIdzM0eUZFVzNWbDJHOU5RQkU4cnR0VkI4TkFZaWZUMGU4a3hDNXJnZ2pMTUpSWHB2RHJSLTNyR25sVzJnLUJVX1V6cTF3aFQzWmJvX3lXcXljZWNvV3NLdA?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 22:39:42 GMT",
+          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
           "source": "CME Group",
           "description": "E-mini S&P 500 Futures CME Group"
         },
         {
-          "title": "World Markets Watchlist: December 14, 2026 - Advisor Perspectives",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV0oxN0pCdVBqa0VMN1NCd0s5LVdYd1Y1bEh2UURNd2lkOTNqc1p3aUV2MFJlQmU5cG1qM1V3VmVhYWtSNXVjWklSS0tCbTdES1U2RmgyMUVVRk10M2k0TFQ3a29pSnpCTGFvTmFRWW5CZW1YRnY2MzhpYm9PV0w0VGRrM1Q5S2g4bVFPWFJhZTlkdzB4SFlUcXg0S09Ca2R6RHdUMw?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "source": "Advisor Perspectives",
-          "description": "World Markets Watchlist: December 14, 2026 Advisor Perspectives"
+          "title": "Shares climb in Asia, traders wary on Nvidia, inflation - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 05:14:24 GMT",
+          "source": "Reuters",
+          "description": "Shares climb in Asia, traders wary on Nvidia, inflation Reuters"
         },
         {
           "title": "S&P 500 and Nasdaq 100 each rise 1.3% as US stocks extend Thursday’s rally - PrimeXBT",
@@ -2718,25 +2725,18 @@
           "description": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead CNBC"
         },
         {
-          "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 12:07:55 GMT",
-          "source": "Kotak Neo",
-          "description": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data Kotak Neo"
+          "title": "World Markets Watchlist: December 14, 2026 - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVm5nVHhISzFXeTJGc0JmRWVmOEo4Z2JOdDN6b0JPNnNkSlRaYU1NZWRQM1NsUzhPcVdhb2ViblhTaGVRYk56RlVrMzE4ZFI3QUZyQnc0WURvWnBsc0xYX052M3lqc25HNDA3TldpeUlsSXpTRVVCWFNzdFB4NllYNjUteURqOE8yWFlQR3NHRVZSSmo3OENadVZ4a1NtRUlqNkRYMF82RQ?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 01:05:00 GMT",
+          "source": "Seeking Alpha",
+          "description": "World Markets Watchlist: December 14, 2026 Seeking Alpha"
         },
         {
-          "title": "OSE Nikkei 225 DEC4 (NK2253412) Futures Forum and Discussion - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01T2EtRDVfRUhiZE5YeEVQZFRtS0VFTk9mQzZFaVpZdUhLV0FOMU52cU9TdFhNT002bmJqTTdkWlpRWXYyRHpmYl91Y3ZmQUxsVTVVX3lVOTR6b0NUNzcydnl2aw?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 12:20:25 GMT",
-          "source": "Moomoo",
-          "description": "OSE Nikkei 225 DEC4 (NK2253412) Futures Forum and Discussion Moomoo"
-        },
-        {
-          "title": "Solactive GFS Global Markets Quality USD Index PR (DE000SL0FXK4.SG) charts, data and news – Yahoo Finance - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxWmxhTXBCTFJpYXZ1SDRyNmpROXZQZi1CdFhFWlA5SzRmVG1TMG1VTWtra3lBS1VRT254RFhYNnQwekI2U2hJZXFFckhQUHoySjh2VHhXMnRFQnZmWTV3Sk82MXdGWnV1UFBJaE1n?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 11:29:05 GMT",
-          "source": "Yahoo Finance Singapore",
-          "description": "Solactive GFS Global Markets Quality USD Index PR (DE000SL0FXK4.SG) charts, data and news – Yahoo Finance Yahoo Finance Singapore"
+          "title": "E-mini Nasdaq-100 Futures - CME Group",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5NUZiY2xGajR3Mjd0LXVTR3VjRTBFNFdwSGgwV3ZKMFhBYkNHT2VHeDBYZTN0azgwRXVsTVRuTDhlbl9oOFhlM05mVTc4NUZoRmhVdXZsczBibjhmR2JLWjh0NmJFUlQ2LVRlZXZwN2hXVEtM?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 22:40:27 GMT",
+          "source": "CME Group",
+          "description": "E-mini Nasdaq-100 Futures CME Group"
         },
         {
           "title": "S&P 500 Clings to 0.7% Gain for 2026 as Dow and Nasdaq Turn Negative - PrimeXBT",
@@ -2753,11 +2753,11 @@
           "description": "E-mini S&P 500 Quality Index Futures Quotes CME Group"
         },
         {
-          "title": "S&P 500 clings to a 0.7% gain for 2026 as Dow and Nasdaq slip negative - PrimeXBT",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE1ZZHhudERQNWtzLTVuMWxLTDFhQTZYaG9VUTlDVFI4N0hWQThEMVQyZVhtRDc1YnhDQ1JRME40bjhjam90TE14TXZhdFFZYzFyWXVMRWpCTzhOZHpGeURjRU9yUHpqLWhadi1ka2RYRlpmMlp0NHYxMEl3V2hwQ01mOTBrUDVXSVB4dW5uNkJTb191MHdRY3lMbw?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 09:02:03 GMT",
+          "title": "S&P 500 futures rise 1.13% as chip rally extends into a second day - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd24xOFZBbHdXS3NxOTlTakNRNjRfVDdZdGdYdERlUDFRX09BLWw2eE5iZktRSXRjRXZfWlU3T1RUcEFtS0QxN1ZnYjZibHRzbm5FRkc4VVdXY0JEUTkyYjRyOGlaS1BpdEs2aFJuV2FIUFhieGxOeWF3TmRUZDRyaFlkWjdEdlM3OGxVWV9Wc0lJMDVhZ3c?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 12:01:54 GMT",
           "source": "PrimeXBT",
-          "description": "S&P 500 clings to a 0.7% gain for 2026 as Dow and Nasdaq slip negative PrimeXBT"
+          "description": "S&P 500 futures rise 1.13% as chip rally extends into a second day PrimeXBT"
         },
         {
           "title": "E-mini S&P 500 Value Index Futures Calendar - CME Group",
@@ -2767,25 +2767,11 @@
           "description": "E-mini S&P 500 Value Index Futures Calendar CME Group"
         },
         {
-          "title": "S&P 500 rises 2.9% as chip stocks lead a second day of gains - PrimeXBT",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX3M0azVjMUV3NTVfdGhubWpLekRxVHZCZ1lNcjVaZzVzOGRqSEpDdTZNZjdtaFo5dnNPdTNUMXc2WWRtM3dEcktwSmFjSkVBcUl4YURpQkp0Zks5Q0JQVXhjb3NwVlhjZ1JtRnJEckxndTFzaUhsdTFDM1BNYW1qUTJUalRyRU9FbG5RNi1B?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 19:02:24 GMT",
+          "title": "S&P 500 futures rise after index posts 3.3% weekly gain - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUUyTDBPUWh1dWxFQzlYakFXQ01vWkVFZDlKUTgtYWt4d2NlRUxQRHhqUFM3NldpR0ZlMzJOWXJCUjRsZmNSdENHZHkwNkg5THp3WEhlNVVnUEV2WnhHeWRRZlVZYUQ5RDM5b1dEcHJiZFhFcHRLandMU3NWRWpTNl81WXE2QzQ?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 07:02:00 GMT",
           "source": "PrimeXBT",
-          "description": "S&P 500 rises 2.9% as chip stocks lead a second day of gains PrimeXBT"
-        },
-        {
-          "title": "S&P 500 gains another 1.33% as rally broadens beyond AI stocks - PrimeXBT",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRHBiVUF5eGFBLUR2RFFFbk1zbEVjYVkzMFp5N3Nkc3F0V3NuLVpldk10UG5CazNJeUVYVHpCNXJhSGFTWWllTXBuOS1OMm83M09LTXRLVklqT3RkRlV5WVlVVGx5OEp5UndZMXBYN0JLY0lxcW5BVi1YVHBRMG9CdzdsUXFJeU5kS3RxZHdFdFI?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 19:02:31 GMT",
-          "source": "PrimeXBT",
-          "description": "S&P 500 gains another 1.33% as rally broadens beyond AI stocks PrimeXBT"
-        },
-        {
-          "title": "S&P 500 Returns Just 1.8% in 2026 Even as Earnings Estimates Jump to 34.4% - PrimeXBT",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSVR1M3FjMFRhREtITXFXcWtpSXRMZThjRGVvSWh2elBEZTYtc1lDSFhHbWRVQW1IckgyZFNRbkstaU9rRE03UGJXWHRMaUxyNjYyQ3hzYTVwWWJQS1VtNWZLbEkwUWVsRVZBUFYwNVV0ZUlveDVVR2F4MWpybWRLR2Nid2VBLTNLYVRvTWFlS003QkJWMW5qVDdXSDFGN3M?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 09:02:00 GMT",
-          "source": "PrimeXBT",
-          "description": "S&P 500 Returns Just 1.8% in 2026 Even as Earnings Estimates Jump to 34.4% PrimeXBT"
+          "description": "S&P 500 futures rise after index posts 3.3% weekly gain PrimeXBT"
         },
         {
           "title": "S&P 500 holds 2026 gains as tech rebound lifts Wall Street - PrimeXBT",
@@ -2795,6 +2781,55 @@
           "description": "S&P 500 holds 2026 gains as tech rebound lifts Wall Street PrimeXBT"
         },
         {
+          "title": "S&P 500 Slips 0.7% as Financials and Tech Drag Wall Street Lower - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeThRTzlNeDl6c180TGM5OUtIMk00OXBPQ3FWTkRtbjdhLTExNFd0TmJfblVUS0hXQWJlVVA1TUd4aXJhb2xVazhMNW83b0tOSWJqTjNGY2R0bktMQVdWRWtMLS1wMmJlRkFmalJhdGtueTFxcXZIaUh2UXN1WHNaU1g2cTQ4aVFwSkhLZDBXTzk4ZDA?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 18:02:03 GMT",
+          "source": "PrimeXBT",
+          "description": "S&P 500 Slips 0.7% as Financials and Tech Drag Wall Street Lower PrimeXBT"
+        },
+        {
+          "title": "S&P 500 clings to a 0.7% gain for 2026 as Dow and Nasdaq slip negative - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE1ZZHhudERQNWtzLTVuMWxLTDFhQTZYaG9VUTlDVFI4N0hWQThEMVQyZVhtRDc1YnhDQ1JRME40bjhjam90TE14TXZhdFFZYzFyWXVMRWpCTzhOZHpGeURjRU9yUHpqLWhadi1ka2RYRlpmMlp0NHYxMEl3V2hwQ01mOTBrUDVXSVB4dW5uNkJTb191MHdRY3lMbw?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 09:02:03 GMT",
+          "source": "PrimeXBT",
+          "description": "S&P 500 clings to a 0.7% gain for 2026 as Dow and Nasdaq slip negative PrimeXBT"
+        },
+        {
+          "title": "S&P 500 rises 2.9% as chip stocks lead a second day of gains - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX3M0azVjMUV3NTVfdGhubWpLekRxVHZCZ1lNcjVaZzVzOGRqSEpDdTZNZjdtaFo5dnNPdTNUMXc2WWRtM3dEcktwSmFjSkVBcUl4YURpQkp0Zks5Q0JQVXhjb3NwVlhjZ1JtRnJEckxndTFzaUhsdTFDM1BNYW1qUTJUalRyRU9FbG5RNi1B?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 19:02:24 GMT",
+          "source": "PrimeXBT",
+          "description": "S&P 500 rises 2.9% as chip stocks lead a second day of gains PrimeXBT"
+        },
+        {
+          "title": "OSE Nikkei 225 DEC4 (NK2253412) Futures Forum and Discussion - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01T2EtRDVfRUhiZE5YeEVQZFRtS0VFTk9mQzZFaVpZdUhLV0FOMU52cU9TdFhNT002bmJqTTdkWlpRWXYyRHpmYl91Y3ZmQUxsVTVVX3lVOTR6b0NUNzcydnl2aw?oc=5",
+          "pubDate": "Mon, 14 Dec 2026 12:20:25 GMT",
+          "source": "Moomoo",
+          "description": "OSE Nikkei 225 DEC4 (NK2253412) Futures Forum and Discussion Moomoo"
+        },
+        {
+          "title": "S&P 500 gains another 1.33% as rally broadens beyond AI stocks - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRHBiVUF5eGFBLUR2RFFFbk1zbEVjYVkzMFp5N3Nkc3F0V3NuLVpldk10UG5CazNJeUVYVHpCNXJhSGFTWWllTXBuOS1OMm83M09LTXRLVklqT3RkRlV5WVlVVGx5OEp5UndZMXBYN0JLY0lxcW5BVi1YVHBRMG9CdzdsUXFJeU5kS3RxZHdFdFI?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 19:02:31 GMT",
+          "source": "PrimeXBT",
+          "description": "S&P 500 gains another 1.33% as rally broadens beyond AI stocks PrimeXBT"
+        },
+        {
+          "title": "Solactive GFS Global Markets Quality USD Index PR (DE000SL0FXK4.SG) charts, data and news – Yahoo Finance - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxWmxhTXBCTFJpYXZ1SDRyNmpROXZQZi1CdFhFWlA5SzRmVG1TMG1VTWtra3lBS1VRT254RFhYNnQwekI2U2hJZXFFckhQUHoySjh2VHhXMnRFQnZmWTV3Sk82MXdGWnV1UFBJaE1n?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 11:29:05 GMT",
+          "source": "Yahoo Finance Singapore",
+          "description": "Solactive GFS Global Markets Quality USD Index PR (DE000SL0FXK4.SG) charts, data and news – Yahoo Finance Yahoo Finance Singapore"
+        },
+        {
+          "title": "U.S. Stocks Stall as Global Markets Gain in 2026 - Briefs Finance",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVVIwOXNIbFI4Qkttd2p4NkszZ0RHaDY4MHAwNlBKa3Q0M3RHVnFtWkFKTHByTUlPcnBVS1lwZDNJajdBU0xVa2gyUlVrdWdoc1RFRmVCbjVBTW9TTkprTlZVa3VoX1RmSElzdnFPTmhNLUtNdmlpZjBiQ21qWGIxd3dKNlVON0NpaWg4?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 18:07:00 GMT",
+          "source": "Briefs Finance",
+          "description": "U.S. Stocks Stall as Global Markets Gain in 2026 Briefs Finance"
+        },
+        {
           "title": "Global stocks mixed as AI concerns linger while ECB and BoJ rate hikes lift euro and yen - PrimeXBT",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUZ4eExRczZma2pJWk94T2xuX0x4NzBPb3Y5VEk1dTVCSC1RTi11ZnJvS0hHalFwMmJyZUxhMUhDalNLRHM1cV9Uc1lyWTltN2VtUnBoR1U4TGtJeU1hVFhWb3JSanNyZjhJa0JROGwzd0UyZmdpZVY4U2JyYjVhQzZZZk1pR0NROTM1RnNoOWJwQ2NSeWpYeF9LR3JoSldHLVRPMVdFejFMdlU?oc=5",
           "pubDate": "Fri, 18 Dec 2026 13:02:05 GMT",
@@ -2802,11 +2837,18 @@
           "description": "Global stocks mixed as AI concerns linger while ECB and BoJ rate hikes lift euro and yen PrimeXBT"
         },
         {
-          "title": "Solactive Global Green and Social Bond Investment Grade TR SEK Hedged Index (DE000SLA6PY8.SG) - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oekJzY084a2Rrc3pLcVNUT2RoLUg1ajN0MlRJcUtJX1dnU2l0SnNtdVRVMFc4NzgyOXJBdXp2VmdTZU1yUU52cWUxV3AwUGN0b0E2RXlkbm9UZEVHV05fc1NaMEFoNXF6?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 14:46:23 GMT",
-          "source": "Yahoo Finance UK",
-          "description": "Solactive Global Green and Social Bond Investment Grade TR SEK Hedged Index (DE000SLA6PY8.SG) Yahoo Finance UK"
+          "title": "S&P 500 futures edge higher after index posts 3.3% weekly gain - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWxpRmhYa2ZXSVhwbUNjVEJLWHQ1RjJVa00xcmJ3VTBOakZrSzNnVzFseUducXJDVm4zZ0FvaFNRWTJja1ZWZ2RrQ3RwQmdETTYzTHhoNk1tNmw5WUJ1MndPaFFDV3NSRm1Fa1pabXA1U0VLWmJvQnQ0ejFmaXEtV2ZyMmg0Skd0aGVfUm9ma2c?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 08:01:57 GMT",
+          "source": "PrimeXBT",
+          "description": "S&P 500 futures edge higher after index posts 3.3% weekly gain PrimeXBT"
+        },
+        {
+          "title": "S&P 500 Closes Below 7,000 as Analysts See Few Signs of a Rebound - PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM2p4b1dSbENHZE5hZEI5X2lHMnhIckdtSWdBQUcxSjZiN0hQVWJlcjl0ejB0X29xRFlYcnZ0YUhjOUNhTVA4MF9VcHFiR193Sk1hbUpYaDNGTFotQVFDNVpOTm5taU5fTm9DUXlzaW1BOGJpUzhPSUhoUmZFcjMtOW9GazBEQnpDTFExaEZJZnJUTjhD?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 13:02:54 GMT",
+          "source": "PrimeXBT",
+          "description": "S&P 500 Closes Below 7,000 as Analysts See Few Signs of a Rebound PrimeXBT"
         },
         {
           "title": "Index Trading - Trade Indices with CFDs - Forex.com",
@@ -2823,18 +2865,11 @@
           "description": "Nasdaq jumps more than 4% as chip stocks lead Wall Street rally PrimeXBT"
         },
         {
-          "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "source": "Investment Week",
-          "description": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound Investment Week"
-        },
-        {
-          "title": "Credit spreads signal more S&P 500 volatility ahead, Mott Capital’s Kramer says - PrimeXBT",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWVoRGt0RHhMOGdiOVZnZTVBYTJLc0VLOW93eW1uaUVZb3pPM2NLenNiS2h1LXptSEpRdUJzTXAzWHFqQ0t2cHlmRlNNMFp5Y3ppODVSXzlfUGJqR2dvMmJXb092R1VuOGE2alJ3Y19Ta1pkOGpVNm1wS0hIS183N0FlVXBhYUlZQkRhcW0yaVJHTG9BTFY2TEh1X2JSU19zbWpRNEVn?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 14:02:08 GMT",
-          "source": "PrimeXBT",
-          "description": "Credit spreads signal more S&P 500 volatility ahead, Mott Capital’s Kramer says PrimeXBT"
+          "title": "FTSE 100 (^FTSE) charts, data and news - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LWURhTzFiazFnUVpsTDM2dDhpMVhvYnI2YUo1d0gxQVNjUjFSYUFuNXVtcUVKSndBTXYtSEFLYUdpYTlZVy1mVVY2WGNRdmZoS2xoTzB3?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 16:35:29 GMT",
+          "source": "Yahoo Finance UK",
+          "description": "FTSE 100 (^FTSE) charts, data and news Yahoo Finance UK"
         },
         {
           "title": "S&P 500 Heads for First Four-Month Losing Streak to Close a Year Since 1941 - PrimeXBT",
@@ -2842,13 +2877,6 @@
           "pubDate": "Wed, 16 Dec 2026 22:01:42 GMT",
           "source": "PrimeXBT",
           "description": "S&P 500 Heads for First Four-Month Losing Streak to Close a Year Since 1941 PrimeXBT"
-        },
-        {
-          "title": "S&P 500 valuation gauge tops 40 for only the third time since the 1870s - PrimeXBT",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQktOX0pIc3JUdG9FOEhaRkJUVzJoUkVpOTNBV1I2M1g4U09VcTNTR29oXzFIbzVjdURZTy0yVUp1V0E1VVVsczR1MzUxenRVVDZSUWF2bThqZUdfWE1jcXJiYWVFdXpZRmpfdzgwOEFZelpHQXluX01ockpLY3Ryb1Uyd1piZFlkM2dZY0h6ZklsdlluSktnQXlJbk44QQ?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 12:01:55 GMT",
-          "source": "PrimeXBT",
-          "description": "S&P 500 valuation gauge tops 40 for only the third time since the 1870s PrimeXBT"
         },
         {
           "title": "Global shares advance and US futures gain after Wall Street rallies to its best day in weeks - Midland Reporter-Telegram",
@@ -2866,17 +2894,10 @@
         },
         {
           "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTENjSkxQTFA3NTQycnRSb1RYMW1SUlNzOEFRX0pOdWRxbmRBQlRoYmlrOW96d1NJdTVMNXZOcTZEbzlTU3o1NXNCSVJDTERITmdfYXdnUkR3Q2toNmgwTzd0RFlxVTJmSDFyaHlzVWw3WGxjWDVyNk1fM1otY01XTmVSRGJES1l0Y0JwdGFnQU5vamRHQXFUU2M0Rm1HUHQtTDNNRW1RaHZUUlZQRU9VeDAwRzBKXzNoU1p6b0FuQW10NzZFdHVScmpfeUpoNmZjSEJWTnlMRm9WdlBmYnZhMXdqMnBBOEN3Wk1JalJ6aldiblNGQWc?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 09:39:24 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQnlZSnZXVkZiNXlXODV4ak5mSzY5VHBhWGJDaVZWX1FVLUZmZFIxNERjREVTSl82NGhoTVduZ25NUVRhd1NIaXl6akM3UHhxLTBDd3ZRMFcxVTVVYjlmU0plc3NiamdWb21COW9WQ3VaTlVrSElUZnlIU1N5YXhUaUJaMV92T2p5d3NQRTJBblRLSUVjUFkxa2FpYzJLMF9YQ3ZwRVFxaUY2Mld4WDB4OTBMaWstX1JmUTk0Tzd4QU5uREZDdGJkWVdObjJTZ0UxTkJneHFtNmFKb3FDU0VEYkFtNGR0SVo4X19zelF3OGs5LWdYR3c?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 09:41:30 GMT",
           "source": "The Globe and Mail",
           "description": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher The Globe and Mail"
-        },
-        {
-          "title": "STI Index (^STI) charts, data and news - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2RVVLTWwwbXljUFZNNGZEZlhya3NDbXp1YmFyaUNrNW42VDV5WjEzcE0weWVGdDZ2NkVfTGFLVTQxR3lERlRmeG9ENnNLU0JRUUowdg?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-          "source": "Yahoo Finance Singapore",
-          "description": "STI Index (^STI) charts, data and news Yahoo Finance Singapore"
         },
         {
           "title": "Dow and Nasdaq Lose 2026 Gains as Global Markets Advance - cwibc.co.id",
@@ -2893,11 +2914,11 @@
           "description": "What Happened in the Markets in 2026: The Year in Review MoneyMagpie"
         },
         {
-          "title": "News by Matriks on TradingView, 2026-12-15 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12N2NyTTI5TlRJVklnVTBVN0dmTEwtcUxMMExsOC13bXFkUWZaQ0Frb0pnZzM0UHpXeWhVR2g5cGUyTWhBLXkwamJBbVd3amJVN2RaWG9fa1hPOGNhZl94WA?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 06:35:00 GMT",
-          "source": "TradingView",
-          "description": "News by Matriks on TradingView, 2026-12-15 TradingView"
+          "title": "World Stock Market Today – Nikkei 225, Kospi and Hang Seng Rise After Wall Street Rally; Sensex, Nifty Fall - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTFlBU0JvbENrTnpVbUhZT01hQjFMY1l4RFNtUlU2UDhERl96QXVXN0lsOENHMUVWcm5KNkJlSDRSbHV4Znk5LTVPVlNUNTdTaHFpX0JDY3doWEdQQjBPZ2FlQVRyRlVFVGlqbnhVRHk0a2RWN0VBRXZwclVnMkFVa2sxNTc4b24zTENLaXR2eGtBVXI0NGR1OHJNNTZWejZ2cjhKbDJyOVcwOGtVWUhVVDJibU9jQnVKU2JVazI0UkVuT3Qwa0Ywc3lsYTFMQjQ3VE1iSjE3TFRXNWFsU3ZVUHpB?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 07:36:17 GMT",
+          "source": "Kotak Neo",
+          "description": "World Stock Market Today – Nikkei 225, Kospi and Hang Seng Rise After Wall Street Rally; Sensex, Nifty Fall Kotak Neo"
         },
         {
           "title": "Global market turmoil hits Dalal Street, Indian shares tumble amid heavy selling in IT stocks - The Uttam Hindu",
@@ -2914,6 +2935,13 @@
           "description": "MSCI, FTSE Reviews Keep Jakarta Stocks Under Pressure Jakarta Globe"
         },
         {
+          "title": "2.45pm Markets Update - RTE.ie",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zaklLbmI2OC1vTWl0OFlaZkdjWGdLbm1kNjJIYWVrWDJ1SGJ4ZUMzV2NSYnUzaDBGZDVaemhaU0tsTGhNTi02VDQxVlZUcldV?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "source": "RTE.ie",
+          "description": "2.45pm Markets Update RTE.ie"
+        },
+        {
           "title": "Global stock market decline deepens - Apa.az",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxcWJlTnRvQzhqczRJbGhJUXVEWE16STJxOE83dEZYTzlnMHlicDY3V0ViZ3FaZjNqUVU1TVI3VEg1T0Q2SVVBSnRrQW5LcWVfY2V2eU1BcDBybnJJRUZhSU5uSUtfLXliSTloQnBtM29yVFRBdWc?oc=5",
           "pubDate": "Wed, 16 Dec 2026 04:55:00 GMT",
@@ -2928,11 +2956,18 @@
           "description": "What happened overnight – Wednesday 16th December 2026 Share Talk"
         },
         {
-          "title": "GLOBAL MARKETS-Asia stocks bounce, eyes on central banks and Nvidia - Metrobank Wealth Insights",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQblFYNzFzUGpuN0lCTmM3OTMxc0w1cjlUVzE1SWlYUHd0Z2ZabkplbnFVMGZYZzVYVDRoa2xEX0hIbG9IeC1fVE9xa2s2bjN1LWNtYm1Sb2lPODg0elFhazh2Ml9VcUQ3QTNDVEhNbFo2amtveVljZnllazhoZHZ3eU1NdlBYY0NBNFp2dVA3TXFxLTlyOTRscW1haHgyZ1pHdTFxN28tVlBMNkVacU4tUA?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 02:22:29 GMT",
-          "source": "Metrobank Wealth Insights",
-          "description": "GLOBAL MARKETS-Asia stocks bounce, eyes on central banks and Nvidia Metrobank Wealth Insights"
+          "title": "FTSE 100 Set to Rise as Wall Street Surges - Share Talk",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2Vmk4bmJ0WnYxY2MxSS1kR05wbjA1dEgtSldqVTFjTVZ6bWFaUWU2RGxaQ2NCUHZkSERPM2c0WVFCRldEY29RZkF6b1U1Tk1KWHUyY0F5QmZYS1R0SnVvcUlZSHhxUnQ4R2IwS0Z6THZQSVlSWkxTTDRn?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 07:31:54 GMT",
+          "source": "Share Talk",
+          "description": "FTSE 100 Set to Rise as Wall Street Surges Share Talk"
+        },
+        {
+          "title": "London shares set to slip as US chip curbs weigh on sentiment - Share Talk",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjlKUU5iVm9rZUpnckhTd0xuQkdncVVOWmh0OC1FVjNtdmdnV1FUd1d6WlF2eWFXRlU4UUFxbFM4R0ZnUXlESmhDdGtxQ2YxYS1LQmoxV1NPNlR2NjZjSUtVd2F3N2hfWEh6bGFqUXVHZTV3bzZsLXJtYl9rWTBxZEo2RlVMaHl2M3Q5SFYySUc0ejg?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 07:50:27 GMT",
+          "source": "Share Talk",
+          "description": "London shares set to slip as US chip curbs weigh on sentiment Share Talk"
         },
         {
           "title": "FTSE 100 Set to Fall as Wall Street Slides - Share Talk",
@@ -2942,20 +2977,6 @@
           "description": "FTSE 100 Set to Fall as Wall Street Slides Share Talk"
         },
         {
-          "title": "Pre-Market 17 December 2026: GIFT Nifty Hints at a Negative Start; ECB, BoE Decisions and India-EU Trade Deal in Focus - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUzI3RXpEQ2ZYYVFNM3NWcnUzcHdNWTg0dDFqQno0WVhkSVJwOGVYT1plLWQ4YTdyblAwNkRWSEZmdDBmR0MtdUZiVlIzdzJYS19DZjlSOGI5aE5tWlBhbzVLeFlub0VlMlMwQ05EaVh4SWpMOUtyYm83WWhJLVRQUFpOX01TdVJPSlFDbHZOLXI1bHp5bmo5OWlLNkFfTE1hX0JKYXk5Z2RYMzR3cVZVT0RnMm1IeWRadmVOMGZGekU0VzRIMTUwYm1vX1lfUzZOSkZCS0EtUFFNdlJFUzVVUGpXYjdFWjRIdXN2SzFwVQ?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 02:39:42 GMT",
-          "source": "Kotak Neo",
-          "description": "Pre-Market 17 December 2026: GIFT Nifty Hints at a Negative Start; ECB, BoE Decisions and India-EU Trade Deal in Focus Kotak Neo"
-        },
-        {
-          "title": "World stocks drop after Wall Street ends lower in a shaky day of trading - DT Next",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFUxQTFrY1hEWW96bllGNWlmUnBqR3FxSDFqOWpZVmNkTzZGVXE1YjBWUzdCeTlvdDBRMklhekUwU1Ztbl9OVE95VUdVVFVDcGJETVFEZkVtUEVUdVZ0MjRQRFdmRUI5b0ptdzNhRm9kYVZBZGppRWlyXzZVUlhoVVJyZTRmWkZwMTlVeWFlN0FINVFFdTl3SFZBMG5rUTQwWGdINWxjN2dkc2tU0gG6AUFVX3lxTE5wcUVBNENNMU1wejI3TjJaVGhkMFBidnJJWDRFc0UxblJRc2YyR2lFYUc1d19MZk5GN0ZaZW9ZOGdKT2p5Z0lkTFNIM3dndVdfMjY2a1lyUlFUODVCSFBTSmkwTk9HR2g0RF9senhoT1JKMF9xMk1OTWJYZi1EQnRLRkR1NmVwMS1vbnM0VmtiX0E0UDdhdjNpU2FqcWRtSXAxOVBjWThwczRrWWZhaUtseEM3Ml9GSXUyUQ?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 11:45:07 GMT",
-          "source": "DT Next",
-          "description": "World stocks drop after Wall Street ends lower in a shaky day of trading DT Next"
-        },
-        {
           "title": "Dow and Nasdaq Lose 2026 Gains as Global Markets Advance - Peradaban.id",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zMmxwVDVJaEZ2YWE2aWt2anloYmRldFRTRlQzd0Y4QlRBbUlMUm1rRkhQMUdSNzRPVTdNbEVBQmJVQ3I3UEJBb21XUDVINFlpLW11OGI5NmVhQjFBVnZNUlpB?oc=5",
           "pubDate": "Wed, 16 Dec 2026 22:31:00 GMT",
@@ -2963,18 +2984,11 @@
           "description": "Dow and Nasdaq Lose 2026 Gains as Global Markets Advance Peradaban.id"
         },
         {
-          "title": "FTSE 100 Set to Open Lower as BP Agrees $3.6bn North Sea Sale - Share Talk",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUxSWmUxMmxQR0ExT0ZRQXNTazc5eHRyZEdZRDVVSVVYZk1yYzcyOVhvTWt1T3YtQUdRdTQ0ZkpFNWRGVzREVVRfckx1djNpZWtKZDA4T29kSkU4VDJrNlNVbW5EaVpiZG1ZTDczNzA0N0E1ZGhuMW9oN0EzUjd1MEp3N0R5eDhNa2VhOGIxYkdWdw?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 07:21:40 GMT",
-          "source": "Share Talk",
-          "description": "FTSE 100 Set to Open Lower as BP Agrees $3.6bn North Sea Sale Share Talk"
-        },
-        {
-          "title": "Trade Setup for Today: Nikkei Surge and Tech Rally Set Stage for Firm Start as of December 14, 2026 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNVp1Qm8wMUYwXzF3dVdTYWtiTFFOQTZaZ3FBWDRZNGs0V3FuU3dHMHg0ZG5KRm9jVVg2dkNJZFdzeU02MlI1Wnp0UjB2Rl9MMTJFd0ltWmJTMnJMVXNmOUszY1BqUEY2ZWtiT1EyX3NoN0F1TklzMHRoWlFhTGhYU0g3V3lSeUxLR3E4bVJaMFVkZ0lYN1BFQ0JVS184YWVDRDRJdll6QlIwdXFzWDMzTi1zTHJWb3V2ai1WaDhHY1J1Tlc5d2xaTDRFXzgxekRjRFkybTZCeUNMVnhiRXNWU01Kem1ucEJDQWt2d1JDby14T1d0bEd3ZG9QamhmRExE?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 02:39:58 GMT",
-          "source": "scanx.trade",
-          "description": "Trade Setup for Today: Nikkei Surge and Tech Rally Set Stage for Firm Start as of December 14, 2026 scanx.trade"
+          "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries - Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVXg4SE1Nd3dLVjE1ZWNqcjRNUlRCVEdKT0ZwNENTazVLOFJhMVc0aXBtR2VmckdralQteXBMX1JibFE0eUdrVHJ1bk5TNmNVWDdJMm5LWkxxOWpOaS0wMjJ3cGQ5RTZkdEFtVkpFWDZhVXE4X0dRSm1lZ1ZjdmZpUHJvbHpfQUt3T3VPbXZaQ0JVOWNyZ2hDNGlPcUNJOXFtM3IzdkliZks3SUJnTkVDbVN1MUszYmF3U3VFT2NqSmFXWmxYWk1B?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 08:08:00 GMT",
+          "source": "Free Malaysia Today",
+          "description": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries Free Malaysia Today"
         },
         {
           "title": "FTSE 100 Rises 89 Points as Oil Stocks Lift London Market - Share Talk",
@@ -2984,11 +2998,11 @@
           "description": "FTSE 100 Rises 89 Points as Oil Stocks Lift London Market Share Talk"
         },
         {
-          "title": "Trade Setup for Today: GIFT Nifty Points to Gap-Up Amid Mixed Global Cues and FII Buying as of December 15, 2026 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdzhDNkJXNktSamphOTdvMzdCazdzOU9FT0xJSjBhTlY2TGlyd19GWWJraFhMcVJNVzZwTTM1bWdXNk9LTUVLVEFQQndxZExsd25vY1RFbnNVTTU3aU82SzV5XzlwNk5QLW9CUVNzdUdkQWZGdERUR1p6NFJqMVV2MnllQTluc216N2I2M05MdFJOVXE1S1liZ3dqTHdBX3FKQ3VILVFiOG5KTHlmX25jal9HRDFib2UwcWFzdjcxVXFfbzJGNFhrTm90WVBrN3NlTE5LVEZsODVMZm5rWm1RUWZvZFRiQlZzd3Y5RktsM2dtY0ZZclJTTGxqSWZVc3g0?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 02:35:46 GMT",
+          "title": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Flat as of December 21, 2026 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZjVfTGFNREF1Z19BaWlZU2JEMklKUEkzT3Jkby1JWmE5UVVDMXdjUzRXblBXd3VKWU53Z1p1bGh1Q0w5a2dDNVdRc0pFbndUZlE5RTNoSzNHR1diMmVlMi1zTE4yVFVnYkRuME5URnJRVE91MkZxSTJHamlVNHpjMm55UVJHSlk5LWp6dWVjbzhmRndYbUdJLVozRGdTTVhDcnVGb3RocHRvSGpWOTJkTmIyTnl6Tlp2QjJMQXNBajdoczNhblI5aGRtS2dUbnBiZ010R1F5VE95V3pfZDhaZ2hPaVloNE5IV3FBRVBlZmZRX1ZyZUdUVTk1WHFZeGtL?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 02:37:03 GMT",
           "source": "scanx.trade",
-          "description": "Trade Setup for Today: GIFT Nifty Points to Gap-Up Amid Mixed Global Cues and FII Buying as of December 15, 2026 scanx.trade"
+          "description": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Flat as of December 21, 2026 scanx.trade"
         },
         {
           "title": "Nikkei 225 Today: Tokyo Jumps 1.20% to 60,482.35 as the Bank of Japan Lifts Rates to a 31-Year High and Chip Stocks Rally - BBN Times",
@@ -3010,13 +3024,6 @@
           "pubDate": "Sat, 19 Dec 2026 02:41:36 GMT",
           "source": "BBN Times",
           "description": "Toronto Stock Exchange Today: S&P/TSX Composite Falls 0.92% to 34,393.97 as Materials and Financials Slide BBN Times"
-        },
-        {
-          "title": "Best Performing Shares of 2026: The Biggest Winners in Global Stock Markets - Finance Monthly",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvQ0dBN3VQVnpmaHV6SFVIMVk0RnlNUUdNdHpIM0NZZ3ZZUnlPQk1oV25xVWRDLTZ2TGlsbHpNdGFMVXI2Zkx1U0pCc3I3akVxRW5mRG5rVHRTXzZnZGVjRTIwVEM0cmc?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 11:44:59 GMT",
-          "source": "Finance Monthly",
-          "description": "Best Performing Shares of 2026: The Biggest Winners in Global Stock Markets Finance Monthly"
         }
       ]
     },
@@ -3025,7 +3032,7 @@
       "stories": []
     },
     "safety": {
-      "updatedAt": "2026-12-21T02:15:22Z",
+      "updatedAt": "2026-12-21T09:10:46Z",
       "stories": [
         {
           "title": "73% Worry as Tesla Robotaxis Face School-Zone Probe - shattered.io",
@@ -3049,6 +3056,13 @@
           "description": "Huawei partner JAC recalls over 25,000 Maextro vehicles as probe confirms brake pedal design flaw CnEVPost"
         },
         {
+          "title": "Tesla wins big as NHTSA drops three-year, 120k unit probe against Model Y - Teslarati",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObVNldDBqbHdzWUgxOXgxWmd6dUlDSFpMcDJfTkNLWF8wVDlXYjBSMlJVTUNBRDR0UlVhRjBMaEs4UUh2WklNUmRPSlZzSFFGcVpNM1BoVlVjeGxfSlZEMjlSZHJqd0tlNjEwbDRvUHRPYUxYYVdXM1BkM016cFhjLVowbDRmTXdJaUJ5YU5qUUJFUQ?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 18:28:13 GMT",
+          "source": "Teslarati",
+          "description": "Tesla wins big as NHTSA drops three-year, 120k unit probe against Model Y Teslarati"
+        },
+        {
           "title": "The Screenification Of Cars Is Creating A New Problem: Sweeping Recalls - Motor1.com",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53QkxXOGNmNmNMYlFuWUxHbGdSQzdWWHpYM3dCOWhKSmRHM2swZXoxc3hNMGlLNnUySnVfZ3VqNlhtUF9LNzlLc3NHRGpvbGZmRlRtZEJVUzhQLUhlSUxwMlZIVTJrMHRWS0ZSTEduZHJSTlpVQ1JtTWhseU5ndw?oc=5",
           "pubDate": "Sun, 20 Dec 2026 09:27:26 GMT",
@@ -3068,13 +3082,6 @@
           "pubDate": "Fri, 18 Dec 2026 15:09:58 GMT",
           "source": "Electric Cars Report",
           "description": "Lucid Recalls Nearly 28,000 Air EVs Over Potentially Defective Passenger Airbags Electric Cars Report"
-        },
-        {
-          "title": "Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union - Yahoo Autos",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWNjZUFIWmhYWlRGNXA2em9IZDdIVi1NYlBmcjVvS3A1WG1TTFVxYng1NmJPdnlRZzBOaDkwZzd4cmFmWGxvTU5FQ2hHNGNHVzlMZUs1ZWtjRHpmQnVYeHNwM01teE8tMmFBcjEtSklld29fTHh1VFhqSDJoMjhFT0ZNSGFVczZKbUpoUTRqaGlKRzViOHVkSWRMaTBEeDZyMkw4?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 17:13:30 GMT",
-          "source": "Yahoo Autos",
-          "description": "Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union Yahoo Autos"
         },
         {
           "title": "US auto recalls jump 26% to 39.55 million vehicles in 2026, led by Ford - MLQ.ai",
@@ -3119,6 +3126,13 @@
           "description": "Jaguar Permanently Limits I-Pace Battery Capacity Over Fire Risk cwibc.co.id"
         },
         {
+          "title": "Man Summons His Tesla In The Parking Lot. The Move Backfires: ‘DON’T TRUST TESLA SUMMON’ - Motor1.com",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jNTZtSHYwdlBpYTJ6UjdpNUEyNlVndnN0bUs4RVJNdnZSNVVMN3NvaXZXelY3LXpjVVc5YWN5ODZsOFhpM3M4ekVoaTgyODJQek5zUUlVQXRwQVl3SHlmNzk5UHBUa1Bv?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 11:07:56 GMT",
+          "source": "Motor1.com",
+          "description": "Man Summons His Tesla In The Parking Lot. The Move Backfires: ‘DON’T TRUST TESLA SUMMON’ Motor1.com"
+        },
+        {
           "title": "Jaguar Land Rover Recalls 170,000 Vehicles For Loss Of Power Issues - Motor1.com",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVVGJoNU1yQl9QbG52TEFTWDNjNGNHTkRfc1Rtc1Z2ajE2YUFJUVlOTllGcWNzZXZkWHlva3RfVkVaRVlHWjVvQWEwVzRoRnVibVlfQ3ZhMVpXczVFSjB6SVphaXZBNVg5enlHZnZ2b01mOUJ5U25QR3B2dw?oc=5",
           "pubDate": "Sun, 20 Dec 2026 11:42:40 GMT",
@@ -3138,6 +3152,13 @@
           "pubDate": "Sat, 19 Dec 2026 08:19:20 GMT",
           "source": "Demokratis.co.id",
           "description": "JLR Permanently Caps I-Pace Battery Charging Over Fire Risk Demokratis.co.id"
+        },
+        {
+          "title": "JAC Recalls 25,321 Maextro EVs Over Brake Flaw - TechnoSports Media Group",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Z0gtSlBob2lUSTctZDJxUEJfbHN6bjR1eVpNYWhzVE1xQW0tTHlqeFhnS2FMQTJQQVRCSERGRUtZX0ZIVW1wdEFGaEdQZS1XSXVwSi1OcnBHbTJwZVZQMVluOFc?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 15:49:14 GMT",
+          "source": "TechnoSports Media Group",
+          "description": "JAC Recalls 25,321 Maextro EVs Over Brake Flaw TechnoSports Media Group"
         }
       ]
     }
